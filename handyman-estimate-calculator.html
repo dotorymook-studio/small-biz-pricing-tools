@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Handyman Estimate Calculator — Hourly Rate &amp; Job Margin</title>
+<meta name="description" content="Free handyman estimate calculator. Find your break-even and target hourly rate, then quote jobs with labour, drive time, material markup, minimum fee and real margin.">
+<link rel="canonical" href="https://dotorymook-studio.github.io/small-biz-pricing-tools/handyman-estimate-calculator.html">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#1B3A5C">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Small Biz Pricing Tools">
+<meta property="og:title" content="Handyman Estimate Calculator — Hourly Rate &amp; Job Margin">
+<meta property="og:description" content="Find your break-even and target hourly rate, then estimate jobs with labour, drive time, material markup, minimum fee and real profit margin.">
+<meta property="og:url" content="https://dotorymook-studio.github.io/small-biz-pricing-tools/handyman-estimate-calculator.html">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://dotorymook-studio.github.io/small-biz-pricing-tools/og_image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Handyman Estimate Calculator — Hourly Rate &amp; Job Margin">
+<meta name="twitter:description" content="Find your handyman hourly rate, then quote jobs with labour, drive time, material markup and real margin. Free, no sign-up.">
+<meta name="twitter:image" content="https://dotorymook-studio.github.io/small-biz-pricing-tools/og_image.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231B3A5C'/%3E%3Ctext x='32' y='45' font-size='38' font-family='Arial,sans-serif' font-weight='700' text-anchor='middle' fill='%23fff'%3E%24%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","@id":"https://dotorymook-studio.github.io/small-biz-pricing-tools/handyman-estimate-calculator.html#app","name":"Handyman Hourly Rate & Job Margin Calculator","url":"https://dotorymook-studio.github.io/small-biz-pricing-tools/handyman-estimate-calculator.html","description":"Free handyman estimate calculator. Find your break-even and target hourly rate, then quote jobs with labour, drive time, material markup, minimum job fee, overhead and real profit margin.","applicationCategory":"BusinessApplication","applicationSubCategory":"Pricing Calculator","operatingSystem":"Web browser (desktop and mobile)","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"featureList":["Break-even and target hourly rate","Labour and drive time costing","Material markup","Minimum job fee","Floor price, profit margin and profit per on-site hour"],"inLanguage":"en-US","publisher":{"@type":"Organization","name":"LedgerKitDesign","url":"https://ledgerkitdesign.gumroad.com"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do I find my handyman hourly rate?","acceptedAnswer":{"@type":"Answer","text":"Add up your annual overhead (truck, insurance, tools, phone, software, marketing), add the take-home pay you want, and divide by the hours you can realistically bill in a year. That gives your target hourly rate; the break-even rate covers overhead only."}},{"@type":"Question","name":"How does material markup work in the estimate?","acceptedAnswer":{"@type":"Answer","text":"Materials are billed at your cost plus your markup % — 25% is a common starting point. Labour, permits and subcontractor costs are priced with your overhead and target margin, so markup and margin do not double-count."}},{"@type":"Question","name":"What is a floor price, and why set a minimum job fee?","acceptedAnswer":{"@type":"Answer","text":"The floor price covers every cost and your overhead with no profit. The minimum job fee stops small jobs from taking an afternoon for too little money — the suggested quote never drops below it."}},{"@type":"Question","name":"Should drive time be included in a handyman quote?","acceptedAnswer":{"@type":"Answer","text":"Yes. Drive time is paid at your labour cost per hour and included in the job price, so a 45-minute round trip is not free."}},{"@type":"Question","name":"Is this calculator free, and is my data private?","acceptedAnswer":{"@type":"Answer","text":"Yes, it is free and there is no sign-up. Everything runs in your browser; nothing you type is sent anywhere."}}]}]}
+</script>
+</head>
+<body>
+<header class="site">
+  <div class="hwrap">
+    <a class="brand" href="./">Small Biz Pricing Tools</a>
+    <span class="byline">by LedgerKitDesign</span>
+    <nav aria-label="Calculators">
+      <a href="./">All calculators</a>
+      <a href="cleaning-pricing-calculator.html">Cleaning</a>
+      <a href="pet-grooming-pricing-calculator.html">Pet grooming</a>
+      <a href="handyman-estimate-calculator.html" aria-current="page">Handyman</a>
+      <a href="airbnb-profit-calculator.html">Airbnb</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <p class="crumb"><a href="./">← All free calculators</a></p>
+  <div class="kicker">Handyman &amp; home repair · Free calculator</div>
+  <h1>Handyman Hourly Rate &amp; Job Margin Calculator</h1>
+  <p class="lead">Find the hourly rate you need to cover overhead and take home pay, then estimate any job with labour, drive time, material markup, a minimum job fee and the margin you actually keep. No sign-up; everything runs in your browser.</p>
+
+  <div class="calc-grid">
+    <div class="stack">
+      <section class="card" aria-labelledby="rate-h">
+        <h2 id="rate-h">1 · Find your hourly rate</h2>
+        <div class="grid3">
+          <div class="field">
+            <label for="annualOverhead">Annual overhead ($)</label>
+            <input id="annualOverhead" type="number" inputmode="decimal" value="18000" min="0" step="500">
+            <div class="hint">Truck, insurance, tools, phone, software, marketing.</div>
+          </div>
+          <div class="field">
+            <label for="targetProfit">Take-home target ($ / year)</label>
+            <input id="targetProfit" type="number" inputmode="decimal" value="60000" min="0" step="1000">
+          </div>
+          <div class="field">
+            <label for="billableHours">Billable hours / year</label>
+            <input id="billableHours" type="number" inputmode="decimal" value="1000" min="1" step="50">
+            <div class="hint">Hours you can actually charge for.</div>
+          </div>
+        </div>
+        <div class="mini-result">
+          <div>
+            <span class="mk">Break-even rate</span>
+            <b id="hourlyBreakEven">$18/hr</b>
+            <span class="ms">covers overhead, no profit</span>
+          </div>
+          <div>
+            <span class="mk">Target rate</span>
+            <b id="hourlyTarget">$78/hr</b>
+            <span class="ms" id="rateNote">Overhead + $60,000 take-home on 1,000 billable hours.</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="card" aria-labelledby="inputs-h">
+        <h2 id="inputs-h">2 · Estimate a job</h2>
+        <fieldset>
+          <legend>Time &amp; labour</legend>
+          <div class="grid2">
+            <div class="field">
+              <label for="workers">Workers on the job</label>
+              <input id="workers" type="number" inputmode="decimal" value="1" min="1" max="20" step="1">
+            </div>
+            <div class="field">
+              <label for="hours">Hours on site (per worker)</label>
+              <input id="hours" type="number" inputmode="decimal" value="4" min="0" max="200" step="0.25">
+            </div>
+            <div class="field">
+              <label for="payRate">Labour cost ($ / hour)</label>
+              <input id="payRate" type="number" inputmode="decimal" value="28" min="0" step="0.5">
+              <div class="hint">Helper wage or your own base pay. Working alone? Use your target hourly rate above.</div>
+            </div>
+            <div class="field">
+              <label for="driveMin">Drive time, round trip (min)</label>
+              <input id="driveMin" type="number" inputmode="decimal" value="30" min="0" step="5">
+            </div>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Materials &amp; other costs</legend>
+          <div class="grid2">
+            <div class="field">
+              <label for="materials">Materials cost ($)</label>
+              <input id="materials" type="number" inputmode="decimal" value="120" min="0" step="5">
+            </div>
+            <div class="field">
+              <label for="markupPct">Material markup (%)</label>
+              <input id="markupPct" type="number" inputmode="decimal" value="25" min="0" max="500" step="1">
+              <div class="hint">Materials are billed at cost + this markup.</div>
+            </div>
+            <div class="field">
+              <label for="fees">Permits / disposal fees ($)</label>
+              <input id="fees" type="number" inputmode="decimal" value="0" min="0" step="5">
+            </div>
+            <div class="field">
+              <label for="sub">Subcontractor cost ($)</label>
+              <input id="sub" type="number" inputmode="decimal" value="0" min="0" step="10">
+            </div>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Your targets</legend>
+          <div class="grid3">
+            <div class="field">
+              <label for="overheadPct">Overhead (%)</label>
+              <input id="overheadPct" type="number" inputmode="decimal" value="15" min="0" max="90" step="1">
+            </div>
+            <div class="field">
+              <label for="marginPct">Target margin (%)</label>
+              <input id="marginPct" type="number" inputmode="decimal" value="30" min="0" max="90" step="1">
+              <div class="hint">On labour, permits and subcontractor costs.</div>
+            </div>
+            <div class="field">
+              <label for="minFee">Minimum job fee ($)</label>
+              <input id="minFee" type="number" inputmode="decimal" value="150" min="0" step="10">
+            </div>
+          </div>
+        </fieldset>
+      </section>
+    </div>
+
+    <section class="card result" aria-labelledby="result-h">
+      <div class="result-head">
+        <div>
+          <div class="kicker" id="result-h">Suggested job price</div>
+          <div class="big" id="suggested" aria-live="polite">$380</div>
+          <p class="sub" id="suggestedNote">Covers $246 of costs, 15% overhead and a 30% margin on labour &amp; fees.</p>
+        </div>
+        <span class="pill" id="marginPill">30% target margin</span>
+      </div>
+      <table class="breakdown">
+        <caption>Estimate breakdown</caption>
+        <tbody>
+          <tr><td>Labour incl. drive time <span class="det" id="dLabour">1 worker × 4 h + 0.5 h drive = 4.5 h × $28.00/h</span></td><td id="rLabour">$126</td></tr>
+          <tr><td>Materials billed <span class="det" id="dMaterials">$120 cost + 25% markup</span></td><td id="rMaterials">$150</td></tr>
+          <tr><td>Permits / disposal</td><td id="rFees">$0</td></tr>
+          <tr><td>Subcontractor</td><td id="rSub">$0</td></tr>
+          <tr class="sum"><td>Your cost (materials at cost)</td><td id="rBase">$246</td></tr>
+          <tr><td>Overhead at suggested price <span class="det">15% of the price</span></td><td id="rOvhSug">$57</td></tr>
+          <tr><td>Profit at suggested price</td><td id="rProfitSug" class="pos">$77</td></tr>
+          <tr class="floor"><td>Floor price — never go below</td><td id="rFloor">$289</td></tr>
+        </tbody>
+      </table>
+      <p class="note" id="minFeeNote" hidden></p>
+      <div class="check">
+        <label for="yourPrice">Check a price you have in mind ($)</label>
+        <div class="inline">
+          <input id="yourPrice" type="number" inputmode="decimal" value="380" min="0" step="5" aria-describedby="verdict">
+          <button type="button" class="ghost" id="useSuggested">Use suggested</button>
+        </div>
+        <div class="verdict ok" id="verdict" aria-live="polite">Above your floor of $289 — at $380 you keep $77 (20.3% margin).</div>
+        <table class="breakdown">
+          <caption>At your price</caption>
+          <tbody>
+            <tr><td>Profit after costs &amp; overhead</td><td id="rProfit" class="pos">$77</td></tr>
+            <tr><td>Profit margin</td><td id="rMargin">20.3%</td></tr>
+            <tr><td>Overhead</td><td id="rOvh">$57</td></tr>
+            <tr><td>Revenue per on-site hour</td><td id="rHourlyRev">$95/h</td></tr>
+            <tr><td>Profit per on-site hour</td><td id="rHourlyProfit">$19/h</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+
+  <aside class="cta" aria-labelledby="cta-h">
+    <div class="kicker">Full spreadsheet · Google Sheets &amp; Excel</div>
+    <h2 id="cta-h">Want the full 10-tab Google Sheets &amp; Excel OS (Client Tracker, Invoices &amp; Annual Tax Summary)?</h2>
+    <p>This calculator estimates one job. The <b>Handyman &amp; Home Repair Finance &amp; Pricing OS</b> keeps every client, quote, job, expense, invoice and month in one file — with material markup, callbacks and the same floor-price logic built in.</p>
+    <ul class="ticks">
+      <li>10 linked tabs: Client Tracker, Quote, Jobs (with callback status), Expenses, Invoices, Dashboard, Annual, Mileage</li>
+      <li>Works in Google Sheets and Microsoft Excel — no macros, no subscription</li>
+      <li>Instant download: .xlsx + plain-English PDF guide, with example rows filled in</li>
+    </ul>
+    <div class="btnrow">
+      <a class="btn primary" id="cta-gumroad" href="https://ledgerkitdesign.gumroad.com/l/handyman-finance-os/LAUNCH30" target="_blank" rel="noopener">Get it on Gumroad — $12.60</a>
+      <a class="btn ghost" id="cta-etsy" href="https://www.etsy.com/listing/4643165991/handyman-business-spreadsheet-google" target="_blank" rel="noopener">View on Etsy</a>
+    </div>
+    <p class="fine"><s>$18</s> <b>$12.60</b> with 30% off code <code>LAUNCH30</code> on Gumroad · Etsy shop sale 30% off · Instant digital download.</p>
+  </aside>
+
+  <section class="section" aria-labelledby="how-h">
+    <h2 id="how-h">How the handyman estimate calculator works</h2>
+    <div class="explain">
+      <div><b>1 · Find your hourly rate</b><span>Annual overhead plus the take-home pay you want, divided by the hours you can actually bill.</span></div>
+      <div><b>2 · Cost the job</b><span>Workers × hours on site plus drive time at your labour cost, materials at cost, permits and subcontractors.</span></div>
+      <div><b>3 · Mark up and margin</b><span>Materials are billed at your markup; labour and fees are priced with overhead and your target margin — never below the floor or minimum fee.</span></div>
+    </div>
+    <pre class="formula">Break-even hourly = annual overhead ÷ billable hours per year
+Target hourly     = (annual overhead + take-home target) ÷ billable hours per year
+Labour + drive    = (workers × hours on site + drive minutes ÷ 60) × labour cost per hour
+Materials billed  = materials cost × (1 + material markup %)
+Suggested price   = (labour + permits + subcontractor) ÷ (1 − overhead % − target margin %) + materials billed
+Floor price       = (labour + permits + subcontractor + materials cost) ÷ (1 − overhead %)
+Profit at a price = price − labour − materials − permits − subcontractor − (price × overhead %)</pre>
+    <p class="note">Estimates only. Licensing, permits, insurance and taxes vary by state and county — confirm requirements locally and check your numbers with an accountant.</p>
+  </section>
+
+  <section class="section" aria-labelledby="faq-h">
+    <h2 id="faq-h">Handyman pricing FAQ</h2>
+    <details>
+      <summary>How do I find my handyman hourly rate?</summary>
+      <p>Add up your annual overhead (truck, insurance, tools, phone, software, marketing), add the take-home pay you want, and divide by the hours you can realistically bill in a year. That gives your target hourly rate; the break-even rate covers overhead only.</p>
+    </details>
+    <details>
+      <summary>How does material markup work in the estimate?</summary>
+      <p>Materials are billed at your cost plus your markup % — 25% is a common starting point. Labour, permits and subcontractor costs are priced with your overhead and target margin, so markup and margin do not double-count.</p>
+    </details>
+    <details>
+      <summary>What is a floor price, and why set a minimum job fee?</summary>
+      <p>The floor price covers every cost and your overhead with no profit. The minimum job fee stops small jobs from taking an afternoon for too little money — the suggested quote never drops below it.</p>
+    </details>
+    <details>
+      <summary>Should drive time be included in a handyman quote?</summary>
+      <p>Yes. Drive time is paid at your labour cost per hour and included in the job price, so a 45-minute round trip is not free.</p>
+    </details>
+    <details>
+      <summary>Is this calculator free, and is my data private?</summary>
+      <p>Yes, it is free and there is no sign-up. Everything runs in your browser; nothing you type is sent anywhere.</p>
+    </details>
+  </section>
+
+  <section class="section" aria-labelledby="rel-h">
+    <h2 id="rel-h">More free calculators</h2>
+    <div class="related">
+      <a href="cleaning-pricing-calculator.html">Cleaning quote calculator</a>
+      <a href="pet-grooming-pricing-calculator.html">Pet grooming pricing calculator</a>
+      <a href="airbnb-profit-calculator.html">Airbnb profit calculator</a>
+      <a href="./">All calculators</a>
+    </div>
+  </section>
+</main>
+<footer class="site">
+  <div class="fwrap">
+    <p><b>Small Biz Pricing Tools</b> by <a href="https://ledgerkitdesign.gumroad.com" target="_blank" rel="noopener">LedgerKitDesign</a> · Free calculators for planning only — estimates, not tax, legal or accounting advice.</p>
+    <p>© 2026 LedgerKitDesign.</p>
+  </div>
+</footer>
+<script>
+(function(){
+  var $ = function(id){ return document.getElementById(id); };
+  var usd = function(n){ return (n < 0 ? '−$' : '$') + Math.round(Math.abs(n)).toLocaleString('en-US'); };
+  var usd2 = function(n){ return (n < 0 ? '−$' : '$') + Math.abs(n).toLocaleString('en-US', {minimumFractionDigits:2, maximumFractionDigits:2}); };
+  var pctStr = function(x, d){ return (x * 100).toFixed(d === undefined ? 1 : d) + '%'; };
+
+  /* ==CALC-START== */
+  function calcHourlyRate(p) {
+    var overhead = Math.max(0, Number(p.annualOverhead) || 0);
+    var target = Math.max(0, Number(p.targetProfit) || 0);
+    var hours = Math.max(1, Number(p.billableHours) || 1);
+    return {
+      overhead: overhead, target: target, hours: hours,
+      breakEven: overhead / hours,
+      targetRate: (overhead + target) / hours
+    };
+  }
+
+  function calcHandymanJob(p) {
+    var workers = Math.max(1, Math.floor(Number(p.workers) || 1));
+    var hours = Math.max(0, Number(p.hours) || 0);
+    var payRate = Math.max(0, Number(p.payRate) || 0);
+    var driveMin = Math.max(0, Number(p.driveMin) || 0);
+    var materials = Math.max(0, Number(p.materials) || 0);
+    var markup = Math.max(0, Number(p.markupPct) || 0) / 100;
+    var fees = Math.max(0, Number(p.fees) || 0);
+    var sub = Math.max(0, Number(p.sub) || 0);
+    var minFee = Math.max(0, Number(p.minFee) || 0);
+    var ovh = Math.min(0.9, Math.max(0, (Number(p.overheadPct) || 0) / 100));
+    var margin = Math.min(0.9, Math.max(0, (Number(p.marginPct) || 0) / 100));
+
+    var onSiteHours = workers * hours;
+    var driveHours = driveMin / 60;
+    var billedHours = onSiteHours + driveHours;
+    var labour = billedHours * payRate;
+    var materialsCharge = materials * (1 + markup);
+    var serviceCost = labour + fees + sub;
+    var totalCost = serviceCost + materials;
+    var denom = Math.max(0.05, 1 - ovh - margin);
+    var rawSuggested = serviceCost / denom + materialsCharge;
+    var suggested = Math.max(minFee, rawSuggested);
+    var suggestedRound = Math.ceil(suggested);
+    var floor = totalCost / (1 - ovh);
+    var price = Math.max(0, Number(p.yourPrice) || 0);
+    var overhead = price * ovh;
+    var profit = price - totalCost - overhead;
+    var profitMargin = price > 0 ? profit / price : 0;
+
+    return {
+      workers: workers, hours: hours, onSiteHours: onSiteHours, driveHours: driveHours, billedHours: billedHours,
+      labour: labour, materials: materials, materialsCharge: materialsCharge, fees: fees, sub: sub,
+      serviceCost: serviceCost, totalCost: totalCost, minFee: minFee, markupPct: markup * 100,
+      minFeeApplied: minFee > 0 && minFee > rawSuggested,
+      overheadPct: ovh * 100, marginPct: margin * 100,
+      floor: floor, suggested: suggested, suggestedRound: suggestedRound,
+      suggestedOverhead: suggested * ovh,
+      suggestedProfit: suggested - totalCost - suggested * ovh,
+      price: price, overhead: overhead, profit: profit, profitMargin: profitMargin,
+      belowFloor: price > 0 && price < floor,
+      revenuePerOnSiteHour: onSiteHours > 0 ? price / onSiteHours : 0,
+      profitPerOnSiteHour: onSiteHours > 0 ? profit / onSiteHours : 0
+    };
+  }
+  /* ==CALC-END== */
+
+  var priceTouched = false;
+
+  function read() {
+    return {
+      workers: $('workers').value, hours: $('hours').value, payRate: $('payRate').value,
+      driveMin: $('driveMin').value, materials: $('materials').value, markupPct: $('markupPct').value,
+      fees: $('fees').value, sub: $('sub').value, minFee: $('minFee').value,
+      overheadPct: $('overheadPct').value, marginPct: $('marginPct').value, yourPrice: $('yourPrice').value
+    };
+  }
+
+  function render() {
+    var rate = calcHourlyRate({
+      annualOverhead: $('annualOverhead').value,
+      targetProfit: $('targetProfit').value,
+      billableHours: $('billableHours').value
+    });
+    $('hourlyBreakEven').textContent = usd(rate.breakEven) + '/hr';
+    $('hourlyTarget').textContent = usd(rate.targetRate) + '/hr';
+    $('rateNote').textContent = 'Covers overhead + ' + usd(rate.target) + ' take-home on ' + Math.round(rate.hours).toLocaleString('en-US') + ' billable hours.';
+
+    var p = read();
+    var r = calcHandymanJob(p);
+    if (!priceTouched) {
+      $('yourPrice').value = r.suggestedRound;
+      p.yourPrice = r.suggestedRound;
+      r = calcHandymanJob(p);
+    }
+    $('suggested').textContent = usd(r.suggestedRound);
+    $('suggestedNote').textContent = 'Covers ' + usd(r.totalCost) + ' of costs, ' + pctStr(r.overheadPct / 100, 0) + ' overhead and a ' + pctStr(r.marginPct / 100, 0) + ' margin on labour & fees.';
+    $('marginPill').textContent = pctStr(r.marginPct / 100, 0) + ' target margin';
+
+    $('dLabour').textContent = r.workers + ' worker' + (r.workers > 1 ? 's' : '') + ' × ' + r.hours + ' h + ' + r.driveHours.toFixed(2).replace(/\.?0+$/, '') + ' h drive = ' + r.billedHours.toFixed(2).replace(/\.?0+$/, '') + ' h × ' + usd2(r.payRate) + '/h';
+    $('rLabour').textContent = usd(r.labour);
+    $('dMaterials').textContent = usd(r.materials) + ' cost + ' + Math.round(r.markupPct) + '% markup';
+    $('rMaterials').textContent = usd(r.materialsCharge);
+    $('rFees').textContent = usd(r.fees);
+    $('rSub').textContent = usd(r.sub);
+    $('rBase').textContent = usd(r.totalCost);
+    $('rOvhSug').textContent = usd(r.suggestedOverhead);
+    $('rProfitSug').textContent = usd(r.suggestedProfit);
+    $('rFloor').textContent = usd(r.floor);
+
+    var n = $('minFeeNote');
+    if (r.minFeeApplied) {
+      n.hidden = false;
+      n.textContent = 'Price raised to your minimum job fee of ' + usd(r.minFee) + ' — the calculated price for this job was lower.';
+    } else {
+      n.hidden = true;
+    }
+
+    $('rProfit').textContent = usd(r.profit);
+    $('rProfit').className = r.profit >= 0 ? 'pos' : 'neg';
+    $('rMargin').textContent = pctStr(r.profitMargin, 1);
+    $('rOvh').textContent = usd(r.overhead);
+    $('rHourlyRev').textContent = r.onSiteHours > 0 ? usd(r.revenuePerOnSiteHour) + '/h' : '—';
+    $('rHourlyProfit').textContent = r.onSiteHours > 0 ? usd(r.profitPerOnSiteHour) + '/h' : '—';
+
+    var v = $('verdict');
+    if (r.price <= 0) {
+      v.className = 'verdict neutral';
+      v.textContent = 'Enter a price to check profit and margin.';
+    } else if (r.belowFloor) {
+      v.className = 'verdict bad';
+      v.textContent = 'Below your floor price of ' + usd(r.floor) + ' — after overhead this job ' + (r.profit < 0 ? 'loses ' + usd(Math.abs(r.profit)) : 'keeps only ' + usd(r.profit)) + '.';
+    } else {
+      v.className = 'verdict ok';
+      v.textContent = 'Above your floor of ' + usd(r.floor) + ' — at ' + usd(r.price) + ' you keep ' + usd(r.profit) + ' (' + pctStr(r.profitMargin, 1) + ' margin).';
+    }
+  }
+
+  $('yourPrice').addEventListener('input', function(){ priceTouched = true; render(); });
+  $('useSuggested').addEventListener('click', function(){ priceTouched = false; render(); });
+  ['annualOverhead','targetProfit','billableHours','workers','hours','payRate','driveMin','materials','markupPct','fees','sub','minFee','overheadPct','marginPct'].forEach(function(id){
+    $(id).addEventListener('input', render);
+    $(id).addEventListener('change', render);
+  });
+  render();
+})();
+</script>
+</body>
+</html>
