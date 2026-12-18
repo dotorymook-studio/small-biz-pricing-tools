@@ -248,7 +248,7 @@ Break-even occup.  = fixed costs ÷ [(1 − fee %) × (rate + cleaning fee ÷ av
   var $ = function(id){ return document.getElementById(id); };
   var usd = function(n){ return (n < 0 ? '−$' : '$') + Math.round(Math.abs(n)).toLocaleString('en-US'); };
   var num = function(n){ return (Math.round(n * 10) / 10).toLocaleString('en-US'); };
-  var pctStr = function(x, d){ return (x * 100).toFixed(d === undefined ? 1 : d) + '%'; };
+  var pctStr = function(x, d){ return (x * 100).toFixed(d === undefined ? 1 : d).replace('-', '−') + '%'; };
 
   /* ==CALC-START== */
   function calcAirbnb(p) {
