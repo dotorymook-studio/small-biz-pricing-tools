@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quarterly Tax Set-Aside Calculator for US Solopreneurs &amp; Freelancers (Free)</title>
+<meta name="description" content="Free quarterly tax calculator for US solopreneurs and freelancers. Estimate self-employment tax, the 20% QBI deduction and federal income tax, plus the 1040-ES payment and set-aside rate.">
+<link rel="canonical" href="https://dotorymook-studio.github.io/small-biz-pricing-tools/quarterly-tax-calculator.html">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#1B3A5C">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Small Biz Pricing Tools">
+<meta property="og:title" content="Quarterly Tax Set-Aside Calculator for US Solopreneurs &amp; Freelancers (Free)">
+<meta property="og:description" content="Turn annual revenue, expenses and filing status into self-employment tax, federal income tax, the 1040-ES quarterly payment and the percentage to set aside from every payment.">
+<meta property="og:url" content="https://dotorymook-studio.github.io/small-biz-pricing-tools/quarterly-tax-calculator.html">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://dotorymook-studio.github.io/small-biz-pricing-tools/og_image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Quarterly Tax Set-Aside Calculator for US Solopreneurs &amp; Freelancers (Free)">
+<meta name="twitter:description" content="Estimate self-employment tax, QBI and federal income tax, your quarterly 1040-ES payment and how much to set aside from every payment. Free, no sign-up.">
+<meta name="twitter:image" content="https://dotorymook-studio.github.io/small-biz-pricing-tools/og_image.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231B3A5C'/%3E%3Ctext x='32' y='45' font-size='38' font-family='Arial,sans-serif' font-weight='700' text-anchor='middle' fill='%23fff'%3E%24%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","@id":"https://dotorymook-studio.github.io/small-biz-pricing-tools/quarterly-tax-calculator.html#app","name":"US Solopreneur & Freelancer Quarterly Tax Set-Aside & Profit Calculator","url":"https://dotorymook-studio.github.io/small-biz-pricing-tools/quarterly-tax-calculator.html","description":"Free quarterly tax and profit calculator for US solopreneurs and freelancers. Enter annual revenue, expenses, other income and filing status to estimate self-employment tax, the 20% QBI deduction, federal income tax, the Form 1040-ES quarterly payment and the percentage to set aside from each payment.","applicationCategory":"BusinessApplication","applicationSubCategory":"Tax Calculator","operatingSystem":"Web browser (desktop and mobile)","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"featureList":["Self-employment tax at 15.3% of 92.35% of profit","2026 federal income tax brackets and standard deduction","20% QBI deduction estimate","Form 1040-ES quarterly payment and due dates","Set-aside rate per payment and per month"],"inLanguage":"en-US","publisher":{"@type":"Organization","name":"LedgerKitDesign","url":"https://ledgerkitdesign.gumroad.com"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much should a US solopreneur set aside for taxes?","acceptedAnswer":{"@type":"Answer","text":"Start with net profit (revenue minus expenses) and set aside a percentage of every payment. On $85,000 of revenue and $15,000 of expenses, net profit is $70,000. Self-employment tax is 15.3% of 92.35% of $70,000, about $9,891. After the half self-employment tax deduction, the $16,100 standard deduction and the 20% QBI deduction, federal income tax is about $4,452. Total federal tax is about $14,342 - 20.5% of profit, or 16.9% of revenue: $169 of every $1,000 you are paid, and $3,586 per quarter."}},{"@type":"Question","name":"What is self-employment tax and how is it calculated?","acceptedAnswer":{"@type":"Answer","text":"Self-employment tax covers Social Security and Medicare: 12.4% for Social Security plus 2.9% for Medicare, 15.3% in total, on 92.35% of your net business profit. For 2026 the Social Security portion applies only up to $184,500 of combined wages and net earnings. An extra 0.9% Medicare tax applies above $200,000 of income ($250,000 for a married couple filing jointly). You can deduct half of your self-employment tax on Form 1040."}},{"@type":"Question","name":"What is the 20% QBI deduction?","acceptedAnswer":{"@type":"Answer","text":"The qualified business income (QBI) deduction is up to 20% of your business profit after the half self-employment tax deduction, limited to 20% of your taxable income. For 2026 it is permanent, with a minimum deduction of $400 when active QBI is at least $1,000. The simplified version applies up to $201,750 of taxable income for single and head-of-household filers ($403,500 married filing jointly). Above that, the deduction phases out for specified service businesses such as consultants and coaches and is limited by W-2 wages for other businesses."}},{"@type":"Question","name":"When are quarterly estimated tax payments due?","acceptedAnswer":{"@type":"Answer","text":"Form 1040-ES payments are due four times a year: April 15, June 15, September 15 and January 15 of the following year. For tax year 2026 that is April 15, June 15 and September 15, 2026 and January 15, 2027. Divide your total expected tax by four - for the $14,342 example, $3,586 each quarter. If your income is uneven, the annualized income installment method on Form 2210 can lower earlier payments."}},{"@type":"Question","name":"How do I avoid the estimated tax underpayment penalty?","acceptedAnswer":{"@type":"Answer","text":"Pay at least 90% of this year's tax or 100% of last year's tax through withholding and estimated payments (110% of last year's tax if your prior-year adjusted gross income was over $150,000). You also avoid the penalty if you owe less than $1,000 after withholding. Four equal quarterly payments are the simplest way to stay on track."}},{"@type":"Question","name":"Does this calculator include state tax?","acceptedAnswer":{"@type":"Answer","text":"No - it estimates federal self-employment tax and federal income tax only. State and local income taxes, credits such as the child tax credit, itemized deductions, retirement contributions and self-employed health insurance deductions are not included. Use the result as a planning estimate and check your own numbers or ask a tax professional before you file."}},{"@type":"Question","name":"Is this calculator free, and is my data private?","acceptedAnswer":{"@type":"Answer","text":"Yes, it is free and there is no sign-up. Everything runs in your browser; nothing you type is sent anywhere."}}]}]}
+</script>
+</head>
+<body>
+<header class="site">
+  <div class="hwrap">
+    <a class="brand" href="./">Small Biz Pricing Tools</a>
+    <span class="byline">by LedgerKitDesign</span>
+    <nav aria-label="Calculators">
+      <a href="./">All calculators</a>
+      <a href="cleaning-pricing-calculator.html">Cleaning</a>
+      <a href="pet-grooming-pricing-calculator.html">Pet grooming</a>
+      <a href="handyman-estimate-calculator.html">Handyman</a>
+      <a href="airbnb-profit-calculator.html">Airbnb</a>
+      <a href="lawn-care-pricing-calculator.html">Lawn care</a>
+      <a href="mobile-detailing-pricing-calculator.html">Detailing</a>
+      <a href="painting-estimate-calculator.html">Painting</a>
+      <a href="wedding-planner-pricing-calculator.html">Wedding</a>
+      <a href="photographer-pricing-calculator.html">Photography</a>
+      <a href="bakery-pricing-calculator.html">Bakery</a>
+      <a href="fitness-coach-pricing-calculator.html">Fitness</a>
+      <a href="quarterly-tax-calculator.html">Quarterly tax</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <p class="crumb"><a href="./">← All free calculators</a></p>
+  <div class="kicker">US solopreneurs &amp; freelancers · Free calculator</div>
+  <h1>US Solopreneur &amp; Freelancer Quarterly Tax Set-Aside &amp; Profit Calculator</h1>
+  <p class="lead">Turn your annual revenue, expenses and filing status into an estimate of self-employment tax, the 20% QBI deduction and 2026 federal income tax — then see your Form 1040-ES quarterly payment, how much to set aside from every payment you receive, and what is left after tax. No sign-up; everything runs in your browser.</p>
+
+  <div class="calc-grid">
+    <section class="card" aria-labelledby="inputs-h">
+      <h2 id="inputs-h">Your tax year (2026)</h2>
+      <fieldset>
+        <legend>Business year</legend>
+        <div class="grid2">
+          <div class="field">
+            <label for="filingStatus">Filing status</label>
+            <select id="filingStatus">
+              <option selected>Single</option>
+              <option>Married filing jointly</option>
+              <option>Head of household</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="revenue">Annual business revenue ($)</label>
+            <input id="revenue" type="number" inputmode="decimal" value="85000" min="0" step="1000">
+            <div class="hint">Total you invoice or receive in the year, before expenses.</div>
+          </div>
+          <div class="field">
+            <label for="expenses">Annual business expenses ($)</label>
+            <input id="expenses" type="number" inputmode="decimal" value="15000" min="0" step="1000">
+            <div class="hint">Supplies, insurance, mileage, software, marketing, fees.</div>
+          </div>
+          <div class="field">
+            <label for="otherIncome">Other W-2 wages / household income ($)</label>
+            <input id="otherIncome" type="number" inputmode="decimal" value="0" min="0" step="1000">
+            <div class="hint">Optional. A salary also uses up the Social Security wage base and is taxed at your bracket.</div>
+          </div>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>How it is worked out</legend>
+        <p class="note" style="margin-top:0">Self-employment tax is 15.3% × 92.35% of net profit (Social Security up to $184,500 of combined wages and net earnings + Medicare 2.9% + extra 0.9% over $200,000 single / $250,000 joint). Half of it is deductible. Federal income tax uses the 2026 standard deduction and 2026 brackets after the 20% QBI deduction. State and local taxes are not included.</p>
+      </fieldset>
+    </section>
+
+    <section class="card result" aria-labelledby="result-h">
+      <div class="result-head">
+        <div>
+          <div class="kicker" id="result-h">Estimated federal tax for the year</div>
+          <div class="big" id="totalTax" aria-live="polite">$14,342</div>
+          <p class="sub" id="totalTaxNote">Self-employment tax $9,891 + federal income tax $4,452 after the 20% QBI deduction.</p>
+        </div>
+        <span class="pill" id="setAsidePill">Set aside 16.9% of each payment</span>
+      </div>
+
+      <div class="mini-result">
+        <div><span class="mk">Per quarter (1040-ES)</span><b id="mQuarter">$3,586</b><span class="ms">4 equal payments</span></div>
+        <div><span class="mk">Per month</span><b id="mMonth">$1,195</b><span class="ms">Total tax ÷ 12</span></div>
+        <div><span class="mk">Tax as % of profit</span><b id="mRate">20.5%</b><span class="ms" id="mRateSub">of $70,000 net profit</span></div>
+        <div><span class="mk">After-tax profit</span><b id="mAfterTax">$55,658</b><span class="ms" id="mAfterTaxSub">keeps $4,638 a month</span></div>
+      </div>
+
+      <table class="breakdown">
+        <caption>Where the tax comes from</caption>
+        <tbody>
+          <tr><td>Net profit <span class="det" id="dNet">$85,000 revenue − $15,000 expenses</span></td><td id="rNetProfit">$70,000</td></tr>
+          <tr><td>Other W-2 / household income <span class="det" id="dOther">No other income entered</span></td><td id="rOther">$0</td></tr>
+          <tr class="minor"><td>Half self-employment tax deduction</td><td id="rHalfSE">−$4,945</td></tr>
+          <tr class="minor"><td>Standard deduction <span class="det" id="dStd">Single · 2026</span></td><td id="rStd">−$16,100</td></tr>
+          <tr class="sum"><td>Taxable income before QBI</td><td id="rTaxableBeforeQBI">$48,955</td></tr>
+          <tr><td>QBI deduction (20%) <span class="det" id="dQBI">20% of $65,055 QBI, capped at 20% of taxable income</span></td><td id="rQBI">−$9,791</td></tr>
+          <tr class="sum"><td>Federal taxable income</td><td id="rTaxable">$39,164</td></tr>
+          <tr><td>Federal income tax <span class="det" id="dBracket">Top bracket 12% · 11.4% average on taxable income</span></td><td id="rIncomeTax">$4,452</td></tr>
+          <tr><td>Self-employment tax <span class="det" id="dSE">15.3% × 92.35% of $70,000 (Social Security $8,016 + Medicare $1,875)</span></td><td id="rSE">$9,891</td></tr>
+          <tr class="sum"><td>Total federal tax (SE + income tax)</td><td id="rTotal">$14,342</td></tr>
+          <tr class="floor"><td>Set aside from every payment — % of revenue</td><td id="rSetAside">16.9%</td></tr>
+          <tr class="minor"><td>Tax as % of net profit</td><td id="rRateProfit">20.5%</td></tr>
+          <tr class="minor"><td>After-tax profit</td><td id="rAfterTax">$55,658</td></tr>
+        </tbody>
+      </table>
+
+      <table class="breakdown">
+        <caption>Quarterly estimated payments — Form 1040-ES (tax year 2026)</caption>
+        <tbody>
+          <tr><td>1st payment <span class="det">Due April 15, 2026</span></td><td id="q1">$3,586</td></tr>
+          <tr><td>2nd payment <span class="det">Due June 15, 2026</span></td><td id="q2">$3,586</td></tr>
+          <tr><td>3rd payment <span class="det">Due September 15, 2026</span></td><td id="q3">$3,586</td></tr>
+          <tr><td>4th payment <span class="det">Due January 15, 2027</span></td><td id="q4">$3,586</td></tr>
+          <tr class="sum"><td>Total estimated tax</td><td id="qTotal">$14,342</td></tr>
+        </tbody>
+      </table>
+
+      <p class="note" id="qbiNote">QBI estimate assumes the simplified 20% deduction applies (2026 taxable income before QBI up to $201,750 single and head of household, $403,500 married filing jointly). Above that, or for specified service businesses such as consulting, the deduction phases out or is limited by W-2 wages.</p>
+      <p class="note">To avoid an underpayment penalty, pay at least 90% of this year's tax or 100% of last year's tax (110% if last year's AGI was over $150,000) through withholding and estimated payments. You do not have to pay estimated tax if you expect to owe less than $1,000 after withholding.</p>
+
+      <div class="check">
+        <label for="payment">A payment you just received ($)</label>
+        <div class="inline">
+          <input id="payment" type="number" inputmode="decimal" value="1000" min="0" step="50" aria-describedby="verdict">
+        </div>
+        <div class="verdict ok" id="verdict" aria-live="polite">Move $169 to your tax savings — that is 16.9% of this $1,000 payment. $831 is left over.</div>
+      </div>
+    </section>
+  </div>
+
+  <aside class="cta" aria-labelledby="cta-h">
+    <div class="kicker">Full spreadsheet · Google Sheets &amp; Excel</div>
+    <h2 id="cta-h">Want the full 10-tab Google Sheets &amp; Excel OS (Client Tracker, Invoices &amp; Annual Tax Summary)?</h2>
+    <p>This calculator estimates your federal tax from one set of numbers. The <b>LedgerKit Finance &amp; Pricing OS</b> keeps every client, quote, job, expense, invoice and month in one file — with the Client Tracker, invoice log and Annual Tax Summary tabs that feed these numbers.</p>
+    <ul class="ticks">
+      <li>10 linked tabs — Client Tracker, Quote, Jobs, Expenses, Invoices, Dashboard, Annual Tax Summary &amp; Mileage</li>
+      <li>12 profession editions for cleaners, groomers, handymen, Airbnb hosts, lawn care, detailing, painters, wedding planners, photographers, home bakers, personal trainers and beauty pros</li>
+      <li>Works in Google Sheets and Microsoft Excel — no macros, no subscription</li>
+    </ul>
+    <div class="btnrow">
+      <a class="btn primary" id="cta-gumroad" href="https://ledgerkitdesign.gumroad.com" target="_blank" rel="noopener">Shop all 12 templates on Gumroad</a>
+    </div>
+    <p class="fine">Every Finance &amp; Pricing OS template: <s>$18</s> <b>$12.60</b> with 30% off code <code>LAUNCH30</code> on Gumroad · Instant digital download.</p>
+    <p class="fine">Popular with solopreneurs: <a href="https://ledgerkitdesign.gumroad.com/l/cleaning-business-finance-os/LAUNCH30">Cleaning Business Finance &amp; Pricing OS</a> · <a href="https://ledgerkitdesign.gumroad.com/l/handyman-finance-os/LAUNCH30">Handyman &amp; Home Repair Finance &amp; Pricing OS</a> · <a href="https://ledgerkitdesign.gumroad.com/l/fitness-coach-finance-os/LAUNCH30">Personal Trainer &amp; Online Fitness Coach Finance OS</a> · <a href="https://ledgerkitdesign.gumroad.com/l/photographer-finance-os/LAUNCH30">Freelance Photographer Finance OS</a></p>
+  </aside>
+
+  <section class="section" aria-labelledby="how-h">
+    <h2 id="how-h">How the quarterly tax set-aside calculator works</h2>
+    <div class="explain">
+      <div><b>1 · Find your net profit</b><span>Annual business revenue minus business expenses is your Schedule C net profit. Self-employment tax is 15.3% × 92.35% of that profit — Social Security (12.4%) up to $184,500 of combined wages and net earnings, plus Medicare (2.9%) on all of it.</span></div>
+      <div><b>2 · Estimate federal income tax</b><span>Subtract half of your self-employment tax and the 2026 standard deduction, take the 20% QBI deduction (limited to 20% of taxable income), then apply the 2026 federal tax brackets for your filing status.</span></div>
+      <div><b>3 · Split it into set-asides</b><span>Divide total tax by 4 for your Form 1040-ES quarterly payment, by 12 for a monthly amount, or by your revenue for the percentage to set aside from every payment you receive. Compare against the 90%/100% safe harbor.</span></div>
+    </div>
+    <pre class="formula">Net profit          = revenue − expenses
+SE earnings         = net profit × 92.35%
+Self-employment tax = 12.4% of SE earnings up to $184,500 + 2.9% of all SE earnings (+ 0.9% over $200,000 single / $250,000 joint)
+Half SE deduction   = self-employment tax ÷ 2
+QBI                 = net profit − half SE deduction
+Taxable before QBI  = net profit + other income − half SE deduction − standard deduction
+QBI deduction       = 20% of QBI, limited to 20% of taxable income (minimum $400 when QBI is at least $1,000)
+Federal income tax  = 2026 brackets on (taxable before QBI − QBI deduction)
+Total tax           = self-employment tax + federal income tax
+Quarterly payment   = total tax ÷ 4 (Form 1040-ES)
+Monthly set-aside   = total tax ÷ 12
+Set-aside rate      = total tax ÷ revenue (or ÷ net profit)</pre>
+    <p class="note">Planning estimate only — not tax advice. Uses 2026 federal figures (Rev. Proc. 2025-32): standard deduction $16,100 single / $32,200 married filing jointly / $24,150 head of household; Social Security wage base $184,500; QBI threshold $201,750 single / $403,500 married filing jointly. State and local income taxes, credits (child tax credit, education credits), itemized deductions, retirement contributions and self-employed health insurance are not included. Tax rates and limits change each year — confirm with the IRS or a tax professional before you file.</p>
+  </section>
+
+  <section class="section" aria-labelledby="faq-h">
+    <h2 id="faq-h">Quarterly tax FAQ</h2>
+    <details>
+      <summary>How much should a US solopreneur set aside for taxes?</summary>
+      <p>Start with net profit (revenue minus expenses) and set aside a percentage of every payment. On $85,000 of revenue and $15,000 of expenses, net profit is $70,000. Self-employment tax is 15.3% of 92.35% of $70,000, about $9,891. After the half self-employment tax deduction, the $16,100 standard deduction and the 20% QBI deduction, federal income tax is about $4,452. Total federal tax is about $14,342 — 20.5% of profit, or 16.9% of revenue: $169 of every $1,000 you are paid, and $3,586 per quarter.</p>
+    </details>
+    <details>
+      <summary>What is self-employment tax and how is it calculated?</summary>
+      <p>Self-employment tax covers Social Security and Medicare: 12.4% for Social Security plus 2.9% for Medicare, 15.3% in total, on 92.35% of your net business profit. For 2026 the Social Security portion applies only up to $184,500 of combined wages and net earnings. An extra 0.9% Medicare tax applies above $200,000 of income ($250,000 for a married couple filing jointly). You can deduct half of your self-employment tax on Form 1040.</p>
+    </details>
+    <details>
+      <summary>What is the 20% QBI deduction?</summary>
+      <p>The qualified business income (QBI) deduction is up to 20% of your business profit after the half self-employment tax deduction, limited to 20% of your taxable income. For 2026 it is permanent, with a minimum deduction of $400 when active QBI is at least $1,000. The simplified version applies up to $201,750 of taxable income for single and head-of-household filers ($403,500 married filing jointly). Above that, the deduction phases out for specified service businesses such as consultants and coaches and is limited by W-2 wages for other businesses.</p>
+    </details>
+    <details>
+      <summary>When are quarterly estimated tax payments due?</summary>
+      <p>Form 1040-ES payments are due four times a year: April 15, June 15, September 15 and January 15 of the following year. For tax year 2026 that is April 15, June 15 and September 15, 2026 and January 15, 2027. Divide your total expected tax by four — for the $14,342 example, $3,586 each quarter. If your income is uneven, the annualized income installment method on Form 2210 can lower earlier payments.</p>
+    </details>
+    <details>
+      <summary>How do I avoid the estimated tax underpayment penalty?</summary>
+      <p>Pay at least 90% of this year's tax or 100% of last year's tax through withholding and estimated payments (110% of last year's tax if your prior-year adjusted gross income was over $150,000). You also avoid the penalty if you owe less than $1,000 after withholding. Four equal quarterly payments are the simplest way to stay on track.</p>
+    </details>
+    <details>
+      <summary>Does this calculator include state tax?</summary>
+      <p>No — it estimates federal self-employment tax and federal income tax only. State and local income taxes, credits such as the child tax credit, itemized deductions, retirement contributions and self-employed health insurance deductions are not included. Use the result as a planning estimate and check your own numbers or ask a tax professional before you file.</p>
+    </details>
+    <details>
+      <summary>Is this calculator free, and is my data private?</summary>
+      <p>Yes, it is free and there is no sign-up. Everything runs in your browser; nothing you type is sent anywhere.</p>
+    </details>
+  </section>
+
+  <section class="section" aria-labelledby="rel-h">
+    <h2 id="rel-h">More free calculators</h2>
+    <div class="related">
+      <a href="cleaning-pricing-calculator.html">Cleaning quote calculator</a>
+      <a href="pet-grooming-pricing-calculator.html">Pet grooming pricing calculator</a>
+      <a href="handyman-estimate-calculator.html">Handyman estimate calculator</a>
+      <a href="airbnb-profit-calculator.html">Airbnb profit calculator</a>
+      <a href="lawn-care-pricing-calculator.html">Lawn care quote calculator</a>
+      <a href="mobile-detailing-pricing-calculator.html">Mobile detailing pricing calculator</a>
+      <a href="painting-estimate-calculator.html">Painting estimate calculator</a>
+      <a href="wedding-planner-pricing-calculator.html">Wedding planner fee calculator</a>
+      <a href="photographer-pricing-calculator.html">Photographer pricing calculator</a>
+      <a href="bakery-pricing-calculator.html">Bakery pricing calculator</a>
+      <a href="fitness-coach-pricing-calculator.html">Personal trainer pricing calculator</a>
+      <a href="./">All calculators</a>
+    </div>
+  </section>
+</main>
+<footer class="site">
+  <div class="fwrap">
+    <p><b>Small Biz Pricing Tools</b> by <a href="https://ledgerkitdesign.gumroad.com" target="_blank" rel="noopener">LedgerKitDesign</a> · Free calculators for planning only — estimates, not tax, legal or accounting advice.</p>
+    <p>© 2026 LedgerKitDesign.</p>
+  </div>
+</footer>
+<script>
+(function(){
+  var $ = function(id){ return document.getElementById(id); };
+  var usd = function(n){ return (n < 0 ? '−$' : '$') + Math.round(Math.abs(n)).toLocaleString('en-US'); };
+  var usd2 = function(n){ return (n < 0 ? '−$' : '$') + Math.abs(n).toLocaleString('en-US', {minimumFractionDigits:2, maximumFractionDigits:2}); };
+  var pctStr = function(x, d){ return (x * 100).toFixed(d === undefined ? 1 : d).replace('-', '−') + '%'; };
+
+  /* ==CALC-START== */
+  var TAX_YEAR = 2026;
+  var SS_WAGE_BASE = 184500;      /* 2026 Social Security wage base (Schedule SE line 7) */
+  var SE_FACTOR = 0.9235;         /* net earnings = 92.35% of net profit */
+  var SS_RATE = 0.124;            /* Social Security 12.4% (employee + employer share) */
+  var MEDICARE_RATE = 0.029;      /* Medicare 2.9% */
+  var ADDL_MEDICARE_RATE = 0.009; /* Additional Medicare 0.9% over the threshold */
+  var QBI_RATE = 0.20;
+  var QBI_MIN_DEDUCTION = 400;    /* 2026 minimum QBI deduction when active QBI is at least $1,000 */
+  var FILING_STATUSES = ['Single', 'Married filing jointly', 'Head of household'];
+  var STD_DEDUCTION = { single: 16100, married: 32200, hoh: 24150 };
+  var ADDL_MEDICARE_THRESHOLD = { single: 200000, married: 250000, hoh: 200000 };
+  var QBI_THRESHOLD = { single: 201750, married: 403500, hoh: 201750 };
+  var BRACKETS = {
+    single: [[12400, 0.10], [50400, 0.12], [105700, 0.22], [201775, 0.24], [256225, 0.32], [640600, 0.35], [Infinity, 0.37]],
+    married: [[24800, 0.10], [100800, 0.12], [211400, 0.22], [403550, 0.24], [512450, 0.32], [768700, 0.35], [Infinity, 0.37]],
+    hoh: [[17700, 0.10], [67450, 0.12], [105700, 0.22], [201750, 0.24], [256200, 0.32], [640600, 0.35], [Infinity, 0.37]]
+  };
+
+  function bracketTax(income, brackets) {
+    var tax = 0, prev = 0;
+    for (var i = 0; i < brackets.length; i++) {
+      var upper = brackets[i][0], rate = brackets[i][1];
+      if (income > prev) {
+        tax += Math.max(0, Math.min(income, upper) - prev) * rate;
+      }
+      prev = upper;
+    }
+    return tax;
+  }
+
+  function calcQuarterlyTax(p) {
+    var status = FILING_STATUSES.indexOf(p.filingStatus) >= 0 ? p.filingStatus : 'Single';
+    var key = status === 'Married filing jointly' ? 'married' : (status === 'Head of household' ? 'hoh' : 'single');
+    var revenue = Math.max(0, Number(p.revenue) || 0);
+    var expenses = Math.max(0, Number(p.expenses) || 0);
+    var otherIncome = Math.max(0, Number(p.otherIncome) || 0);
+    var payment = Math.max(0, Number(p.payment) || 0);
+
+    var netProfit = Math.max(0, revenue - expenses);
+    var netEarnings = netProfit * SE_FACTOR;
+    var hasSE = netEarnings >= 400; /* Schedule SE threshold */
+    var ssBase = hasSE ? Math.max(0, Math.min(netEarnings, SS_WAGE_BASE - otherIncome)) : 0;
+    var ssTax = ssBase * SS_RATE;
+    var medicareTax = hasSE ? netEarnings * MEDICARE_RATE : 0;
+    var addlMedicare = Math.max(0, otherIncome + netEarnings - ADDL_MEDICARE_THRESHOLD[key]) * ADDL_MEDICARE_RATE;
+    var seTax = ssTax + medicareTax + addlMedicare;
+    var halfSE = seTax / 2;
+
+    var qbi = Math.max(0, netProfit - halfSE);
+    var taxableBeforeQBI = Math.max(0, netProfit + otherIncome - halfSE - STD_DEDUCTION[key]);
+    var qbiRaw = QBI_RATE * qbi;
+    var qbiCap = QBI_RATE * taxableBeforeQBI;
+    var qbiDeduction = Math.min(qbiRaw, qbiCap);
+    if (qbi >= 1000) qbiDeduction = Math.max(qbiDeduction, QBI_MIN_DEDUCTION);
+    if (qbiDeduction > taxableBeforeQBI) qbiDeduction = taxableBeforeQBI;
+
+    var taxableAfterQBI = Math.max(0, taxableBeforeQBI - qbiDeduction);
+    var brackets = BRACKETS[key];
+    var federalIncomeTax = bracketTax(taxableAfterQBI, brackets);
+    var totalTax = seTax + federalIncomeTax;
+    var effectiveOnProfit = netProfit > 0 ? totalTax / netProfit : 0;
+    var effectiveOnRevenue = revenue > 0 ? totalTax / revenue : 0;
+    var quarterly = totalTax / 4;
+    var monthly = totalTax / 12;
+    var afterTaxProfit = netProfit - totalTax;
+    var afterTaxMonthly = afterTaxProfit / 12;
+
+    var marginalRate = brackets[0][1];
+    for (var i = 0; i < brackets.length; i++) {
+      if (taxableAfterQBI <= brackets[i][0]) { marginalRate = brackets[i][1]; break; }
+    }
+    var averageIncomeTaxRate = taxableAfterQBI > 0 ? federalIncomeTax / taxableAfterQBI : 0;
+    var paymentSetAside = payment * effectiveOnRevenue;
+    var paymentLeft = payment - paymentSetAside;
+
+    return {
+      status: status, key: key, year: TAX_YEAR,
+      revenue: revenue, expenses: expenses, otherIncome: otherIncome, netProfit: netProfit,
+      hasLoss: expenses > revenue, netEarnings: netEarnings, hasSE: hasSE,
+      ssBase: ssBase, ssTax: ssTax, medicareTax: medicareTax, addlMedicare: addlMedicare, seTax: seTax,
+      halfSE: halfSE, standardDeduction: STD_DEDUCTION[key],
+      qbi: qbi, taxableBeforeQBI: taxableBeforeQBI, qbiRaw: qbiRaw, qbiCap: qbiCap, qbiDeduction: qbiDeduction,
+      qbiThreshold: QBI_THRESHOLD[key], aboveQbiThreshold: taxableBeforeQBI > QBI_THRESHOLD[key],
+      taxableAfterQBI: taxableAfterQBI, federalIncomeTax: federalIncomeTax,
+      totalTax: totalTax, effectiveOnProfit: effectiveOnProfit, effectiveOnRevenue: effectiveOnRevenue,
+      quarterly: quarterly, monthly: monthly, afterTaxProfit: afterTaxProfit, afterTaxMonthly: afterTaxMonthly,
+      marginalRate: marginalRate, averageIncomeTaxRate: averageIncomeTaxRate,
+      payment: payment, paymentSetAside: paymentSetAside, paymentLeft: paymentLeft
+    };
+  }
+  /* ==CALC-END== */
+
+  function read() {
+    return {
+      filingStatus: $('filingStatus').value, revenue: $('revenue').value, expenses: $('expenses').value,
+      otherIncome: $('otherIncome').value, payment: $('payment').value
+    };
+  }
+
+  function render() {
+    var p = read();
+    var r = calcQuarterlyTax(p);
+
+    $('totalTax').textContent = usd(r.totalTax);
+    $('totalTaxNote').textContent = 'Self-employment tax ' + usd(r.seTax) + ' + federal income tax ' + usd(r.federalIncomeTax) + ' after the 20% QBI deduction.';
+    $('setAsidePill').textContent = r.totalTax > 0 ? 'Set aside ' + pctStr(r.effectiveOnRevenue, 1) + ' of each payment' : 'No federal tax due';
+
+    $('mQuarter').textContent = usd(r.quarterly);
+    $('mMonth').textContent = usd(r.monthly);
+    $('mRate').textContent = pctStr(r.effectiveOnProfit, 1);
+    $('mRateSub').textContent = 'of ' + usd(r.netProfit) + ' net profit';
+    $('mAfterTax').textContent = usd(r.afterTaxProfit);
+    $('mAfterTaxSub').textContent = 'keeps ' + usd(r.afterTaxMonthly) + ' a month';
+
+    $('dNet').textContent = usd(r.revenue) + ' revenue − ' + usd(r.expenses) + ' expenses' + (r.hasLoss ? ' (expenses exceed revenue — net profit shown as $0)' : '');
+    $('rNetProfit').textContent = usd(r.netProfit);
+    $('dOther').textContent = r.otherIncome > 0 ? 'W-2 wages / other taxable income' : 'No other income entered';
+    $('rOther').textContent = usd(r.otherIncome);
+    $('rHalfSE').textContent = usd(-r.halfSE);
+    $('dStd').textContent = r.status + ' · 2026';
+    $('rStd').textContent = usd(-r.standardDeduction);
+    $('rTaxableBeforeQBI').textContent = usd(r.taxableBeforeQBI);
+    $('dQBI').textContent = '20% of ' + usd(r.qbi) + ' QBI, capped at 20% of taxable income (' + usd(r.qbiCap) + ')';
+    $('rQBI').textContent = usd(-r.qbiDeduction);
+    $('rTaxable').textContent = usd(r.taxableAfterQBI);
+    $('dBracket').textContent = r.federalIncomeTax > 0
+      ? 'Top bracket ' + pctStr(r.marginalRate, 0) + ' · ' + pctStr(r.averageIncomeTaxRate, 1) + ' average on taxable income'
+      : 'No federal income tax at this income';
+    $('rIncomeTax').textContent = usd(r.federalIncomeTax);
+    if (!r.hasSE) {
+      $('dSE').textContent = 'Net earnings under $400 — no self-employment tax';
+    } else {
+      $('dSE').textContent = '15.3% × 92.35% of ' + usd(r.netProfit) + ' (Social Security ' + usd(r.ssTax) + ' + Medicare ' + usd(r.medicareTax) + (r.addlMedicare > 0 ? ' + extra 0.9% ' + usd(r.addlMedicare) : '') + ')';
+    }
+    $('rSE').textContent = usd(r.seTax);
+    $('rTotal').textContent = usd(r.totalTax);
+    $('rSetAside').textContent = pctStr(r.effectiveOnRevenue, 1);
+    $('rRateProfit').textContent = pctStr(r.effectiveOnProfit, 1);
+    $('rAfterTax').textContent = usd(r.afterTaxProfit);
+
+    $('q1').textContent = usd(r.quarterly);
+    $('q2').textContent = usd(r.quarterly);
+    $('q3').textContent = usd(r.quarterly);
+    $('q4').textContent = usd(r.quarterly);
+    $('qTotal').textContent = usd(r.totalTax);
+
+    $('qbiNote').textContent = r.aboveQbiThreshold
+      ? 'Your taxable income before QBI (' + usd(r.taxableBeforeQBI) + ') is above the 2026 QBI threshold of ' + usd(r.qbiThreshold) + ' for ' + r.status.toLowerCase() + ' filers. This estimate still shows the simplified 20% deduction — above the threshold, specified service businesses (consulting, coaching and similar) phase out of the deduction and other businesses are limited by W-2 wages. Check with a tax professional.'
+      : 'QBI estimate assumes the simplified 20% deduction applies (2026 taxable income before QBI up to $201,750 single and head of household, $403,500 married filing jointly). Above that, or for specified service businesses such as consulting, the deduction phases out or is limited by W-2 wages.';
+
+    var v = $('verdict');
+    if (r.payment <= 0) {
+      v.className = 'verdict neutral';
+      v.textContent = 'Enter a payment amount to see how much to set aside for taxes.';
+    } else if (r.totalTax <= 0) {
+      v.className = 'verdict neutral';
+      v.textContent = 'No federal tax is estimated at this profit — nothing to set aside from this payment.';
+    } else {
+      v.className = 'verdict ok';
+      v.textContent = 'Move ' + usd(r.paymentSetAside) + ' to your tax savings — that is ' + pctStr(r.effectiveOnRevenue, 1) + ' of this ' + usd(r.payment) + ' payment. ' + usd(r.paymentLeft) + ' is left over.';
+    }
+  }
+
+  ['filingStatus','revenue','expenses','otherIncome','payment'].forEach(function(id){
+    $(id).addEventListener('input', render);
+    $(id).addEventListener('change', render);
+  });
+  render();
+})();
+</script>
+</body>
+</html>
