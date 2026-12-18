@@ -352,6 +352,13 @@ Break-even occup.  = fixed costs ÷ [(1 − fee %) × (rate + cleaning fee ÷ av
     if (r.netProfit >= 0) {
       v.className = 'verdict ok';
       v.textContent = 'Profitable at ' + num(r.occupancyPct) + '% occupancy — ' + usd(r.netProfit) + ' a month after every cost.';
+    } else if (r.nights <= 0) {
+      v.className = 'verdict bad';
+      if (r.breakEvenOccupancy !== null) {
+        v.textContent = 'No nights booked — fixed costs are not covered. At ' + usd(r.nightlyRate) + ' a night you need about ' + pctStr(r.breakEvenOccupancy / 100, 1) + ' occupancy (≈' + num(r.breakEvenOccupancy / 100 * r.availableNights) + ' nights a month) to break even.';
+      } else {
+        v.textContent = 'No nights booked — and at ' + usd(r.nightlyRate) + ' a night this property cannot break even at any occupancy.';
+      }
     } else {
       v.className = 'verdict bad';
       v.textContent = 'Losing ' + usd(Math.abs(r.netProfit)) + ' a month at these numbers — you need ' + usd(r.breakEvenNightly) + ' a night at this occupancy to break even.';
