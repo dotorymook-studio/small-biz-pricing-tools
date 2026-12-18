@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Airbnb Profit Calculator — ADR, Occupancy &amp; Net Profit</title>
+<meta name="description" content="Free short-term rental profit calculator. Enter nightly rate, occupancy, fees and fixed costs to see monthly net profit, profit per night and break-even nightly rate.">
+<link rel="canonical" href="https://dotorymook-studio.github.io/small-biz-pricing-tools/airbnb-profit-calculator.html">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#1B3A5C">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Small Biz Pricing Tools">
+<meta property="og:title" content="Airbnb Profit Calculator — ADR, Occupancy &amp; Net Profit">
+<meta property="og:description" content="See monthly and annual net profit, profit per night, break-even nightly rate and break-even occupancy after platform fees, cleaning and fixed costs.">
+<meta property="og:url" content="https://dotorymook-studio.github.io/small-biz-pricing-tools/airbnb-profit-calculator.html">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://dotorymook-studio.github.io/small-biz-pricing-tools/og_image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Airbnb Profit Calculator — ADR, Occupancy &amp; Net Profit">
+<meta name="twitter:description" content="Net profit, profit per night, break-even rate and break-even occupancy for your short-term rental. Free, no sign-up.">
+<meta name="twitter:image" content="https://dotorymook-studio.github.io/small-biz-pricing-tools/og_image.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231B3A5C'/%3E%3Ctext x='32' y='45' font-size='38' font-family='Arial,sans-serif' font-weight='700' text-anchor='middle' fill='%23fff'%3E%24%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","@id":"https://dotorymook-studio.github.io/small-biz-pricing-tools/airbnb-profit-calculator.html#app","name":"Short-Term Rental ADR, Occupancy & Net Profit Calculator","url":"https://dotorymook-studio.github.io/small-biz-pricing-tools/airbnb-profit-calculator.html","description":"Free short-term rental profit calculator for Airbnb and VRBO hosts. Enter nightly rate, occupancy, cleaning fees, platform fees and fixed costs to see monthly and annual net profit, profit per night, break-even nightly rate and break-even occupancy.","applicationCategory":"BusinessApplication","applicationSubCategory":"Profit Calculator","operatingSystem":"Web browser (desktop and mobile)","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"featureList":["Monthly and annual net profit","Profit per night and profit margin","Break-even nightly rate","Break-even occupancy","Annual cash-on-cash return"],"inLanguage":"en-US","publisher":{"@type":"Organization","name":"LedgerKitDesign","url":"https://ledgerkitdesign.gumroad.com"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How is net profit calculated for a short-term rental?","acceptedAnswer":{"@type":"Answer","text":"Gross booking revenue is nightly rate × nights booked plus cleaning fees collected. Subtract platform fees, cleaning and supplies for each turnover, and your monthly fixed costs (mortgage, property tax, insurance, utilities). What is left is net profit — shown per month, per year and per night."}},{"@type":"Question","name":"Why is ADR different from the effective nightly revenue?","acceptedAnswer":{"@type":"Answer","text":"ADR is your nightly rate without the cleaning fee. Effective nightly revenue spreads the cleaning fees you collect across the nights booked. Keeping the cleaning fee apart stops a high cleaning fee from making your nightly rate look better than it is — and the cleaning fee still has to cover the actual cleaning cost."}},{"@type":"Question","name":"What is the break-even occupancy?","acceptedAnswer":{"@type":"Answer","text":"It is the share of available nights you need to book at your current nightly rate to cover every monthly cost. Below it, the property loses money; above it, each extra night adds profit after fees and supplies."}},{"@type":"Question","name":"What platform fee should I enter?","acceptedAnswer":{"@type":"Answer","text":"It depends on your platform and plan. Many Airbnb hosts on a host-only fee pay 15%; some pay 3% on simplified pricing, and VRBO fees differ. Enter the fee percentage shown on your own payout statement."}},{"@type":"Question","name":"Is this calculator affiliated with Airbnb or VRBO?","acceptedAnswer":{"@type":"Answer","text":"No. Airbnb and VRBO are trademarks of their respective owners. This is an independent planning calculator from LedgerKitDesign and is not affiliated with or endorsed by them."}},{"@type":"Question","name":"Is this calculator free, and is my data private?","acceptedAnswer":{"@type":"Answer","text":"Yes, it is free and there is no sign-up. Everything runs in your browser; nothing you type is sent anywhere."}}]}]}
+</script>
+</head>
+<body>
+<header class="site">
+  <div class="hwrap">
+    <a class="brand" href="./">Small Biz Pricing Tools</a>
+    <span class="byline">by LedgerKitDesign</span>
+    <nav aria-label="Calculators">
+      <a href="./">All calculators</a>
+      <a href="cleaning-pricing-calculator.html">Cleaning</a>
+      <a href="pet-grooming-pricing-calculator.html">Pet grooming</a>
+      <a href="handyman-estimate-calculator.html">Handyman</a>
+      <a href="airbnb-profit-calculator.html" aria-current="page">Airbnb</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <p class="crumb"><a href="./">← All free calculators</a></p>
+  <div class="kicker">Short-term rental · Free calculator</div>
+  <h1>Short-Term Rental ADR, Occupancy &amp; Net Profit Calculator</h1>
+  <p class="lead">Enter your nightly rate, occupancy, cleaning fees, platform fees and fixed costs to see your real net profit per month and per year, profit per night, break-even nightly rate and break-even occupancy. No sign-up; everything runs in your browser.</p>
+
+  <div class="calc-grid">
+    <section class="card" aria-labelledby="inputs-h">
+      <h2 id="inputs-h">Your rental</h2>
+      <fieldset>
+        <legend>Bookings</legend>
+        <div class="grid2">
+          <div class="field">
+            <label for="nightlyRate">Nightly rate / ADR ($)</label>
+            <input id="nightlyRate" type="number" inputmode="decimal" value="150" min="0" step="5">
+            <div class="hint">Excludes the cleaning fee.</div>
+          </div>
+          <div class="field">
+            <label for="occupancyPct">Occupancy (%)</label>
+            <input id="occupancyPct" type="number" inputmode="decimal" value="50" min="0" max="100" step="1">
+          </div>
+          <div class="field">
+            <label for="availableNights">Available nights per month</label>
+            <input id="availableNights" type="number" inputmode="decimal" value="30" min="1" max="31" step="1">
+          </div>
+          <div class="field">
+            <label for="avgStay">Average stay (nights)</label>
+            <input id="avgStay" type="number" inputmode="decimal" value="3" min="1" step="1">
+          </div>
+          <div class="field">
+            <label for="cleaningFee">Cleaning fee charged per stay ($)</label>
+            <input id="cleaningFee" type="number" inputmode="decimal" value="75" min="0" step="5">
+          </div>
+          <div class="field">
+            <label for="platformFeePct">Platform fee (%)</label>
+            <input id="platformFeePct" type="number" inputmode="decimal" value="15" min="0" max="90" step="0.5">
+            <div class="hint">Host-only service fee is often 15% — use the % from your own payout statement.</div>
+          </div>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Costs per turnover</legend>
+        <div class="grid2">
+          <div class="field">
+            <label for="cleaningCost">Cleaning cost per turnover ($)</label>
+            <input id="cleaningCost" type="number" inputmode="decimal" value="55" min="0" step="5">
+            <div class="hint">What you pay the cleaner, or your own time.</div>
+          </div>
+          <div class="field">
+            <label for="suppliesPerTurn">Supplies per turnover ($)</label>
+            <input id="suppliesPerTurn" type="number" inputmode="decimal" value="8" min="0" step="1">
+            <div class="hint">Linens, toiletries, coffee, restocking.</div>
+          </div>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Monthly fixed costs</legend>
+        <div class="grid2">
+          <div class="field">
+            <label for="fixedMortgage">Mortgage / rent ($)</label>
+            <input id="fixedMortgage" type="number" inputmode="decimal" value="900" min="0" step="50">
+          </div>
+          <div class="field">
+            <label for="fixedTax">Property tax &amp; insurance ($)</label>
+            <input id="fixedTax" type="number" inputmode="decimal" value="300" min="0" step="25">
+          </div>
+          <div class="field">
+            <label for="fixedUtilities">Utilities &amp; internet ($)</label>
+            <input id="fixedUtilities" type="number" inputmode="decimal" value="200" min="0" step="25">
+          </div>
+          <div class="field">
+            <label for="fixedOther">Other monthly costs ($)</label>
+            <input id="fixedOther" type="number" inputmode="decimal" value="50" min="0" step="10">
+            <div class="hint">Software, lawn care, permits, subscriptions.</div>
+          </div>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Optional</legend>
+        <div class="field">
+          <label for="cashInvested">Cash invested ($) — down payment + closing costs</label>
+          <input id="cashInvested" type="number" inputmode="decimal" value="60000" min="0" step="1000">
+          <div class="hint">Used only for the annual cash-on-cash return.</div>
+        </div>
+      </fieldset>
+    </section>
+
+    <section class="card result" aria-labelledby="result-h">
+      <div class="result-head">
+        <div>
+          <div class="kicker" id="result-h">Net profit per month</div>
+          <div class="big" id="netProfit" aria-live="polite">$466</div>
+          <p class="sub" id="netNote">$5,595 a year · 17.8% margin</p>
+        </div>
+        <span class="pill" id="perNightPill">$31 / night</span>
+      </div>
+      <div class="verdict ok" id="verdict" aria-live="polite">Profitable at 50% occupancy — $466 a month after every cost.</div>
+      <table class="breakdown">
+        <caption>Monthly money flow</caption>
+        <tbody>
+          <tr><td>Nights booked <span class="det" id="dNights">50% × 30 available</span></td><td id="rNights">15</td></tr>
+          <tr><td>Stays (turnovers) <span class="det" id="dStays">15 nights ÷ 3-night average</span></td><td id="rStays">5</td></tr>
+          <tr><td>Nightly revenue</td><td id="rNightlyRev">$2,250</td></tr>
+          <tr><td>Cleaning fees collected</td><td id="rCleaningRev">$375</td></tr>
+          <tr class="sum"><td>Gross booking revenue</td><td id="rGross">$2,625</td></tr>
+          <tr><td>Platform fees <span class="det" id="dPlatform">15% of gross revenue</span></td><td id="rPlatform" class="neg">−$394</td></tr>
+          <tr><td>Cleaning &amp; supplies <span class="det" id="dTurnover">5 turnovers × $63</span></td><td id="rTurnover" class="neg">−$315</td></tr>
+          <tr><td>Fixed costs (all monthly)</td><td id="rFixed" class="neg">−$1,450</td></tr>
+          <tr class="sum"><td>Net profit / month</td><td id="rNet" class="pos">$466</td></tr>
+          <tr class="minor"><td>Net profit / year</td><td id="rAnnual">$5,595</td></tr>
+        </tbody>
+      </table>
+      <table class="breakdown">
+        <caption>Per night &amp; break-even</caption>
+        <tbody>
+          <tr><td>Effective nightly revenue <span class="det">nightly rate + cleaning fees spread over nights</span></td><td id="rEffNightly">$175</td></tr>
+          <tr><td>Profit per night</td><td id="rPerNight" class="pos">$31</td></tr>
+          <tr><td>Break-even nightly rate <span class="det">at this occupancy</span></td><td id="rBeNightly">$113</td></tr>
+          <tr><td>Break-even occupancy <span class="det">at this nightly rate</span></td><td id="rBeOcc">37.8%</td></tr>
+          <tr><td>Annual cash-on-cash return</td><td id="rCash">9.3%</td></tr>
+        </tbody>
+      </table>
+    </section>
+  </div>
+
+  <aside class="cta" aria-labelledby="cta-h">
+    <div class="kicker">Full spreadsheet · Google Sheets &amp; Excel</div>
+    <h2 id="cta-h">Want the full 10-tab Google Sheets &amp; Excel OS (Client Tracker, Invoices &amp; Annual Tax Summary)?</h2>
+    <p>This calculator checks one month. The <b>Short-Term Rental Host Finance OS</b> keeps every property, booking, payout, expense, invoice and month in one file — with the same profit-per-night and break-even logic built in.</p>
+    <ul class="ticks">
+      <li>10 linked tabs: Properties, Quote, Bookings, Expenses, Payouts, Dashboard, Annual &amp; Mileage</li>
+      <li>Works in Google Sheets and Microsoft Excel — no macros, no subscription</li>
+      <li>Instant download: .xlsx + plain-English PDF guide, with example rows filled in</li>
+    </ul>
+    <div class="btnrow">
+      <a class="btn primary" id="cta-gumroad" href="https://ledgerkitdesign.gumroad.com/l/short-term-rental-host-finance-os/LAUNCH30" target="_blank" rel="noopener">Get it on Gumroad — $12.60</a>
+      <a class="btn ghost" id="cta-etsy" href="https://www.etsy.com/listing/4643167279/airbnb-host-spreadsheet-google-sheets" target="_blank" rel="noopener">View on Etsy</a>
+    </div>
+    <p class="fine"><s>$18</s> <b>$12.60</b> with 30% off code <code>LAUNCH30</code> on Gumroad · Etsy shop sale 30% off · Instant digital download.</p>
+  </aside>
+
+  <section class="section" aria-labelledby="how-h">
+    <h2 id="how-h">How the short-term rental profit calculator works</h2>
+    <div class="explain">
+      <div><b>1 · Nights &amp; turnovers</b><span>Occupancy × available nights gives nights booked; divide by your average stay for the number of cleanings.</span></div>
+      <div><b>2 · Fees &amp; turnover costs</b><span>The platform fee comes off gross revenue (nightly rate plus cleaning fees); cleaning and supplies are charged on every turnover.</span></div>
+      <div><b>3 · Profit &amp; break-even</b><span>Subtract fixed costs to see net profit — then find the nightly rate and occupancy where profit hits zero.</span></div>
+    </div>
+    <pre class="formula">Nights booked      = available nights per month × occupancy %
+Stays (turnovers)  = nights booked ÷ average stay
+Gross revenue      = nights booked × nightly rate + stays × cleaning fee
+Platform fees      = gross revenue × platform fee %
+Net profit / month = gross revenue − platform fees − stays × (cleaning cost + supplies) − fixed costs
+Break-even nightly = [(fixed costs + turnover costs) ÷ (1 − fee %) − stays × cleaning fee] ÷ nights booked
+Break-even occup.  = fixed costs ÷ [(1 − fee %) × (rate + cleaning fee ÷ avg stay) − turnover cost ÷ avg stay] ÷ available nights</pre>
+    <p class="note">Estimates only. Airbnb and VRBO are trademarks of their respective owners; this calculator is independent and not affiliated with or endorsed by them. Tax rules for short-term rentals vary by country and state — check with a tax professional. Cleaning fees are assumed to be charged on every stay.</p>
+  </section>
+
+  <section class="section" aria-labelledby="faq-h">
+    <h2 id="faq-h">Short-term rental profit FAQ</h2>
+    <details>
+      <summary>How is net profit calculated for a short-term rental?</summary>
+      <p>Gross booking revenue is nightly rate × nights booked plus cleaning fees collected. Subtract platform fees, cleaning and supplies for each turnover, and your monthly fixed costs (mortgage, property tax, insurance, utilities). What is left is net profit — shown per month, per year and per night.</p>
+    </details>
+    <details>
+      <summary>Why is ADR different from the effective nightly revenue?</summary>
+      <p>ADR is your nightly rate without the cleaning fee. Effective nightly revenue spreads the cleaning fees you collect across the nights booked. Keeping the cleaning fee apart stops a high cleaning fee from making your nightly rate look better than it is — and the cleaning fee still has to cover the actual cleaning cost.</p>
+    </details>
+    <details>
+      <summary>What is the break-even occupancy?</summary>
+      <p>It is the share of available nights you need to book at your current nightly rate to cover every monthly cost. Below it, the property loses money; above it, each extra night adds profit after fees and supplies.</p>
+    </details>
+    <details>
+      <summary>What platform fee should I enter?</summary>
+      <p>It depends on your platform and plan. Many Airbnb hosts on a host-only fee pay 15%; some pay 3% on simplified pricing, and VRBO fees differ. Enter the fee percentage shown on your own payout statement.</p>
+    </details>
+    <details>
+      <summary>Is this calculator affiliated with Airbnb or VRBO?</summary>
+      <p>No. Airbnb and VRBO are trademarks of their respective owners. This is an independent planning calculator from LedgerKitDesign and is not affiliated with or endorsed by them.</p>
+    </details>
+    <details>
+      <summary>Is this calculator free, and is my data private?</summary>
+      <p>Yes, it is free and there is no sign-up. Everything runs in your browser; nothing you type is sent anywhere.</p>
+    </details>
+  </section>
+
+  <section class="section" aria-labelledby="rel-h">
+    <h2 id="rel-h">More free calculators</h2>
+    <div class="related">
+      <a href="cleaning-pricing-calculator.html">Cleaning quote calculator</a>
+      <a href="pet-grooming-pricing-calculator.html">Pet grooming pricing calculator</a>
+      <a href="handyman-estimate-calculator.html">Handyman estimate calculator</a>
+      <a href="./">All calculators</a>
+    </div>
+  </section>
+</main>
+<footer class="site">
+  <div class="fwrap">
+    <p><b>Small Biz Pricing Tools</b> by <a href="https://ledgerkitdesign.gumroad.com" target="_blank" rel="noopener">LedgerKitDesign</a> · Free calculators for planning only — estimates, not tax, legal or accounting advice.</p>
+    <p>© 2026 LedgerKitDesign. Airbnb and VRBO are trademarks of their respective owners; this site is not affiliated with or endorsed by them.</p>
+  </div>
+</footer>
+<script>
+(function(){
+  var $ = function(id){ return document.getElementById(id); };
+  var usd = function(n){ return (n < 0 ? '−$' : '$') + Math.round(Math.abs(n)).toLocaleString('en-US'); };
+  var num = function(n){ return (Math.round(n * 10) / 10).toLocaleString('en-US'); };
+  var pctStr = function(x, d){ return (x * 100).toFixed(d === undefined ? 1 : d) + '%'; };
+
+  /* ==CALC-START== */
+  function calcAirbnb(p) {
+    var nightlyRate = Math.max(0, Number(p.nightlyRate) || 0);
+    var availableNights = Math.min(31, Math.max(1, Number(p.availableNights) || 30));
+    var occ = Math.min(1, Math.max(0, (Number(p.occupancyPct) || 0) / 100));
+    var cleaningFee = Math.max(0, Number(p.cleaningFee) || 0);
+    var avgStay = Math.max(1, Number(p.avgStay) || 1);
+    var feeRate = Math.min(0.9, Math.max(0, (Number(p.platformFeePct) || 0) / 100));
+    var cleaningCost = Math.max(0, Number(p.cleaningCost) || 0);
+    var suppliesPerTurn = Math.max(0, Number(p.suppliesPerTurn) || 0);
+    var fixedCosts = Math.max(0, Number(p.fixedCosts) || 0);
+    var cashInvested = Math.max(0, Number(p.cashInvested) || 0);
+
+    var nights = availableNights * occ;
+    var stays = nights / avgStay;
+    var nightlyRevenue = nights * nightlyRate;
+    var cleaningRevenue = stays * cleaningFee;
+    var grossRevenue = nightlyRevenue + cleaningRevenue;
+    var platformFee = grossRevenue * feeRate;
+    var netRevenue = grossRevenue - platformFee;
+    var turnoverPerStay = cleaningCost + suppliesPerTurn;
+    var turnoverCosts = stays * turnoverPerStay;
+    var netProfit = netRevenue - turnoverCosts - fixedCosts;
+    var profitMargin = grossRevenue > 0 ? netProfit / grossRevenue : 0;
+    var profitPerNight = nights > 0 ? netProfit / nights : 0;
+    var effectiveNightly = nights > 0 ? grossRevenue / nights : 0;
+
+    var breakEvenNightly = 0;
+    if (nights > 0) {
+      breakEvenNightly = ((fixedCosts + turnoverCosts) / Math.max(0.05, 1 - feeRate) - stays * cleaningFee) / nights;
+      if (breakEvenNightly < 0) breakEvenNightly = 0;
+    }
+
+    var breakEvenOccupancy = null;
+    var perNightMargin = (1 - feeRate) * (nightlyRate + cleaningFee / avgStay) - turnoverPerStay / avgStay;
+    if (perNightMargin > 0) {
+      breakEvenOccupancy = Math.min(100, (fixedCosts / perNightMargin) / availableNights * 100);
+    } else if (fixedCosts === 0) {
+      breakEvenOccupancy = 0;
+    }
+
+    var annualProfit = netProfit * 12;
+    var cashOnCash = cashInvested > 0 ? annualProfit / cashInvested : null;
+
+    return {
+      nightlyRate: nightlyRate, availableNights: availableNights, occupancyPct: occ * 100,
+      cleaningFee: cleaningFee, avgStay: avgStay, platformFeePct: feeRate * 100,
+      cleaningCost: cleaningCost, suppliesPerTurn: suppliesPerTurn, fixedCosts: fixedCosts, cashInvested: cashInvested,
+      nights: nights, stays: stays, nightlyRevenue: nightlyRevenue, cleaningRevenue: cleaningRevenue,
+      grossRevenue: grossRevenue, platformFee: platformFee, netRevenue: netRevenue,
+      turnoverPerStay: turnoverPerStay, turnoverCosts: turnoverCosts, netProfit: netProfit,
+      profitMargin: profitMargin, profitPerNight: profitPerNight, effectiveNightly: effectiveNightly,
+      breakEvenNightly: breakEvenNightly, breakEvenOccupancy: breakEvenOccupancy,
+      breakEvenImpossible: breakEvenOccupancy === null,
+      annualProfit: annualProfit, cashOnCash: cashOnCash
+    };
+  }
+  /* ==CALC-END== */
+
+  function render() {
+    var p = {
+      nightlyRate: $('nightlyRate').value, occupancyPct: $('occupancyPct').value,
+      availableNights: $('availableNights').value, cleaningFee: $('cleaningFee').value,
+      avgStay: $('avgStay').value, platformFeePct: $('platformFeePct').value,
+      cleaningCost: $('cleaningCost').value, suppliesPerTurn: $('suppliesPerTurn').value,
+      fixedCosts: (Number($('fixedMortgage').value) || 0) + (Number($('fixedTax').value) || 0) + (Number($('fixedUtilities').value) || 0) + (Number($('fixedOther').value) || 0),
+      cashInvested: $('cashInvested').value
+    };
+    var r = calcAirbnb(p);
+
+    $('netProfit').textContent = usd(r.netProfit);
+    $('netProfit').style.color = r.netProfit < 0 ? 'var(--warn)' : '';
+    $('netNote').textContent = usd(r.annualProfit) + ' a year · ' + pctStr(r.profitMargin, 1) + ' margin';
+    $('perNightPill').textContent = usd(r.profitPerNight) + ' / night';
+
+    $('dNights').textContent = num(r.occupancyPct) + '% × ' + r.availableNights + ' available';
+    $('rNights').textContent = num(r.nights);
+    $('dStays').textContent = num(r.nights) + ' nights ÷ ' + r.avgStay + '-night average';
+    $('rStays').textContent = num(r.stays);
+    $('rNightlyRev').textContent = usd(r.nightlyRevenue);
+    $('rCleaningRev').textContent = usd(r.cleaningRevenue);
+    $('rGross').textContent = usd(r.grossRevenue);
+    $('dPlatform').textContent = num(r.platformFeePct) + '% of gross revenue';
+    $('rPlatform').textContent = r.platformFee > 0 ? '−' + usd(r.platformFee) : '$0';
+    $('dTurnover').textContent = num(r.stays) + ' turnovers × ' + usd(r.turnoverPerStay);
+    $('rTurnover').textContent = r.turnoverCosts > 0 ? '−' + usd(r.turnoverCosts) : '$0';
+    $('rFixed').textContent = r.fixedCosts > 0 ? '−' + usd(r.fixedCosts) : '$0';
+    $('rNet').textContent = usd(r.netProfit);
+    $('rNet').className = r.netProfit >= 0 ? 'pos' : 'neg';
+    $('rAnnual').textContent = usd(r.annualProfit);
+
+    $('rEffNightly').textContent = usd(r.effectiveNightly);
+    $('rPerNight').textContent = usd(r.profitPerNight);
+    $('rPerNight').className = r.profitPerNight >= 0 ? 'pos' : 'neg';
+    $('rBeNightly').textContent = r.nights > 0 ? usd(r.breakEvenNightly) : '—';
+    $('rBeOcc').textContent = r.breakEvenImpossible ? 'Not reachable at this rate' : pctStr(r.breakEvenOccupancy / 100, 1);
+    $('rCash').textContent = r.cashOnCash === null ? '—' : pctStr(r.cashOnCash, 1);
+
+    var v = $('verdict');
+    if (r.netProfit >= 0) {
+      v.className = 'verdict ok';
+      v.textContent = 'Profitable at ' + num(r.occupancyPct) + '% occupancy — ' + usd(r.netProfit) + ' a month after every cost.';
+    } else {
+      v.className = 'verdict bad';
+      v.textContent = 'Losing ' + usd(Math.abs(r.netProfit)) + ' a month at these numbers — you need ' + usd(r.breakEvenNightly) + ' a night at this occupancy to break even.';
+    }
+  }
+
+  ['nightlyRate','occupancyPct','availableNights','cleaningFee','avgStay','platformFeePct','cleaningCost','suppliesPerTurn','fixedMortgage','fixedTax','fixedUtilities','fixedOther','cashInvested'].forEach(function(id){
+    $(id).addEventListener('input', render);
+    $(id).addEventListener('change', render);
+  });
+  render();
+})();
+</script>
+</body>
+</html>
