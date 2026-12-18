@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pet Grooming Pricing Calculator — Mobile &amp; Salon (Free)</title>
+<meta name="description" content="Free pet grooming pricing calculator for mobile groomers and salons. Add grooming time, drive time, mileage and supplies to get a floor price, suggested groom price and profit.">
+<link rel="canonical" href="https://dotorymook-studio.github.io/small-biz-pricing-tools/pet-grooming-pricing-calculator.html">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#1B3A5C">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Small Biz Pricing Tools">
+<meta property="og:title" content="Pet Grooming Pricing Calculator — Mobile &amp; Salon (Free)">
+<meta property="og:description" content="Price each groom from grooming time, de-matting, drive time, mileage and supplies. Mobile or salon, with a floor price and your real profit.">
+<meta property="og:url" content="https://dotorymook-studio.github.io/small-biz-pricing-tools/pet-grooming-pricing-calculator.html">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://dotorymook-studio.github.io/small-biz-pricing-tools/og_image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Pet Grooming Pricing Calculator — Mobile &amp; Salon (Free)">
+<meta name="twitter:description" content="Price each groom from grooming time, drive time, mileage and supplies. Get a floor price, suggested price and profit.">
+<meta name="twitter:image" content="https://dotorymook-studio.github.io/small-biz-pricing-tools/og_image.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231B3A5C'/%3E%3Ctext x='32' y='45' font-size='38' font-family='Arial,sans-serif' font-weight='700' text-anchor='middle' fill='%23fff'%3E%24%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","@id":"https://dotorymook-studio.github.io/small-biz-pricing-tools/pet-grooming-pricing-calculator.html#app","name":"Mobile & Salon Pet Grooming Pricing Calculator","url":"https://dotorymook-studio.github.io/small-biz-pricing-tools/pet-grooming-pricing-calculator.html","description":"Free pet grooming pricing calculator for mobile groomers and salons. Enter grooming time, de-matting, drive time, mileage, supplies, overhead and target margin to get a floor price, a suggested groom price and your profit.","applicationCategory":"BusinessApplication","applicationSubCategory":"Pricing Calculator","operatingSystem":"Web browser (desktop and mobile)","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"featureList":["Mobile or salon mode","Drive time and mileage cost (IRS rate)","De-matting and extra handling time","Floor price and suggested groom price","Profit and profit per grooming hour"],"inLanguage":"en-US","publisher":{"@type":"Organization","name":"LedgerKitDesign","url":"https://ledgerkitdesign.gumroad.com"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do mobile groomers price drive time and mileage?","acceptedAnswer":{"@type":"Answer","text":"The calculator adds round-trip drive time at your hourly pay rate and mileage at the IRS business rate — 76 cents per mile for July 1 to December 31, 2026 (72.5 cents for January 1 to June 30, 2026). Untick mobile for a salon groom and both become zero."}},{"@type":"Question","name":"How should I price de-matting or a difficult coat?","acceptedAnswer":{"@type":"Answer","text":"Add the extra minutes you expect to spend to the De-matting / extra handling field. The calculator turns that time into labour cost and raises both the floor price and the suggested groom price."}},{"@type":"Question","name":"What profit margin should a pet groomer aim for?","acceptedAnswer":{"@type":"Answer","text":"A common target is 30–40% after all costs and overhead. Test your own numbers — the calculator shows the profit margin at any price you type in."}},{"@type":"Question","name":"Does the calculator work for a salon without mobile visits?","acceptedAnswer":{"@type":"Answer","text":"Yes. Untick Mobile grooming and the drive time and miles fields are disabled and costed at $0, so you get a salon-only floor price and suggested price."}},{"@type":"Question","name":"Is this calculator free, and is my data private?","acceptedAnswer":{"@type":"Answer","text":"Yes, it is free and there is no sign-up. Everything runs in your browser; nothing you type is sent anywhere."}}]}]}
+</script>
+</head>
+<body>
+<header class="site">
+  <div class="hwrap">
+    <a class="brand" href="./">Small Biz Pricing Tools</a>
+    <span class="byline">by LedgerKitDesign</span>
+    <nav aria-label="Calculators">
+      <a href="./">All calculators</a>
+      <a href="cleaning-pricing-calculator.html">Cleaning</a>
+      <a href="pet-grooming-pricing-calculator.html" aria-current="page">Pet grooming</a>
+      <a href="handyman-estimate-calculator.html">Handyman</a>
+      <a href="airbnb-profit-calculator.html">Airbnb</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <p class="crumb"><a href="./">← All free calculators</a></p>
+  <div class="kicker">Pet grooming · Free calculator</div>
+  <h1>Mobile &amp; Salon Pet Grooming Pricing Calculator</h1>
+  <p class="lead">Price each groom from grooming time, de-matting, drive time, mileage and supplies. Get a floor price you should never go below, a suggested groom price and the profit you keep. Mobile or salon — no sign-up, everything runs in your browser.</p>
+
+  <div class="calc-grid">
+    <section class="card" aria-labelledby="inputs-h">
+      <h2 id="inputs-h">This groom</h2>
+      <fieldset>
+        <legend>The groom</legend>
+        <label class="chk" for="mobile"><input id="mobile" type="checkbox" checked> Mobile grooming — add drive time and mileage</label>
+        <div class="grid2">
+          <div class="field">
+            <label for="groomMin">Grooming time (minutes)</label>
+            <input id="groomMin" type="number" inputmode="decimal" value="90" min="0" max="600" step="5">
+            <div class="hint">Bath, dry, clip and finish.</div>
+          </div>
+          <div class="field">
+            <label for="extraMin">De-matting / extra handling (min)</label>
+            <input id="extraMin" type="number" inputmode="decimal" value="15" min="0" max="600" step="5">
+            <div class="hint">Extra time for matting, a difficult coat or a nervous pet.</div>
+          </div>
+          <div class="field">
+            <label for="payRate">Groomer pay ($ / hour)</label>
+            <input id="payRate" type="number" inputmode="decimal" value="20" min="0" step="0.5">
+            <div class="hint">What an hour of grooming labour costs you.</div>
+          </div>
+          <div class="field">
+            <label for="supplies">Shampoo, towels &amp; supplies ($ per groom)</label>
+            <input id="supplies" type="number" inputmode="decimal" value="8" min="0" step="1">
+          </div>
+          <div class="field">
+            <label for="driveMin">Drive time, round trip (min)</label>
+            <input id="driveMin" type="number" inputmode="decimal" value="30" min="0" step="5">
+          </div>
+          <div class="field">
+            <label for="miles">Miles, round trip</label>
+            <input id="miles" type="number" inputmode="decimal" value="20" min="0" step="1">
+            <div class="hint">Costed at the IRS business rate: 76¢/mile Jul 1–Dec 31, 2026 (72.5¢ Jan–Jun 2026).</div>
+          </div>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Your targets</legend>
+        <div class="grid2">
+          <div class="field">
+            <label for="overheadPct">Overhead (%)</label>
+            <input id="overheadPct" type="number" inputmode="decimal" value="15" min="0" max="90" step="1">
+            <div class="hint">Insurance, software, phone, marketing, equipment — not this groom&rsquo;s labour or supplies.</div>
+          </div>
+          <div class="field">
+            <label for="marginPct">Target profit margin (%)</label>
+            <input id="marginPct" type="number" inputmode="decimal" value="35" min="0" max="90" step="1">
+            <div class="hint">Kept from each groom after costs and overhead.</div>
+          </div>
+        </div>
+      </fieldset>
+    </section>
+
+    <section class="card result" aria-labelledby="result-h">
+      <div class="result-head">
+        <div>
+          <div class="kicker" id="result-h">Suggested groom price</div>
+          <div class="big" id="suggested" aria-live="polite">$137</div>
+          <p class="sub" id="suggestedNote">Covers $68 of costs, 15% overhead and a 35% margin.</p>
+        </div>
+        <span class="pill" id="marginPill">35% target margin</span>
+      </div>
+      <table class="breakdown">
+        <caption>Cost breakdown</caption>
+        <tbody>
+          <tr><td>Groomer labour <span class="det" id="dLabour">1.75 h × $20.00/h</span></td><td id="rLabour">$35</td></tr>
+          <tr><td>Drive time <span class="det" id="dDrive">30 min round trip × $20.00/h</span></td><td id="rDrive">$10</td></tr>
+          <tr><td>Mileage <span class="det" id="dMileage">20 mi × $0.76 IRS rate</span></td><td id="rMileage">$15</td></tr>
+          <tr><td>Supplies</td><td id="rSupplies">$8</td></tr>
+          <tr class="sum"><td>Cost before overhead</td><td id="rBase">$68</td></tr>
+          <tr><td>Overhead at suggested price <span class="det">15% of the price</span></td><td id="rOvhSug">$21</td></tr>
+          <tr><td>Profit at suggested price</td><td id="rProfitSug" class="pos">$48</td></tr>
+          <tr class="floor"><td>Floor price — never go below</td><td id="rFloor">$80</td></tr>
+        </tbody>
+      </table>
+      <div class="check">
+        <label for="yourPrice">Check a price you have in mind ($)</label>
+        <div class="inline">
+          <input id="yourPrice" type="number" inputmode="decimal" value="137" min="0" step="1" aria-describedby="verdict">
+          <button type="button" class="ghost" id="useSuggested">Use suggested</button>
+        </div>
+        <div class="verdict ok" id="verdict" aria-live="polite">Above your floor of $80 — at $137 you keep $48 (35.2% margin).</div>
+        <table class="breakdown">
+          <caption>At your price</caption>
+          <tbody>
+            <tr><td>Profit after costs &amp; overhead</td><td id="rProfit" class="pos">$48</td></tr>
+            <tr><td>Profit margin</td><td id="rMargin">35.2%</td></tr>
+            <tr><td>Overhead</td><td id="rOvh">$21</td></tr>
+            <tr><td>Revenue per grooming hour</td><td id="rHourlyRev">$78/h</td></tr>
+            <tr><td>Profit per grooming hour</td><td id="rHourlyProfit">$28/h</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+
+  <aside class="cta" aria-labelledby="cta-h">
+    <div class="kicker">Full spreadsheet · Google Sheets &amp; Excel</div>
+    <h2 id="cta-h">Want the full 10-tab Google Sheets &amp; Excel OS (Client Tracker, Invoices &amp; Annual Tax Summary)?</h2>
+    <p>This calculator prices one groom. The <b>Pet Grooming Finance &amp; Pricing OS</b> keeps every client, quote, groom, expense, invoice and month in one file — with the same floor-price logic built in.</p>
+    <ul class="ticks">
+      <li>10 linked tabs: Client Tracker (pet, breed, coat), Quote, Jobs, Expenses, Invoices, Dashboard, Annual &amp; Mileage</li>
+      <li>Works in Google Sheets and Microsoft Excel — no macros, no subscription</li>
+      <li>Instant download: .xlsx + plain-English PDF guide, with example rows filled in</li>
+    </ul>
+    <div class="btnrow">
+      <a class="btn primary" id="cta-gumroad" href="https://ledgerkitdesign.gumroad.com/l/pet-grooming-finance-os/LAUNCH30" target="_blank" rel="noopener">Get it on Gumroad — $12.60</a>
+      <a class="btn ghost" id="cta-etsy" href="https://www.etsy.com/listing/4643084973/pet-grooming-business-spreadsheet-google" target="_blank" rel="noopener">View on Etsy</a>
+    </div>
+    <p class="fine"><s>$18</s> <b>$12.60</b> with 30% off code <code>LAUNCH30</code> on Gumroad · Etsy shop sale 30% off · Instant digital download.</p>
+  </aside>
+
+  <section class="section" aria-labelledby="how-h">
+    <h2 id="how-h">How the pet grooming pricing calculator works</h2>
+    <div class="explain">
+      <div><b>1 · Time is the biggest cost</b><span>Grooming minutes plus de-matting minutes, turned into labour at your groomer pay rate.</span></div>
+      <div><b>2 · Mobile adds drive time &amp; miles</b><span>Round-trip drive time at the same hourly rate, plus mileage at the IRS business rate. Salon grooms skip both.</span></div>
+      <div><b>3 · Floor and suggested price</b><span>The floor covers every cost and overhead. The suggested price adds your target margin on top.</span></div>
+    </div>
+    <pre class="formula">Labour cost  = (grooming minutes + de-matting minutes) ÷ 60 × pay rate
+Drive cost   = drive minutes ÷ 60 × pay rate          (mobile only)
+Mileage cost = round-trip miles × $0.76               (mobile only, IRS Jul–Dec 2026 rate)
+Cost         = labour + drive + mileage + supplies
+Floor price  = cost ÷ (1 − overhead %)
+Suggested    = cost ÷ (1 − overhead % − target margin %)</pre>
+    <p class="note">Estimates only. Mileage is a cost estimate at the IRS standard business rate; check the current rate on irs.gov before you file.</p>
+  </section>
+
+  <section class="section" aria-labelledby="faq-h">
+    <h2 id="faq-h">Pet grooming pricing FAQ</h2>
+    <details>
+      <summary>How do mobile groomers price drive time and mileage?</summary>
+      <p>The calculator adds round-trip drive time at your hourly pay rate and mileage at the IRS business rate — 76¢/mile for Jul 1–Dec 31, 2026 (72.5¢/mile for Jan 1–Jun 30, 2026). Untick mobile for a salon groom and both become zero.</p>
+    </details>
+    <details>
+      <summary>How should I price de-matting or a difficult coat?</summary>
+      <p>Add the extra minutes you expect to spend to the &ldquo;De-matting / extra handling&rdquo; field. The calculator turns that time into labour cost and raises both the floor price and the suggested groom price.</p>
+    </details>
+    <details>
+      <summary>What profit margin should a pet groomer aim for?</summary>
+      <p>A common target is 30–40% after all costs and overhead. Test your own numbers — the calculator shows the profit margin at any price you type in.</p>
+    </details>
+    <details>
+      <summary>Does the calculator work for a salon without mobile visits?</summary>
+      <p>Yes. Untick &ldquo;Mobile grooming&rdquo; and the drive time and miles fields are disabled and costed at $0, so you get a salon-only floor price and suggested price.</p>
+    </details>
+    <details>
+      <summary>Is this calculator free, and is my data private?</summary>
+      <p>Yes, it is free and there is no sign-up. Everything runs in your browser; nothing you type is sent anywhere.</p>
+    </details>
+  </section>
+
+  <section class="section" aria-labelledby="rel-h">
+    <h2 id="rel-h">More free calculators</h2>
+    <div class="related">
+      <a href="cleaning-pricing-calculator.html">Cleaning quote calculator</a>
+      <a href="handyman-estimate-calculator.html">Handyman estimate calculator</a>
+      <a href="airbnb-profit-calculator.html">Airbnb profit calculator</a>
+      <a href="./">All calculators</a>
+    </div>
+  </section>
+</main>
+<footer class="site">
+  <div class="fwrap">
+    <p><b>Small Biz Pricing Tools</b> by <a href="https://ledgerkitdesign.gumroad.com" target="_blank" rel="noopener">LedgerKitDesign</a> · Free calculators for planning only — estimates, not tax, legal or accounting advice.</p>
+    <p>© 2026 LedgerKitDesign.</p>
+  </div>
+</footer>
+<script>
+(function(){
+  var $ = function(id){ return document.getElementById(id); };
+  var usd = function(n){ return (n < 0 ? '−$' : '$') + Math.round(Math.abs(n)).toLocaleString('en-US'); };
+  var usd2 = function(n){ return (n < 0 ? '−$' : '$') + Math.abs(n).toLocaleString('en-US', {minimumFractionDigits:2, maximumFractionDigits:2}); };
+  var pctStr = function(x, d){ return (x * 100).toFixed(d === undefined ? 1 : d) + '%'; };
+
+  /* ==CALC-START== */
+  var MILEAGE_RATE = 0.76; /* IRS business standard mileage rate, Jul 1 - Dec 31, 2026 (72.5c for Jan-Jun 2026) */
+
+  function calcGrooming(p) {
+    var mobile = !(p.mobile === false || p.mobile === 0 || p.mobile === 'false' || p.mobile === '0');
+    var payRate = Math.max(0, Number(p.payRate) || 0);
+    var groomMin = Math.max(0, Number(p.groomMin) || 0);
+    var extraMin = Math.max(0, Number(p.extraMin) || 0);
+    var driveMin = mobile ? Math.max(0, Number(p.driveMin) || 0) : 0;
+    var miles = mobile ? Math.max(0, Number(p.miles) || 0) : 0;
+    var supplies = Math.max(0, Number(p.supplies) || 0);
+    var ovh = Math.min(0.9, Math.max(0, (Number(p.overheadPct) || 0) / 100));
+    var margin = Math.min(0.9, Math.max(0, (Number(p.marginPct) || 0) / 100));
+
+    var workMin = groomMin + extraMin;
+    var workHrs = workMin / 60;
+    var labour = workHrs * payRate;
+    var driveCost = (driveMin / 60) * payRate;
+    var mileageCost = miles * MILEAGE_RATE;
+    var baseCost = labour + driveCost + mileageCost + supplies;
+    var floor = baseCost / (1 - ovh);
+    var suggested = baseCost / Math.max(0.05, 1 - ovh - margin);
+    var suggestedRound = Math.ceil(suggested);
+    var price = Math.max(0, Number(p.yourPrice) || 0);
+    var overhead = price * ovh;
+    var profit = price - baseCost - overhead;
+    var profitMargin = price > 0 ? profit / price : 0;
+
+    return {
+      mobile: mobile, payRate: payRate, groomMin: groomMin, extraMin: extraMin, workMin: workMin, workHrs: workHrs,
+      driveMin: driveMin, miles: miles, suppliesCost: supplies,
+      labour: labour, driveCost: driveCost, mileageCost: mileageCost, baseCost: baseCost,
+      overheadPct: ovh * 100, marginPct: margin * 100,
+      floor: floor, suggested: suggested, suggestedRound: suggestedRound,
+      suggestedOverhead: suggested * ovh,
+      suggestedProfit: suggested - baseCost - suggested * ovh,
+      price: price, overhead: overhead, profit: profit, profitMargin: profitMargin,
+      belowFloor: price > 0 && price < floor,
+      revenuePerGroomHour: workHrs > 0 ? price / workHrs : 0,
+      profitPerGroomHour: workHrs > 0 ? profit / workHrs : 0
+    };
+  }
+  /* ==CALC-END== */
+
+  var priceTouched = false;
+
+  function read() {
+    return {
+      mobile: $('mobile').checked, payRate: $('payRate').value, groomMin: $('groomMin').value,
+      extraMin: $('extraMin').value, driveMin: $('driveMin').value, miles: $('miles').value,
+      supplies: $('supplies').value, overheadPct: $('overheadPct').value, marginPct: $('marginPct').value,
+      yourPrice: $('yourPrice').value
+    };
+  }
+
+  function render() {
+    var p = read();
+    $('driveMin').disabled = !p.mobile;
+    $('miles').disabled = !p.mobile;
+
+    var r = calcGrooming(p);
+    if (!priceTouched) {
+      $('yourPrice').value = r.suggestedRound;
+      p.yourPrice = r.suggestedRound;
+      r = calcGrooming(p);
+    }
+    $('suggested').textContent = usd(r.suggestedRound);
+    $('suggestedNote').textContent = 'Covers ' + usd(r.baseCost) + ' of costs, ' + pctStr(r.overheadPct / 100, 0) + ' overhead and a ' + pctStr(r.marginPct / 100, 0) + ' margin.';
+    $('marginPill').textContent = pctStr(r.marginPct / 100, 0) + ' target margin';
+
+    $('dLabour').textContent = (r.workMin / 60).toFixed(2).replace(/\.?0+$/, '') + ' h (' + r.groomMin + ' + ' + r.extraMin + ' min) × ' + usd2(r.payRate) + '/h';
+    $('rLabour').textContent = usd(r.labour);
+    if (r.mobile) {
+      $('dDrive').textContent = r.driveMin + ' min round trip × ' + usd2(r.payRate) + '/h';
+      $('dMileage').textContent = r.miles + ' mi × $0.76 IRS rate';
+    } else {
+      $('dDrive').textContent = 'Salon groom — no drive time';
+      $('dMileage').textContent = 'Salon groom — no mileage';
+    }
+    $('rDrive').textContent = usd(r.driveCost);
+    $('rMileage').textContent = usd(r.mileageCost);
+    $('rSupplies').textContent = usd(r.suppliesCost);
+    $('rBase').textContent = usd(r.baseCost);
+    $('rOvhSug').textContent = usd(r.suggestedOverhead);
+    $('rProfitSug').textContent = usd(r.suggestedProfit);
+    $('rFloor').textContent = usd(r.floor);
+
+    $('rProfit').textContent = usd(r.profit);
+    $('rProfit').className = r.profit >= 0 ? 'pos' : 'neg';
+    $('rMargin').textContent = pctStr(r.profitMargin, 1);
+    $('rOvh').textContent = usd(r.overhead);
+    $('rHourlyRev').textContent = r.workHrs > 0 ? usd(r.revenuePerGroomHour) + '/h' : '—';
+    $('rHourlyProfit').textContent = r.workHrs > 0 ? usd(r.profitPerGroomHour) + '/h' : '—';
+
+    var v = $('verdict');
+    if (r.price <= 0) {
+      v.className = 'verdict neutral';
+      v.textContent = 'Enter a price to check profit and margin.';
+    } else if (r.belowFloor) {
+      v.className = 'verdict bad';
+      v.textContent = 'Below your floor price of ' + usd(r.floor) + ' — after overhead this groom ' + (r.profit < 0 ? 'loses ' + usd(Math.abs(r.profit)) : 'keeps only ' + usd(r.profit)) + '.';
+    } else {
+      v.className = 'verdict ok';
+      v.textContent = 'Above your floor of ' + usd(r.floor) + ' — at ' + usd(r.price) + ' you keep ' + usd(r.profit) + ' (' + pctStr(r.profitMargin, 1) + ' margin).';
+    }
+  }
+
+  $('yourPrice').addEventListener('input', function(){ priceTouched = true; render(); });
+  $('useSuggested').addEventListener('click', function(){ priceTouched = false; render(); });
+  ['mobile','payRate','groomMin','extraMin','driveMin','miles','supplies','overheadPct','marginPct'].forEach(function(id){
+    $(id).addEventListener('input', render);
+    $(id).addEventListener('change', render);
+  });
+  render();
+})();
+</script>
+</body>
+</html>
