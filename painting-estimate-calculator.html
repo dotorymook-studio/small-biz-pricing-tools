@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Painting Contractor Estimate &amp; Margin Calculator (Free)</title>
+<meta name="description" content="Free painting contractor estimate calculator. Enter area, coats, paint cost, crew-hours and target margin to get a suggested bid, break-even price and profit.">
+<link rel="canonical" href="https://dotorymook-studio.github.io/small-biz-pricing-tools/painting-estimate-calculator.html">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#1B3A5C">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Small Biz Pricing Tools">
+<meta property="og:title" content="Painting Contractor Estimate &amp; Margin Calculator (Free)">
+<meta property="og:description" content="Turn area, coats, paint gallons and crew-hours into a suggested painting bid with overhead, break-even price and real margin.">
+<meta property="og:url" content="https://dotorymook-studio.github.io/small-biz-pricing-tools/painting-estimate-calculator.html">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://dotorymook-studio.github.io/small-biz-pricing-tools/og_image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Painting Contractor Estimate &amp; Margin Calculator (Free)">
+<meta name="twitter:description" content="Get a suggested painting bid, bid per sq ft, break-even price and real margin for any job. Free, no sign-up.">
+<meta name="twitter:image" content="https://dotorymook-studio.github.io/small-biz-pricing-tools/og_image.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231B3A5C'/%3E%3Ctext x='32' y='45' font-size='38' font-family='Arial,sans-serif' font-weight='700' text-anchor='middle' fill='%23fff'%3E%24%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","@id":"https://dotorymook-studio.github.io/small-biz-pricing-tools/painting-estimate-calculator.html#app","name":"Painting Contractor Estimate & Margin Calculator","url":"https://dotorymook-studio.github.io/small-biz-pricing-tools/painting-estimate-calculator.html","description":"Free painting contractor estimate and margin calculator. Enter surface area, coats, paint coverage, paint cost, prep, crew-hours, crew rate, overhead and target profit margin to get paint gallons, job cost, suggested bid, bid per sq ft and break-even price.","applicationCategory":"BusinessApplication","applicationSubCategory":"Estimating Calculator","operatingSystem":"Web browser (desktop and mobile)","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"featureList":["Paint gallons from area, coats and coverage","Paint, labour, subcontractor and drive cost","Overhead loaded into job cost","Suggested bid at your target profit margin","Bid per sq ft, break-even price and profit per crew-hour"],"inLanguage":"en-US","publisher":{"@type":"Organization","name":"LedgerKitDesign","url":"https://ledgerkitdesign.gumroad.com"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do I calculate a painting bid?","acceptedAnswer":{"@type":"Answer","text":"Multiply the surface area by the number of coats and divide by the paint coverage to get gallons, then add prep and consumables for the materials cost. Add crew-hours times the crew rate, any subcontractor and drive cost to get total job cost. Add overhead, then divide by 1 minus your target profit margin. For example, a $2,958 break-even divided by 0.70 gives a $4,227 suggested bid at a 30% margin."}},{"@type":"Question","name":"How many gallons of paint do I need for a house painting job?","acceptedAnswer":{"@type":"Answer","text":"Multiply the paintable surface area by the number of coats, then divide by the coverage on the paint can — usually 300 to 400 sq ft per gallon per coat. The calculator rounds up to the next whole gallon, because you cannot buy part of a gallon. For example, 3,200 sq ft times 2 coats is 6,400 sq ft; divided by 350 gives 18.3, rounded up to 19 gallons."}},{"@type":"Question","name":"What should overhead be in a painting estimate?","acceptedAnswer":{"@type":"Answer","text":"Overhead is the cost of running the business that does not belong to one job: insurance, vehicle and fuel, tools, phone, advertising, software and permits. Many painting contractors use roughly 10 to 15% of job cost. Enter the percentage that matches your own last year of expenses, and keep it separate from your target profit margin."}},{"@type":"Question","name":"What is the difference between markup and profit margin?","acceptedAnswer":{"@type":"Answer","text":"Margin is the share of the final bid you keep, so you divide cost by 1 minus the margin. A 30% margin means cost divided by 0.70 — about 1.43 times cost — not cost plus 30%. Markup is a percentage added to cost, which gives a smaller margin than the same percentage suggests."}},{"@type":"Question","name":"Is this calculator free, and is my data private?","acceptedAnswer":{"@type":"Answer","text":"Yes, it is free and there is no sign-up. Everything runs in your browser; nothing you type is sent anywhere."}}]}]}
+</script>
+</head>
+<body>
+<header class="site">
+  <div class="hwrap">
+    <a class="brand" href="./">Small Biz Pricing Tools</a>
+    <span class="byline">by LedgerKitDesign</span>
+    <nav aria-label="Calculators">
+      <a href="./">All calculators</a>
+      <a href="cleaning-pricing-calculator.html">Cleaning</a>
+      <a href="pet-grooming-pricing-calculator.html">Pet grooming</a>
+      <a href="handyman-estimate-calculator.html">Handyman</a>
+      <a href="airbnb-profit-calculator.html">Airbnb</a>
+      <a href="lawn-care-pricing-calculator.html">Lawn care</a>
+      <a href="mobile-detailing-pricing-calculator.html">Detailing</a>
+      <a href="painting-estimate-calculator.html" aria-current="page">Painting</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <p class="crumb"><a href="./">← All free calculators</a></p>
+  <div class="kicker">Painting &amp; remodeling contractor · Free calculator</div>
+  <h1>Painting Contractor Estimate &amp; Margin Calculator</h1>
+  <p class="lead">Turn area, coats, paint gallons, crew-hours and overhead into a suggested bid at your target profit margin — plus bid per sq ft, break-even price and the profit you keep on any bid. No sign-up; everything runs in your browser.</p>
+
+  <div class="calc-grid">
+    <section class="card" aria-labelledby="inputs-h">
+      <h2 id="inputs-h">This painting job</h2>
+      <fieldset>
+        <legend>Surfaces &amp; paint</legend>
+        <div class="grid2">
+          <div class="field">
+            <label for="area">Surface area (sq ft)</label>
+            <input id="area" type="number" inputmode="decimal" value="3200" min="0" step="100">
+            <div class="hint">Paintable wall, ceiling, trim or exterior area.</div>
+          </div>
+          <div class="field">
+            <label for="coats">Number of coats</label>
+            <input id="coats" type="number" inputmode="decimal" value="2" min="1" max="10" step="1">
+          </div>
+          <div class="field">
+            <label for="coverage">Paint coverage (sq ft / gal, per coat)</label>
+            <input id="coverage" type="number" inputmode="decimal" value="350" min="1" step="10">
+            <div class="hint">Read the label — usually 300–400 sq ft per gallon per coat.</div>
+          </div>
+          <div class="field">
+            <label for="paintPrice">Paint &amp; primer cost per gallon ($)</label>
+            <input id="paintPrice" type="number" inputmode="decimal" value="45" min="0" step="1">
+          </div>
+          <div class="field">
+            <label for="prep">Prep &amp; consumables ($)</label>
+            <input id="prep" type="number" inputmode="decimal" value="85" min="0" step="5">
+            <div class="hint">Tape, plastic, caulk, sandpaper, trays.</div>
+          </div>
+          <div class="field">
+            <label for="prodRate">Benchmark production (sq ft / crew-hour, 1 coat)</label>
+            <input id="prodRate" type="number" inputmode="decimal" value="160" min="1" step="10">
+            <div class="hint">Used only to compare your planned crew-hours. 160 sq ft/h is a common interior benchmark.</div>
+          </div>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Crew &amp; travel</legend>
+        <div class="grid2">
+          <div class="field">
+            <label for="crewRate">Crew labour cost ($ / hour)</label>
+            <input id="crewRate" type="number" inputmode="decimal" value="28" min="0" step="1">
+            <div class="hint">What you pay a crew member or helper per hour.</div>
+          </div>
+          <div class="field">
+            <label for="crewHours">Crew-hours on site</label>
+            <input id="crewHours" type="number" inputmode="decimal" value="60" min="0" step="1">
+            <div class="hint">Crew size × hours each. Example: 2 workers × 30 h = 60 crew-hours.</div>
+          </div>
+          <div class="field">
+            <label for="sub">Subcontractor / specialist cost ($)</label>
+            <input id="sub" type="number" inputmode="decimal" value="0" min="0" step="25">
+            <div class="hint">Pressure washing, lift rental, drywall specialist.</div>
+          </div>
+          <div class="field">
+            <label for="miles">Drive miles (one way)</label>
+            <input id="miles" type="number" inputmode="decimal" value="14" min="0" step="1">
+            <div class="hint">Round trip is costed at the 2026 IRS rate: 76¢/mile Jul 1–Dec 31 (72.5¢ Jan–Jun).</div>
+          </div>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Overhead &amp; margin</legend>
+        <div class="grid2">
+          <div class="field">
+            <label for="overheadPct">Overhead (% of job cost)</label>
+            <input id="overheadPct" type="number" inputmode="decimal" value="12" min="0" max="90" step="1">
+            <div class="hint">Insurance, vehicle, phone, advertising, tools — spread across job cost.</div>
+          </div>
+          <div class="field">
+            <label for="marginPct">Target profit margin (%)</label>
+            <input id="marginPct" type="number" inputmode="decimal" value="30" min="0" max="90" step="1">
+            <div class="hint">Share of the final bid you keep after job cost and overhead.</div>
+          </div>
+        </div>
+      </fieldset>
+    </section>
+
+    <section class="card result" aria-labelledby="result-h">
+      <div class="result-head">
+        <div>
+          <div class="kicker" id="result-h">Suggested bid</div>
+          <div class="big" id="suggested" aria-live="polite">$4,227</div>
+          <p class="sub" id="suggestedNote">Covers $2,641 job cost + $317 overhead at a 30% target margin.</p>
+        </div>
+        <span class="pill" id="bidPill">$1.32 / sq ft</span>
+      </div>
+      <table class="breakdown">
+        <caption>Job cost breakdown</caption>
+        <tbody>
+          <tr><td>Paint &amp; materials <span class="det" id="dPaint">19 gal × $45.00 + $85 prep</span></td><td id="rPaint">$940</td></tr>
+          <tr><td>Crew labour <span class="det" id="dLabor">60 crew-hours × $28.00/h</span></td><td id="rLabor">$1,680</td></tr>
+          <tr><td>Subcontractor / specialist</td><td id="rSub">$0</td></tr>
+          <tr><td>Drive cost <span class="det" id="dDrive">14 mi one way × 2 × $0.76/mi</span></td><td id="rDrive">$21</td></tr>
+          <tr class="sum"><td>Total job cost</td><td id="rTotalCost">$2,641</td></tr>
+          <tr><td>Overhead <span class="det" id="dOverhead">12% of job cost</span></td><td id="rOverhead">$317</td></tr>
+          <tr class="floor"><td>Break-even price — never bid below</td><td id="rBreakEven">$2,958</td></tr>
+          <tr class="minor"><td>Benchmark crew-hours <span class="det" id="dBenchmark">6,400 sq ft-coats ÷ 160 sq ft/h</span></td><td id="rBenchmark">40.0 h</td></tr>
+          <tr class="minor"><td>Your crew-hours vs benchmark</td><td id="rBenchmarkGap">+20.0 h</td></tr>
+        </tbody>
+      </table>
+      <p class="note" id="benchmarkNote">You planned 60 crew-hours — 20.0 h above the 40.0 h benchmark at 160 sq ft/h.</p>
+      <div class="check">
+        <label for="yourPrice">Check a bid you have in mind ($)</label>
+        <div class="inline">
+          <input id="yourPrice" type="number" inputmode="decimal" value="4227" min="0" step="25" aria-describedby="verdict">
+          <button type="button" class="ghost" id="useSuggested">Use suggested</button>
+        </div>
+        <div class="verdict ok" id="verdict" aria-live="polite">Meets your 30.0% target — at $4,227 you keep $1,269 (30.0% margin).</div>
+        <table class="breakdown">
+          <caption>At your bid</caption>
+          <tbody>
+            <tr><td>Profit after job cost &amp; overhead</td><td id="rProfit" class="pos">$1,269</td></tr>
+            <tr><td>Profit margin</td><td id="rMargin">30.0%</td></tr>
+            <tr><td>Profit per crew-hour</td><td id="rProfitHour">$21/h</td></tr>
+            <tr><td>Bid per sq ft</td><td id="rBidSqft">$1.32</td></tr>
+            <tr><td>Gap vs suggested bid</td><td id="rGap">+$0</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+
+  <aside class="cta" aria-labelledby="cta-h">
+    <div class="kicker">Full spreadsheet · Google Sheets &amp; Excel</div>
+    <h2 id="cta-h">Want the full 10-tab Google Sheets &amp; Excel OS (Client Tracker, Invoices &amp; Annual Tax Summary)?</h2>
+    <p>This calculator bids one job. The <b>House Painter &amp; Remodeling Contractor Finance OS</b> keeps every client, bid, job, change order, expense, invoice and month in one file — with the same paint-gallon, crew-hour and target-margin logic built in.</p>
+    <ul class="ticks">
+      <li>10 linked tabs: Client Tracker, Quote, Jobs (with change orders), Expenses, Invoices, Dashboard, Annual &amp; Mileage</li>
+      <li>Works in Google Sheets and Microsoft Excel — no macros, no subscription</li>
+      <li>Instant download: .xlsx + plain-English PDF guide, with example rows filled in</li>
+    </ul>
+    <div class="btnrow">
+      <a class="btn primary" id="cta-gumroad" href="https://ledgerkitdesign.gumroad.com/l/painting-contractor-finance-os/LAUNCH30" target="_blank" rel="noopener">Get it on Gumroad — $12.60</a>
+      <a class="btn ghost" id="cta-etsy" href="https://www.etsy.com/listing/4643183350/painting-contractor-spreadsheet-google" target="_blank" rel="noopener">View on Etsy</a>
+    </div>
+    <p class="fine"><s>$18</s> <b>$12.60</b> with 30% off code <code>LAUNCH30</code> on Gumroad · Etsy shop sale 30% off · Instant digital download.</p>
+  </aside>
+
+  <section class="section" aria-labelledby="how-h">
+    <h2 id="how-h">How the painting estimate calculator works</h2>
+    <div class="explain">
+      <div><b>1 · Area &amp; coats to gallons</b><span>Surface area × coats gives total sq ft to cover. Divide by the paint's coverage and round up to whole gallons, then add paint price and prep.</span></div>
+      <div><b>2 · Build the job cost</b><span>Paint and prep + crew-hours × crew rate + subcontractor + round-trip drive cost. Overhead is then added as a % of job cost.</span></div>
+      <div><b>3 · Set the bid</b><span>Divide cost + overhead by 1 − target margin to get the suggested bid. Check any bid to see profit, margin and profit per crew-hour.</span></div>
+    </div>
+    <pre class="formula">Area × coats        = sq ft to cover
+Paint gallons       = round_up(sq ft to cover ÷ coverage per gallon)
+Paint &amp; materials   = gallons × paint price + prep &amp; consumables
+Crew labour         = crew-hours × crew rate
+Drive cost          = 2 × one-way miles × mileage rate
+Total job cost      = paint &amp; materials + crew labour + subcontractor + drive cost
+Overhead            = total job cost × overhead %
+Break-even price    = total job cost + overhead
+Suggested bid       = break-even ÷ (1 − target profit margin)
+Profit at your bid  = your bid − break-even</pre>
+    <p class="note">Estimates only. Paint coverage, crew production rates and local labour rates vary by surface and condition — use your own field numbers. Drive mileage uses the 2026 IRS business rate (76¢/mile Jul 1–Dec 31).</p>
+  </section>
+
+  <section class="section" aria-labelledby="faq-h">
+    <h2 id="faq-h">Painting estimate FAQ</h2>
+    <details>
+      <summary>How do I calculate a painting bid?</summary>
+      <p>Multiply the surface area by the number of coats and divide by the paint coverage to get gallons, then add prep and consumables for the materials cost. Add crew-hours × the crew rate, any subcontractor and drive cost to get total job cost. Add overhead, then divide by 1 − your target profit margin. For example, a $2,958 break-even divided by 0.70 gives a $4,227 suggested bid at a 30% margin.</p>
+    </details>
+    <details>
+      <summary>How many gallons of paint do I need for a house painting job?</summary>
+      <p>Multiply the paintable surface area by the number of coats, then divide by the coverage on the paint can — usually 300–400 sq ft per gallon per coat. The calculator rounds up to the next whole gallon, because you cannot buy part of a gallon. For example, 3,200 sq ft × 2 coats = 6,400 sq ft; ÷ 350 = 18.3, rounded up to 19 gallons.</p>
+    </details>
+    <details>
+      <summary>What should overhead be in a painting estimate?</summary>
+      <p>Overhead is the cost of running the business that does not belong to one job: insurance, vehicle and fuel, tools, phone, advertising, software and permits. Many painting contractors use roughly 10–15% of job cost. Enter the percentage that matches your own last year of expenses, and keep it separate from your target profit margin.</p>
+    </details>
+    <details>
+      <summary>What is the difference between markup and profit margin?</summary>
+      <p>Margin is the share of the final bid you keep, so you divide cost by 1 − the margin. A 30% margin means cost ÷ 0.70 — about 1.43× cost — not cost + 30%. Markup is a percentage added to cost, which gives a smaller margin than the same percentage suggests.</p>
+    </details>
+    <details>
+      <summary>Is this calculator free, and is my data private?</summary>
+      <p>Yes, it is free and there is no sign-up. Everything runs in your browser; nothing you type is sent anywhere.</p>
+    </details>
+  </section>
+
+  <section class="section" aria-labelledby="rel-h">
+    <h2 id="rel-h">More free calculators</h2>
+    <div class="related">
+      <a href="cleaning-pricing-calculator.html">Cleaning quote calculator</a>
+      <a href="pet-grooming-pricing-calculator.html">Pet grooming pricing calculator</a>
+      <a href="handyman-estimate-calculator.html">Handyman estimate calculator</a>
+      <a href="airbnb-profit-calculator.html">Airbnb profit calculator</a>
+      <a href="lawn-care-pricing-calculator.html">Lawn care quote calculator</a>
+      <a href="mobile-detailing-pricing-calculator.html">Mobile detailing pricing calculator</a>
+      <a href="./">All calculators</a>
+    </div>
+  </section>
+</main>
+<footer class="site">
+  <div class="fwrap">
+    <p><b>Small Biz Pricing Tools</b> by <a href="https://ledgerkitdesign.gumroad.com" target="_blank" rel="noopener">LedgerKitDesign</a> · Free calculators for planning only — estimates, not tax, legal or accounting advice.</p>
+    <p>© 2026 LedgerKitDesign.</p>
+  </div>
+</footer>
+<script>
+(function(){
+  var $ = function(id){ return document.getElementById(id); };
+  var usd = function(n){ return (n < 0 ? '−$' : '$') + Math.round(Math.abs(n)).toLocaleString('en-US'); };
+  var usd2 = function(n){ return (n < 0 ? '−$' : '$') + Math.abs(n).toLocaleString('en-US', {minimumFractionDigits:2, maximumFractionDigits:2}); };
+  var pctStr = function(x, d){ return (x * 100).toFixed(d === undefined ? 1 : d).replace('-', '−') + '%'; };
+  var signedUsd = function(n){ return (n >= 0 ? '+$' : '−$') + Math.abs(Math.round(n)).toLocaleString('en-US'); };
+
+  /* ==CALC-START== */
+  var MILEAGE_RATE = 0.76; /* IRS business standard mileage rate, Jul 1 - Dec 31, 2026 (72.5c for Jan-Jun 2026) */
+
+  function calcPainting(p) {
+    var area = Math.max(0, Number(p.area) || 0);
+    var coats = Math.max(0, Number(p.coats) || 0);
+    var coverage = Math.max(1, Number(p.coverage) || 1);
+    var paintPrice = Math.max(0, Number(p.paintPrice) || 0);
+    var prep = Math.max(0, Number(p.prep) || 0);
+    var crewRate = Math.max(0, Number(p.crewRate) || 0);
+    var crewHours = Math.max(0, Number(p.crewHours) || 0);
+    var sub = Math.max(0, Number(p.sub) || 0);
+    var miles = Math.max(0, Number(p.miles) || 0);
+    var prodRate = Math.max(1, Number(p.prodRate) || 1);
+    var ovh = Math.min(0.9, Math.max(0, (Number(p.overheadPct) || 0) / 100));
+    var margin = Math.min(0.9, Math.max(0, (Number(p.marginPct) || 0) / 100));
+
+    var areaCoats = area * coats;
+    var gallons = areaCoats > 0 ? Math.ceil(areaCoats / coverage - 1e-9) : 0;
+    var paintMaterials = gallons * paintPrice + prep;
+    var labor = crewHours * crewRate;
+    var driveCost = Math.round(2 * miles * MILEAGE_RATE * 100) / 100;
+    var totalCost = paintMaterials + labor + sub + driveCost;
+    var overhead = totalCost * ovh;
+    var breakEven = totalCost + overhead;
+    var rawSuggested = breakEven / Math.max(0.05, 1 - margin);
+    var suggestedRound = Math.max(Math.ceil(breakEven), Math.ceil(rawSuggested));
+    var suggestedProfit = suggestedRound - breakEven;
+    var suggestedMargin = suggestedRound > 0 ? suggestedProfit / suggestedRound : 0;
+    var benchmarkCrewHours = areaCoats > 0 ? areaCoats / prodRate : 0;
+    var benchmarkGap = crewHours - benchmarkCrewHours;
+
+    var price = Math.max(0, Number(p.yourPrice) || 0);
+    var profit = price - breakEven;
+    var profitMargin = price > 0 ? profit / price : 0;
+    var profitPerCrewHour = crewHours > 0 ? profit / crewHours : 0;
+    var bidPerSqft = area > 0 ? price / area : 0;
+
+    return {
+      area: area, coats: coats, coverage: coverage, areaCoats: areaCoats, gallons: gallons,
+      paintPrice: paintPrice, prep: prep, paintMaterials: paintMaterials,
+      crewRate: crewRate, crewHours: crewHours, labor: labor, sub: sub, miles: miles,
+      driveCost: driveCost, totalCost: totalCost, overheadPct: ovh * 100, overhead: overhead,
+      marginPct: margin * 100, breakEven: breakEven, suggested: rawSuggested, suggestedRound: suggestedRound,
+      suggestedProfit: suggestedProfit, suggestedMargin: suggestedMargin,
+      suggestedPerSqft: area > 0 ? suggestedRound / area : 0,
+      prodRate: prodRate, benchmarkCrewHours: benchmarkCrewHours, benchmarkGap: benchmarkGap,
+      price: price, profit: profit, profitMargin: profitMargin,
+      profitPerCrewHour: profitPerCrewHour, bidPerSqft: bidPerSqft,
+      belowBreakEven: price > 0 && price < breakEven,
+      belowTarget: price > 0 && price >= breakEven && profitMargin < margin - 1e-9,
+      mileageRate: MILEAGE_RATE
+    };
+  }
+  /* ==CALC-END== */
+
+  var priceTouched = false;
+
+  function read() {
+    return {
+      area: $('area').value, coats: $('coats').value, coverage: $('coverage').value,
+      paintPrice: $('paintPrice').value, prep: $('prep').value, prodRate: $('prodRate').value,
+      crewRate: $('crewRate').value, crewHours: $('crewHours').value, sub: $('sub').value,
+      miles: $('miles').value, overheadPct: $('overheadPct').value, marginPct: $('marginPct').value,
+      yourPrice: $('yourPrice').value
+    };
+  }
+
+  function trimNum(n) {
+    return (Math.round(n * 100) / 100).toLocaleString('en-US');
+  }
+
+  function render() {
+    var p = read();
+    var r = calcPainting(p);
+    if (!priceTouched) {
+      $('yourPrice').value = r.suggestedRound;
+      p.yourPrice = r.suggestedRound;
+      r = calcPainting(p);
+    }
+
+    $('suggested').textContent = usd(r.suggestedRound);
+    $('suggestedNote').textContent = 'Covers ' + usd(r.totalCost) + ' job cost + ' + usd(r.overhead) + ' overhead at a ' + pctStr(r.marginPct / 100, 0) + ' target margin.';
+    $('bidPill').textContent = r.area > 0 ? usd2(r.suggestedPerSqft) + ' / sq ft' : '— / sq ft';
+
+    $('dPaint').textContent = r.gallons + ' gal × ' + usd2(r.paintPrice) + ' + ' + usd(r.prep) + ' prep';
+    $('rPaint').textContent = usd(r.paintMaterials);
+    $('dLabor').textContent = trimNum(r.crewHours) + ' crew-hours × ' + usd2(r.crewRate) + '/h';
+    $('rLabor').textContent = usd(r.labor);
+    $('rSub').textContent = usd(r.sub);
+    $('dDrive').textContent = r.miles + ' mi one way × 2 × $' + r.mileageRate.toFixed(2) + '/mi';
+    $('rDrive').textContent = usd(r.driveCost);
+    $('rTotalCost').textContent = usd(r.totalCost);
+    $('dOverhead').textContent = pctStr(r.overheadPct / 100, 0) + ' of job cost';
+    $('rOverhead').textContent = usd(r.overhead);
+    $('rBreakEven').textContent = usd(r.breakEven);
+
+    $('dBenchmark').textContent = trimNum(r.areaCoats) + ' sq ft-coats ÷ ' + trimNum(r.prodRate) + ' sq ft/h';
+    $('rBenchmark').textContent = r.benchmarkCrewHours.toFixed(1) + ' h';
+    $('rBenchmarkGap').textContent = (r.benchmarkGap > 0 ? '+' : '') + r.benchmarkGap.toFixed(1).replace('-', '−') + ' h';
+    var bn = $('benchmarkNote');
+    if (r.areaCoats <= 0) {
+      bn.textContent = 'Enter the surface area and coats to see the crew-hours benchmark.';
+    } else if (Math.abs(r.benchmarkGap) < 0.05) {
+      bn.textContent = 'Your planned ' + trimNum(r.crewHours) + ' crew-hours match the ' + r.benchmarkCrewHours.toFixed(1) + ' h benchmark at ' + trimNum(r.prodRate) + ' sq ft/h.';
+    } else if (r.benchmarkGap > 0) {
+      bn.textContent = 'You planned ' + trimNum(r.crewHours) + ' crew-hours — ' + r.benchmarkGap.toFixed(1) + ' h above the ' + r.benchmarkCrewHours.toFixed(1) + ' h benchmark at ' + trimNum(r.prodRate) + ' sq ft/h.';
+    } else {
+      bn.textContent = 'You planned ' + trimNum(r.crewHours) + ' crew-hours — ' + Math.abs(r.benchmarkGap).toFixed(1) + ' h under the ' + r.benchmarkCrewHours.toFixed(1) + ' h benchmark at ' + trimNum(r.prodRate) + ' sq ft/h.';
+    }
+
+    $('rProfit').textContent = usd(r.profit);
+    $('rProfit').className = r.profit >= 0 ? 'pos' : 'neg';
+    $('rMargin').textContent = pctStr(r.profitMargin, 1);
+    $('rProfitHour').textContent = r.crewHours > 0 ? usd(r.profitPerCrewHour) + '/h' : '—';
+    $('rBidSqft').textContent = r.area > 0 ? usd2(r.bidPerSqft) : '—';
+    $('rGap').textContent = signedUsd(r.price - r.suggestedRound);
+
+    var v = $('verdict');
+    if (r.price <= 0) {
+      v.className = 'verdict neutral';
+      v.textContent = 'Enter a bid to check profit, margin and profit per crew-hour.';
+    } else if (r.belowBreakEven) {
+      v.className = 'verdict bad';
+      v.textContent = 'Below your break-even price of ' + usd(r.breakEven) + ' — this bid ' + (r.profit < 0 ? 'loses ' + usd(Math.abs(r.profit)) : 'keeps only ' + usd(r.profit)) + ' after overhead.';
+    } else if (r.belowTarget) {
+      v.className = 'verdict warn';
+      v.textContent = 'Above break-even, but under your ' + pctStr(r.marginPct / 100, 1) + ' target — at ' + usd(r.price) + ' you keep ' + usd(r.profit) + ' (' + pctStr(r.profitMargin, 1) + ' margin).';
+    } else {
+      v.className = 'verdict ok';
+      v.textContent = 'Meets your ' + pctStr(r.marginPct / 100, 1) + ' target — at ' + usd(r.price) + ' you keep ' + usd(r.profit) + ' (' + pctStr(r.profitMargin, 1) + ' margin).';
+    }
+  }
+
+  $('yourPrice').addEventListener('input', function(){ priceTouched = true; render(); });
+  $('useSuggested').addEventListener('click', function(){ priceTouched = false; render(); });
+  ['area','coats','coverage','paintPrice','prep','prodRate','crewRate','crewHours','sub','miles','overheadPct','marginPct'].forEach(function(id){
+    $(id).addEventListener('input', render);
+    $(id).addEventListener('change', render);
+  });
+  render();
+})();
+</script>
+</body>
+</html>
