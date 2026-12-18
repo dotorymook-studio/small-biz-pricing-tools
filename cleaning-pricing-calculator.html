@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>House Cleaning Pricing &amp; Profit Calculator (Free)</title>
+<meta name="description" content="Free house cleaning quote calculator. Enter cleaners, hours, drive time and supplies to get a floor price, a suggested quote and your real profit per job. No sign-up.">
+<link rel="canonical" href="https://dotorymook-studio.github.io/small-biz-pricing-tools/cleaning-pricing-calculator.html">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#1B3A5C">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Small Biz Pricing Tools">
+<meta property="og:title" content="House Cleaning Pricing &amp; Profit Calculator (Free)">
+<meta property="og:description" content="Turn cleaners, hours, drive time and supplies into a floor price, a suggested quote and your real profit per house.">
+<meta property="og:url" content="https://dotorymook-studio.github.io/small-biz-pricing-tools/cleaning-pricing-calculator.html">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://dotorymook-studio.github.io/small-biz-pricing-tools/og_image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="House Cleaning Pricing &amp; Profit Calculator (Free)">
+<meta name="twitter:description" content="Get a floor price, a suggested quote and your real profit for every house cleaning job. Free, no sign-up.">
+<meta name="twitter:image" content="https://dotorymook-studio.github.io/small-biz-pricing-tools/og_image.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231B3A5C'/%3E%3Ctext x='32' y='45' font-size='38' font-family='Arial,sans-serif' font-weight='700' text-anchor='middle' fill='%23fff'%3E%24%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","@id":"https://dotorymook-studio.github.io/small-biz-pricing-tools/cleaning-pricing-calculator.html#app","name":"House Cleaning Quote & Profit Calculator","url":"https://dotorymook-studio.github.io/small-biz-pricing-tools/cleaning-pricing-calculator.html","description":"Free house cleaning quote and profit calculator. Enter cleaners, hours, drive time, supplies, overhead and target margin to get a floor price, a suggested quote and your real profit per job.","applicationCategory":"BusinessApplication","applicationSubCategory":"Pricing Calculator","operatingSystem":"Web browser (desktop and mobile)","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"featureList":["Floor price (break-even after overhead)","Suggested quote from your target profit margin","Profit, profit margin and profit per on-site hour","Price per square foot","Works on phone and desktop, no sign-up"],"inLanguage":"en-US","publisher":{"@type":"Organization","name":"LedgerKitDesign","url":"https://ledgerkitdesign.gumroad.com"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How is the suggested cleaning price calculated?","acceptedAnswer":{"@type":"Answer","text":"The calculator adds cleaner labour, drive time and supplies, then divides by 1 minus your overhead % and target profit margin. For example, $83 of cost with 15% overhead and a 30% margin gives 83 ÷ (1 − 0.15 − 0.30) = about $151."}},{"@type":"Question","name":"What is a floor price?","acceptedAnswer":{"@type":"Answer","text":"The floor price is the break-even quote: it covers labour, drive time, supplies and overhead but leaves no profit. Any price below the floor loses money on that house."}},{"@type":"Question","name":"Should I charge for drive time?","acceptedAnswer":{"@type":"Answer","text":"Yes. If you spend 30 minutes driving to and from a job, that is half an hour you could have spent cleaning. The calculator adds drive time at your cleaner pay rate so the quote covers it."}},{"@type":"Question","name":"What overhead % should a house cleaner use?","acceptedAnswer":{"@type":"Answer","text":"Start with 10–20%. Overhead is every cost that does not belong to one job: insurance, software, phone, marketing, equipment, taxes and admin time. If you are not sure, look at last year's expenses and divide by revenue."}},{"@type":"Question","name":"Is this calculator free, and is my data private?","acceptedAnswer":{"@type":"Answer","text":"Yes, it is free and there is no sign-up. Everything runs in your browser; nothing you type is sent anywhere."}}]}]}
+</script>
+</head>
+<body>
+<header class="site">
+  <div class="hwrap">
+    <a class="brand" href="./">Small Biz Pricing Tools</a>
+    <span class="byline">by LedgerKitDesign</span>
+    <nav aria-label="Calculators">
+      <a href="./">All calculators</a>
+      <a href="cleaning-pricing-calculator.html" aria-current="page">Cleaning</a>
+      <a href="pet-grooming-pricing-calculator.html">Pet grooming</a>
+      <a href="handyman-estimate-calculator.html">Handyman</a>
+      <a href="airbnb-profit-calculator.html">Airbnb</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <p class="crumb"><a href="./">← All free calculators</a></p>
+  <div class="kicker">Cleaning business · Free calculator</div>
+  <h1>House Cleaning Quote &amp; Profit Calculator</h1>
+  <p class="lead">Enter the cleaners, hours, drive time and supplies for a house — get a floor price you should never go below, a suggested quote and the profit you actually keep. No sign-up; everything runs in your browser.</p>
+
+  <div class="calc-grid">
+    <section class="card" aria-labelledby="inputs-h">
+      <h2 id="inputs-h">Your job</h2>
+      <fieldset>
+        <legend>The job</legend>
+        <div class="grid2">
+          <div class="field">
+            <label for="cleaners">Cleaners on the job</label>
+            <input id="cleaners" type="number" inputmode="decimal" value="1" min="1" max="20" step="1">
+          </div>
+          <div class="field">
+            <label for="hours">Cleaning hours on site</label>
+            <input id="hours" type="number" inputmode="decimal" value="3" min="0" max="24" step="0.25">
+            <div class="hint">Hours per cleaner. Rule of thumb: about 1 hour per 1,000 sq ft for a maintenance clean.</div>
+          </div>
+          <div class="field">
+            <label for="payRate">Cleaner pay ($ / hour)</label>
+            <input id="payRate" type="number" inputmode="decimal" value="22" min="0" step="0.5">
+            <div class="hint">What an hour of cleaning labour costs you.</div>
+          </div>
+          <div class="field">
+            <label for="driveMin">Drive time, round trip (min)</label>
+            <input id="driveMin" type="number" inputmode="decimal" value="30" min="0" step="5">
+          </div>
+          <div class="field">
+            <label for="supplies">Supplies per job ($)</label>
+            <input id="supplies" type="number" inputmode="decimal" value="6" min="0" step="1">
+          </div>
+          <div class="field">
+            <label for="sqft">Home size (sq ft) — optional</label>
+            <input id="sqft" type="number" inputmode="decimal" value="1800" min="0" step="50">
+          </div>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Your targets</legend>
+        <div class="grid2">
+          <div class="field">
+            <label for="overheadPct">Overhead (%)</label>
+            <input id="overheadPct" type="number" inputmode="decimal" value="15" min="0" max="90" step="1">
+            <div class="hint">Everything that is not one job&rsquo;s labour or supplies: insurance, software, phone, marketing, equipment. 10–20% is typical.</div>
+          </div>
+          <div class="field">
+            <label for="marginPct">Target profit margin (%)</label>
+            <input id="marginPct" type="number" inputmode="decimal" value="30" min="0" max="90" step="1">
+            <div class="hint">Kept from each job after costs and overhead.</div>
+          </div>
+        </div>
+      </fieldset>
+    </section>
+
+    <section class="card result" aria-labelledby="result-h">
+      <div class="result-head">
+        <div>
+          <div class="kicker" id="result-h">Suggested quote</div>
+          <div class="big" id="suggested" aria-live="polite">$151</div>
+          <p class="sub" id="suggestedNote">Covers $83 of costs, 15% overhead and a 30% margin.</p>
+        </div>
+        <span class="pill" id="marginPill">30% target margin</span>
+      </div>
+      <table class="breakdown">
+        <caption>Cost breakdown</caption>
+        <tbody>
+          <tr><td>Cleaner labour <span class="det" id="dLabour">1 cleaner × 3 h × $22.00/h</span></td><td id="rLabour">$66</td></tr>
+          <tr><td>Drive time <span class="det" id="dDrive">30 min round trip × $22.00/h</span></td><td id="rDrive">$11</td></tr>
+          <tr><td>Supplies</td><td id="rSupplies">$6</td></tr>
+          <tr class="sum"><td>Cost before overhead</td><td id="rBase">$83</td></tr>
+          <tr><td>Overhead at suggested quote <span class="det">15% of the price</span></td><td id="rOvhSug">$23</td></tr>
+          <tr><td>Profit at suggested quote</td><td id="rProfitSug" class="pos">$45</td></tr>
+          <tr class="floor"><td>Floor price — never go below</td><td id="rFloor">$98</td></tr>
+        </tbody>
+      </table>
+      <div class="check">
+        <label for="yourPrice">Check a price you have in mind ($)</label>
+        <div class="inline">
+          <input id="yourPrice" type="number" inputmode="decimal" value="151" min="0" step="1" aria-describedby="verdict">
+          <button type="button" class="ghost" id="useSuggested">Use suggested</button>
+        </div>
+        <div class="verdict ok" id="verdict" aria-live="polite">Above your floor of $98 — at $151 you keep $45 (30.0% margin).</div>
+        <table class="breakdown">
+          <caption>At your price</caption>
+          <tbody>
+            <tr><td>Profit after costs &amp; overhead</td><td id="rProfit" class="pos">$45</td></tr>
+            <tr><td>Profit margin</td><td id="rMargin">30.0%</td></tr>
+            <tr><td>Overhead</td><td id="rOvh">$23</td></tr>
+            <tr><td>Revenue per on-site hour</td><td id="rHourlyRev">$50/h</td></tr>
+            <tr><td>Profit per on-site hour</td><td id="rHourlyProfit">$15/h</td></tr>
+            <tr><td>Price per sq ft</td><td id="rPerSqft">$0.08</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+
+  <aside class="cta" aria-labelledby="cta-h">
+    <div class="kicker">Full spreadsheet · Google Sheets &amp; Excel</div>
+    <h2 id="cta-h">Want the full 10-tab Google Sheets &amp; Excel OS (Client Tracker, Invoices &amp; Annual Tax Summary)?</h2>
+    <p>This calculator prices one job. The <b>Cleaning Business Finance &amp; Pricing OS</b> keeps every client, quote, job, expense, invoice and month in one file — with the same floor-price logic built in.</p>
+    <ul class="ticks">
+      <li>10 linked tabs: Client Tracker, Quote, Jobs, Expenses, Invoices, Dashboard, Annual &amp; Mileage</li>
+      <li>Works in Google Sheets and Microsoft Excel — no macros, no subscription</li>
+      <li>Instant download: .xlsx + plain-English PDF guide, with example rows filled in</li>
+    </ul>
+    <div class="btnrow">
+      <a class="btn primary" id="cta-gumroad" href="https://ledgerkitdesign.gumroad.com/l/cleaning-business-finance-os/LAUNCH30" target="_blank" rel="noopener">Get it on Gumroad — $12.60</a>
+      <a class="btn ghost" id="cta-etsy" href="https://www.etsy.com/listing/4643082757/cleaning-business-spreadsheet-google" target="_blank" rel="noopener">View on Etsy</a>
+    </div>
+    <p class="fine"><s>$18</s> <b>$12.60</b> with 30% off code <code>LAUNCH30</code> on Gumroad · Etsy shop sale 30% off · Instant digital download.</p>
+  </aside>
+
+  <section class="section" aria-labelledby="how-h">
+    <h2 id="how-h">How the house cleaning pricing calculator works</h2>
+    <div class="explain">
+      <div><b>1 · Add up the job cost</b><span>Cleaners × hours × pay, plus round-trip drive time at the same rate, plus supplies.</span></div>
+      <div><b>2 · Get a floor price</b><span>The lowest quote that still covers every cost and your overhead — below it, the job loses money.</span></div>
+      <div><b>3 · Quote with a margin</b><span>The suggested quote adds your target profit margin on top, so the price you send is the price you keep.</span></div>
+    </div>
+    <pre class="formula">Cost before overhead = (cleaners × hours + drive minutes ÷ 60) × pay rate + supplies
+Floor price          = cost ÷ (1 − overhead %)
+Suggested quote      = cost ÷ (1 − overhead % − target margin %)
+Profit at a price    = price − cost − (price × overhead %)</pre>
+    <p class="note">Estimates only. Insurance, local taxes and employment rules are your responsibility — check your numbers with an accountant before relying on them.</p>
+  </section>
+
+  <section class="section" aria-labelledby="faq-h">
+    <h2 id="faq-h">House cleaning pricing FAQ</h2>
+    <details>
+      <summary>How is the suggested cleaning price calculated?</summary>
+      <p>The calculator adds cleaner labour, drive time and supplies, then divides by 1 minus your overhead % and target profit margin. For example, $83 of cost with 15% overhead and a 30% margin gives 83 ÷ (1 − 0.15 − 0.30) = about $151.</p>
+    </details>
+    <details>
+      <summary>What is a floor price?</summary>
+      <p>The floor price is the break-even quote: it covers labour, drive time, supplies and overhead but leaves no profit. Any price below the floor loses money on that house.</p>
+    </details>
+    <details>
+      <summary>Should I charge for drive time?</summary>
+      <p>Yes. If you spend 30 minutes driving to and from a job, that is half an hour you could have spent cleaning. The calculator adds drive time at your cleaner pay rate so the quote covers it.</p>
+    </details>
+    <details>
+      <summary>What overhead % should a house cleaner use?</summary>
+      <p>Start with 10–20%. Overhead is every cost that does not belong to one job: insurance, software, phone, marketing, equipment, taxes and admin time. If you are not sure, look at last year&rsquo;s expenses and divide by revenue.</p>
+    </details>
+    <details>
+      <summary>Is this calculator free, and is my data private?</summary>
+      <p>Yes, it is free and there is no sign-up. Everything runs in your browser; nothing you type is sent anywhere.</p>
+    </details>
+  </section>
+
+  <section class="section" aria-labelledby="rel-h">
+    <h2 id="rel-h">More free calculators</h2>
+    <div class="related">
+      <a href="pet-grooming-pricing-calculator.html">Pet grooming pricing calculator</a>
+      <a href="handyman-estimate-calculator.html">Handyman estimate calculator</a>
+      <a href="airbnb-profit-calculator.html">Airbnb profit calculator</a>
+      <a href="./">All calculators</a>
+    </div>
+  </section>
+</main>
+<footer class="site">
+  <div class="fwrap">
+    <p><b>Small Biz Pricing Tools</b> by <a href="https://ledgerkitdesign.gumroad.com" target="_blank" rel="noopener">LedgerKitDesign</a> · Free calculators for planning only — estimates, not tax, legal or accounting advice.</p>
+    <p>© 2026 LedgerKitDesign.</p>
+  </div>
+</footer>
+<script>
+(function(){
+  var $ = function(id){ return document.getElementById(id); };
+  var usd = function(n){ return (n < 0 ? '−$' : '$') + Math.round(Math.abs(n)).toLocaleString('en-US'); };
+  var usd2 = function(n){ return (n < 0 ? '−$' : '$') + Math.abs(n).toLocaleString('en-US', {minimumFractionDigits:2, maximumFractionDigits:2}); };
+  var pctStr = function(x, d){ return (x * 100).toFixed(d === undefined ? 1 : d) + '%'; };
+
+  /* ==CALC-START== */
+  function calcCleaning(p) {
+    var cleaners = Math.max(1, Math.floor(Number(p.cleaners) || 1));
+    var hours = Math.max(0, Number(p.hours) || 0);
+    var payRate = Math.max(0, Number(p.payRate) || 0);
+    var driveMin = Math.max(0, Number(p.driveMin) || 0);
+    var supplies = Math.max(0, Number(p.supplies) || 0);
+    var sqft = Math.max(0, Number(p.sqft) || 0);
+    var ovh = Math.min(0.9, Math.max(0, (Number(p.overheadPct) || 0) / 100));
+    var margin = Math.min(0.9, Math.max(0, (Number(p.marginPct) || 0) / 100));
+
+    var labour = cleaners * hours * payRate;
+    var drive = (driveMin / 60) * payRate;
+    var baseCost = labour + drive + supplies;
+    var floor = baseCost / (1 - ovh);
+    var suggested = baseCost / Math.max(0.05, 1 - ovh - margin);
+    var suggestedRound = Math.ceil(suggested);
+    var price = Math.max(0, Number(p.yourPrice) || 0);
+    var overhead = price * ovh;
+    var profit = price - baseCost - overhead;
+    var profitMargin = price > 0 ? profit / price : 0;
+
+    return {
+      cleaners: cleaners, hours: hours, payRate: payRate, driveMin: driveMin, supplies: supplies, sqft: sqft,
+      labour: labour, drive: drive, suppliesCost: supplies, baseCost: baseCost,
+      overheadPct: ovh * 100, marginPct: margin * 100,
+      floor: floor, suggested: suggested, suggestedRound: suggestedRound,
+      suggestedOverhead: suggested * ovh,
+      suggestedProfit: suggested - baseCost - suggested * ovh,
+      price: price, overhead: overhead, profit: profit, profitMargin: profitMargin,
+      belowFloor: price > 0 && price < floor,
+      revenuePerOnSiteHour: hours > 0 ? price / hours : 0,
+      profitPerOnSiteHour: hours > 0 ? profit / hours : 0,
+      pricePerSqft: sqft > 0 ? price / sqft : 0
+    };
+  }
+  /* ==CALC-END== */
+
+  var priceTouched = false;
+
+  function read() {
+    return {
+      cleaners: $('cleaners').value, hours: $('hours').value, payRate: $('payRate').value,
+      driveMin: $('driveMin').value, supplies: $('supplies').value, sqft: $('sqft').value,
+      overheadPct: $('overheadPct').value, marginPct: $('marginPct').value, yourPrice: $('yourPrice').value
+    };
+  }
+
+  function render() {
+    var p = read();
+    var r = calcCleaning(p);
+    if (!priceTouched) {
+      $('yourPrice').value = r.suggestedRound;
+      p.yourPrice = r.suggestedRound;
+      r = calcCleaning(p);
+    }
+    $('suggested').textContent = usd(r.suggestedRound);
+    $('suggestedNote').textContent = 'Covers ' + usd(r.baseCost) + ' of costs, ' + pctStr(r.overheadPct / 100, 0) + ' overhead and a ' + pctStr(r.marginPct / 100, 0) + ' margin.';
+    $('marginPill').textContent = pctStr(r.marginPct / 100, 0) + ' target margin';
+
+    $('dLabour').textContent = r.cleaners + ' cleaner' + (r.cleaners > 1 ? 's' : '') + ' × ' + r.hours + ' h × ' + usd2(r.payRate) + '/h';
+    $('rLabour').textContent = usd(r.labour);
+    $('dDrive').textContent = r.driveMin + ' min round trip × ' + usd2(r.payRate) + '/h';
+    $('rDrive').textContent = usd(r.drive);
+    $('rSupplies').textContent = usd(r.suppliesCost);
+    $('rBase').textContent = usd(r.baseCost);
+    $('rOvhSug').textContent = usd(r.suggestedOverhead);
+    $('rProfitSug').textContent = usd(r.suggestedProfit);
+    $('rFloor').textContent = usd(r.floor);
+
+    $('rProfit').textContent = usd(r.profit);
+    $('rProfit').className = r.profit >= 0 ? 'pos' : 'neg';
+    $('rMargin').textContent = pctStr(r.profitMargin, 1);
+    $('rOvh').textContent = usd(r.overhead);
+    $('rHourlyRev').textContent = r.hours > 0 ? usd(r.revenuePerOnSiteHour) + '/h' : '—';
+    $('rHourlyProfit').textContent = r.hours > 0 ? usd(r.profitPerOnSiteHour) + '/h' : '—';
+    $('rPerSqft').textContent = r.sqft > 0 ? usd2(r.pricePerSqft) : '—';
+
+    var v = $('verdict');
+    if (r.price <= 0) {
+      v.className = 'verdict neutral';
+      v.textContent = 'Enter a price to check profit and margin.';
+    } else if (r.belowFloor) {
+      v.className = 'verdict bad';
+      v.textContent = 'Below your floor price of ' + usd(r.floor) + ' — after overhead this job ' + (r.profit < 0 ? 'loses ' + usd(Math.abs(r.profit)) : 'keeps only ' + usd(r.profit)) + '.';
+    } else {
+      v.className = 'verdict ok';
+      v.textContent = 'Above your floor of ' + usd(r.floor) + ' — at ' + usd(r.price) + ' you keep ' + usd(r.profit) + ' (' + pctStr(r.profitMargin, 1) + ' margin).';
+    }
+  }
+
+  $('yourPrice').addEventListener('input', function(){ priceTouched = true; render(); });
+  $('useSuggested').addEventListener('click', function(){ priceTouched = false; render(); });
+  ['cleaners','hours','payRate','driveMin','supplies','sqft','overheadPct','marginPct'].forEach(function(id){
+    $(id).addEventListener('input', render);
+    $(id).addEventListener('change', render);
+  });
+  render();
+})();
+</script>
+</body>
+</html>
