@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dotorymook-studio.github.io/small-biz-pricing-tools/sitemap.xml
