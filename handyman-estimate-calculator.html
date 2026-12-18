@@ -305,10 +305,10 @@ Profit at a price = price − labour − materials − permits − subcontractor
     var serviceCost = labour + fees + sub;
     var totalCost = serviceCost + materials;
     var denom = Math.max(0.05, 1 - ovh - margin);
-    var rawSuggested = serviceCost / denom + materialsCharge;
-    var suggested = Math.max(minFee, rawSuggested);
-    var suggestedRound = Math.ceil(suggested);
     var floor = totalCost / (1 - ovh);
+    var rawSuggested = serviceCost / denom + materialsCharge;
+    var suggested = Math.max(rawSuggested, floor, minFee);
+    var suggestedRound = Math.ceil(suggested);
     var price = Math.max(0, Number(p.yourPrice) || 0);
     var overhead = price * ovh;
     var profit = price - totalCost - overhead;
@@ -318,7 +318,7 @@ Profit at a price = price − labour − materials − permits − subcontractor
       workers: workers, hours: hours, onSiteHours: onSiteHours, driveHours: driveHours, billedHours: billedHours,
       labour: labour, materials: materials, materialsCharge: materialsCharge, fees: fees, sub: sub,
       serviceCost: serviceCost, totalCost: totalCost, minFee: minFee, markupPct: markup * 100,
-      minFeeApplied: minFee > 0 && minFee > rawSuggested,
+      minFeeApplied: minFee > 0 && minFee > rawSuggested && minFee >= floor,
       overheadPct: ovh * 100, marginPct: margin * 100,
       floor: floor, suggested: suggested, suggestedRound: suggestedRound,
       suggestedOverhead: suggested * ovh,
