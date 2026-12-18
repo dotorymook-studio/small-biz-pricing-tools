@@ -135,12 +135,13 @@
           <tr class="floor"><td>Floor price — never go below</td><td id="rFloor">$77</td></tr>
           <tr><td>Suggested service price <span class="det" id="dFactor">Weekly ×1.08 · lawn size ×1.00</span></td><td id="rBaseSuggested">$85</td></tr>
           <tr><td>Add-ons charged</td><td id="rAddOns">$0</td></tr>
+          <tr class="minor"><td>Minimum total quote (floor + add-ons)</td><td id="rFloorQuote">$77</td></tr>
           <tr class="sum"><td>Suggested total quote</td><td id="rSuggestedTotal">$85</td></tr>
         </tbody>
       </table>
       <p class="note" id="minFeeNote" hidden></p>
       <div class="check">
-        <label for="yourPrice">Check a price you have in mind ($)</label>
+        <label for="yourPrice">Check a total quote you have in mind ($)</label>
         <div class="inline">
           <input id="yourPrice" type="number" inputmode="decimal" value="85" min="0" step="5" aria-describedby="verdict">
           <button type="button" class="ghost" id="useSuggested">Use suggested</button>
@@ -149,8 +150,8 @@
         <table class="breakdown">
           <caption>At your price</caption>
           <tbody>
-            <tr><td>Expenses after your labour (drive + supplies + overhead)</td><td id="rExpenses">$21</td></tr>
-            <tr><td>What you keep before tax</td><td id="rProfit" class="pos">$64</td></tr>
+            <tr><td>Expenses excluding your own labour (drive + supplies + overhead)</td><td id="rExpenses">$21</td></tr>
+            <tr><td>What you keep before tax (your pay + profit)</td><td id="rProfit" class="pos">$64</td></tr>
             <tr><td>Share of quote you keep</td><td id="rMargin">75.1%</td></tr>
             <tr><td>Real hourly rate</td><td id="rRealHourly">$51/h</td></tr>
             <tr><td>Price per 1,000 sq ft</td><td id="rPer1000">$14.17</td></tr>
@@ -329,6 +330,7 @@ Real hourly rate = what you keep ÷ hours on site</pre>
     $('dFactor').textContent = r.frequency + ' ×' + r.frequencyFactor.toFixed(2) + ' · lawn size ×' + r.smallLawnFactor.toFixed(2);
     $('rBaseSuggested').textContent = usd(r.baseSuggested);
     $('rAddOns').textContent = usd(r.addOns);
+    $('rFloorQuote').textContent = usd(r.floorQuote);
     $('rSuggestedTotal').textContent = usd(r.suggestedRound);
 
     var n = $('minFeeNote');
@@ -354,11 +356,11 @@ Real hourly rate = what you keep ÷ hours on site</pre>
       v.className = 'verdict bad';
       var under = r.profit < 0 ? 'this visit loses ' + usd(Math.abs(r.profit)) : 'you keep ' + usd(r.profit);
       var underRate = r.hours > 0 ? ' (' + usd(r.realHourly) + '/h vs your ' + usd(r.targetRate) + '/h target)' : '';
-      v.textContent = 'Below your floor price of ' + usd(r.floorQuote) + ' — after expenses ' + under + underRate + '.';
+      v.textContent = 'Below your minimum total of ' + usd(r.floorQuote) + ' (floor + add-ons) — after expenses ' + under + underRate + '.';
     } else {
       v.className = 'verdict ok';
       var atRate = r.hours > 0 ? ' (' + usd(r.realHourly) + '/h, above your ' + usd(r.targetRate) + '/h target)' : '';
-      v.textContent = 'Above your floor of ' + usd(r.floorQuote) + ' — at ' + usd(r.price) + ' you keep ' + usd(r.profit) + atRate + '.';
+      v.textContent = 'Above your minimum total of ' + usd(r.floorQuote) + ' (floor + add-ons) — at ' + usd(r.price) + ' you keep ' + usd(r.profit) + atRate + '.';
     }
   }
 
