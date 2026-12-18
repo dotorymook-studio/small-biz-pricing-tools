@@ -183,7 +183,7 @@
           <tr class="minor"><td>Fee for your target margin <span class="det" id="dTargetFee">60% target margin after 10% overhead</span></td><td id="rTargetFee">$4,158</td></tr>
         </tbody>
       </table>
-      <p class="note" id="marginNote">At this fee the event keeps $76.59 profit per guest across 140 guests.</p>
+      <p class="note" id="marginNote">At the suggested fee the event keeps $76.59 profit per guest across 140 guests.</p>
       <div class="check">
         <label for="yourFee">Check a total fee you have in mind ($)</label>
         <div class="inline">
@@ -345,6 +345,7 @@ Profit per guest    = profit ÷ guests</pre>
     var suggestedRound = rawSuggested > 0 ? Math.ceil(rawSuggested - 1e-9) : 0;
     var raised = targetFee > proposal + 1e-9;
     var suggestedFeePerGuest = guests > 0 ? suggestedRound / guests : 0;
+    var profitPerGuestSuggested = guests > 0 ? (suggestedRound * (1 - ovh) - baseCost) / guests : 0;
 
     var yourFee = Math.max(0, Number(p.yourFee) || 0);
     var profit = yourFee * (1 - ovh) - baseCost;
@@ -365,7 +366,7 @@ Profit per guest    = profit ÷ guests</pre>
       marginPct: margin * 100, profitProposal: profitProposal, marginProposal: marginProposal,
       profitPerGuestProposal: profitPerGuestProposal,
       breakEven: breakEven, targetFee: targetFee, suggested: rawSuggested, suggestedRound: suggestedRound,
-      suggestedFeePerGuest: suggestedFeePerGuest, raised: raised,
+      suggestedFeePerGuest: suggestedFeePerGuest, profitPerGuestSuggested: profitPerGuestSuggested, raised: raised,
       yourFee: yourFee, profit: profit, profitMargin: profitMargin,
       profitPerGuest: profitPerGuest, feePerGuest: feePerGuest, gap: gap,
       belowBreakEven: yourFee > 0 && yourFee < breakEven - 1e-9,
@@ -426,7 +427,7 @@ Profit per guest    = profit ÷ guests</pre>
     $('rTargetFee').textContent = usd(r.targetFee);
 
     $('marginNote').textContent = r.guests > 0
-      ? 'At this fee the event keeps ' + usd2(r.profitPerGuestProposal) + ' profit per guest across ' + trimNum(r.guests) + ' guests.'
+      ? 'At the suggested fee the event keeps ' + usd2(r.profitPerGuestSuggested) + ' profit per guest across ' + trimNum(r.guests) + ' guests.'
       : 'Enter a guest count to see profit per guest.';
 
     $('rProfit').textContent = usd(r.profit);
