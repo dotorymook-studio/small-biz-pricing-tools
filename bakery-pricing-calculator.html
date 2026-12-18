@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home Bakery &amp; Cake Pricing Profit Calculator (Free)</title>
+<meta name="description" content="Free home bakery and cake pricing calculator. Enter baking hours, ingredients, packaging, delivery miles and helper time to get a suggested price and profit per serving.">
+<link rel="canonical" href="https://dotorymook-studio.github.io/small-biz-pricing-tools/bakery-pricing-calculator.html">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#1B3A5C">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Small Biz Pricing Tools">
+<meta property="og:title" content="Home Bakery &amp; Cake Pricing Profit Calculator (Free)">
+<meta property="og:description" content="Turn baking hours, helper time, ingredients, packaging and delivery miles into a suggested cake or catering price, profit per hour and profit per serving.">
+<meta property="og:url" content="https://dotorymook-studio.github.io/small-biz-pricing-tools/bakery-pricing-calculator.html">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://dotorymook-studio.github.io/small-biz-pricing-tools/og_image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Home Bakery &amp; Cake Pricing Profit Calculator (Free)">
+<meta name="twitter:description" content="Price a cake or catering order from baking hours, ingredients, packaging and delivery — see suggested price, profit per hour and per serving. Free, no sign-up.">
+<meta name="twitter:image" content="https://dotorymook-studio.github.io/small-biz-pricing-tools/og_image.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231B3A5C'/%3E%3Ctext x='32' y='45' font-size='38' font-family='Arial,sans-serif' font-weight='700' text-anchor='middle' fill='%23fff'%3E%24%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","@id":"https://dotorymook-studio.github.io/small-biz-pricing-tools/bakery-pricing-calculator.html#app","name":"Home Bakery & Cake Pricing Profit Calculator","url":"https://dotorymook-studio.github.io/small-biz-pricing-tools/bakery-pricing-calculator.html","description":"Free home bakery and cake pricing calculator. Enter servings, baking and decorating hours, helper hours, ingredients, packaging, delivery miles, travel time, target hourly rate and overhead to get a suggested price, profit per hour and profit per serving.","applicationCategory":"BusinessApplication","applicationSubCategory":"Pricing Calculator","operatingSystem":"Web browser (desktop and mobile)","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"featureList":["Suggested price from baking and travel time","Helper, ingredients, packaging and drive cost","Profit per hour of your time","Price per serving and cost per serving","Break-even price and gap vs suggested price"],"inLanguage":"en-US","publisher":{"@type":"Organization","name":"LedgerKitDesign","url":"https://ledgerkitdesign.gumroad.com"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do I price a home bakery cake order?","acceptedAnswer":{"@type":"Answer","text":"Work from your time and your real costs: your time is baking and decorating hours plus travel time each way. Multiply those hours by your target hourly rate, add the base cost (helper, ingredients, packaging and drive cost), then divide by 1 minus your overhead percentage. For a 30-serving custom cake with 6 baking hours, 20 minutes of travel each way, $38 ingredients, $6 packaging, 12 miles each way and 10% overhead, the suggested price at a $25 per hour target is $254."}},{"@type":"Question","name":"What counts as the base cost of a cake order?","acceptedAnswer":{"@type":"Answer","text":"Helper hours times their hourly rate, plus ingredients, packaging and labels, plus the round-trip drive cost at the 2026 IRS business rate of 76 cents per mile (July 1 to December 31, 2026; 72.5 cents January 1 to June 30, 2026). For the 30-serving example, $38 ingredients + $6 packaging + $18.24 drive cost (12 miles each way times 2 times $0.76) makes a $62.24 base cost."}},{"@type":"Question","name":"How do I set a price per serving for cakes and catering?","acceptedAnswer":{"@type":"Answer","text":"Divide the gross price (your order price plus the delivery fee) by the servings or guests. For the example, $264 gross price divided by 30 servings is $8.80 per serving. Cost per serving divides the total cost (base cost plus overhead) by servings — $88.64 divided by 30 is $2.95 — so you can see the spread on every plate."}},{"@type":"Question","name":"How do I know what I really earn per hour baking?","acceptedAnswer":{"@type":"Answer","text":"Subtract the helper cost, ingredients, packaging, drive cost and overhead from the gross price, then divide by your time (baking and decorating hours plus travel time each way). A $250 cake with a $10 delivery fee leaves $171.76 after $88.24 of total cost, which is $25.75 per hour across 6.67 hours. A $250 custom cake can still pay under $25 an hour once packaging and delivery are counted."}},{"@type":"Question","name":"Is this calculator free, and is my data private?","acceptedAnswer":{"@type":"Answer","text":"Yes, it is free and there is no sign-up. Everything runs in your browser; nothing you type is sent anywhere."}}]}]}
+</script>
+</head>
+<body>
+<header class="site">
+  <div class="hwrap">
+    <a class="brand" href="./">Small Biz Pricing Tools</a>
+    <span class="byline">by LedgerKitDesign</span>
+    <nav aria-label="Calculators">
+      <a href="./">All calculators</a>
+      <a href="cleaning-pricing-calculator.html">Cleaning</a>
+      <a href="pet-grooming-pricing-calculator.html">Pet grooming</a>
+      <a href="handyman-estimate-calculator.html">Handyman</a>
+      <a href="airbnb-profit-calculator.html">Airbnb</a>
+      <a href="lawn-care-pricing-calculator.html">Lawn care</a>
+      <a href="mobile-detailing-pricing-calculator.html">Detailing</a>
+      <a href="painting-estimate-calculator.html">Painting</a>
+      <a href="wedding-planner-pricing-calculator.html">Wedding</a>
+      <a href="photographer-pricing-calculator.html">Photography</a>
+      <a href="bakery-pricing-calculator.html">Bakery</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <p class="crumb"><a href="./">← All free calculators</a></p>
+  <div class="kicker">Home bakery &amp; catering · Free calculator</div>
+  <h1>Home Bakery &amp; Cake Pricing Profit Calculator</h1>
+  <p class="lead">Price a cake or catering order from the work that really goes into it — baking and decorating hours, helper time, ingredients, packaging, delivery miles and travel time — with a suggested price, profit per hour and profit per serving. No sign-up; everything runs in your browser.</p>
+
+  <div class="calc-grid">
+    <section class="card" aria-labelledby="inputs-h">
+      <h2 id="inputs-h">This order</h2>
+      <fieldset>
+        <legend>Order &amp; your time</legend>
+        <div class="grid2">
+          <div class="field">
+            <label for="orderType">Order type</label>
+            <select id="orderType">
+              <option selected>Custom cake</option>
+              <option>Cupcakes</option>
+              <option>Dessert table</option>
+              <option>Catering (per person)</option>
+              <option>Cookies &amp; treats</option>
+              <option>Wedding cake</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="servings">Servings / guests</label>
+            <input id="servings" type="number" inputmode="decimal" value="30" min="0" step="1">
+          </div>
+          <div class="field">
+            <label for="bakeHours">Baking &amp; decorating hours</label>
+            <input id="bakeHours" type="number" inputmode="decimal" value="6" min="0" step="0.5">
+            <div class="hint">Include shopping, mixing, baking, cooling and decorating.</div>
+          </div>
+          <div class="field">
+            <label for="helperHours">Helper hours</label>
+            <input id="helperHours" type="number" inputmode="decimal" value="0" min="0" step="0.5">
+          </div>
+          <div class="field">
+            <label for="helperRate">Helper cost per hour ($ / hour)</label>
+            <input id="helperRate" type="number" inputmode="decimal" value="18" min="0" step="1">
+          </div>
+          <div class="field">
+            <label for="travelMin">Travel time each way (minutes)</label>
+            <input id="travelMin" type="number" inputmode="decimal" value="20" min="0" step="5">
+            <div class="hint">Counted as your time, both ways. Delivery or pickup run.</div>
+          </div>
+          <div class="field">
+            <label for="miles">Drive miles (one way)</label>
+            <input id="miles" type="number" inputmode="decimal" value="12" min="0" step="1">
+            <div class="hint">Round trip is costed at the 2026 IRS rate: 76¢/mile Jul 1–Dec 31 (72.5¢ Jan–Jun).</div>
+          </div>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Ingredients &amp; delivery</legend>
+        <div class="grid2">
+          <div class="field">
+            <label for="ingredients">Ingredients cost ($)</label>
+            <input id="ingredients" type="number" inputmode="decimal" value="38" min="0" step="1">
+          </div>
+          <div class="field">
+            <label for="packaging">Packaging &amp; labels cost ($)</label>
+            <input id="packaging" type="number" inputmode="decimal" value="6" min="0" step="1">
+          </div>
+          <div class="field">
+            <label for="deliveryFee">Delivery fee charged ($)</label>
+            <input id="deliveryFee" type="number" inputmode="decimal" value="10" min="0" step="5">
+            <div class="hint">Added to your price to make the gross price.</div>
+          </div>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Rate &amp; overhead</legend>
+        <div class="grid2">
+          <div class="field">
+            <label for="targetRate">Target hourly rate ($ / hour)</label>
+            <input id="targetRate" type="number" inputmode="decimal" value="25" min="0" step="1">
+            <div class="hint">What you want to earn per hour of baking and decorating time.</div>
+          </div>
+          <div class="field">
+            <label for="overheadPct">Overhead (% of price)</label>
+            <input id="overheadPct" type="number" inputmode="decimal" value="10" min="0" max="90" step="1">
+            <div class="hint">Permits, insurance, kitchen supplies, marketing — spread across sales.</div>
+          </div>
+        </div>
+      </fieldset>
+    </section>
+
+    <section class="card result" aria-labelledby="result-h">
+      <div class="result-head">
+        <div>
+          <div class="kicker" id="result-h">Suggested price</div>
+          <div class="big" id="suggested" aria-live="polite">$254</div>
+          <p class="sub" id="suggestedNote">Covers $62.24 base cost + 10% overhead and your 6.67 hours at a $25.00/h target.</p>
+        </div>
+        <span class="pill" id="servingPill">$8.80 / serving</span>
+      </div>
+      <table class="breakdown">
+        <caption>Order cost breakdown</caption>
+        <tbody>
+          <tr><td>Helper <span class="det" id="dHelper">0 h × $18.00/h</span></td><td id="rHelper">$0</td></tr>
+          <tr><td>Ingredients + packaging &amp; labels</td><td id="rIngredients">$44</td></tr>
+          <tr><td>Drive cost <span class="det" id="dDrive">12 mi one way × 2 × $0.76/mi</span></td><td id="rDrive">$18</td></tr>
+          <tr class="sum"><td>Total base cost</td><td id="rBaseCost">$62</td></tr>
+          <tr><td>Gross price <span class="det" id="dGross">$254 price + $10 delivery fee</span></td><td id="rGross">$264</td></tr>
+          <tr><td>Overhead <span class="det" id="dOverhead">10% of gross price</span></td><td id="rOverhead">$26</td></tr>
+          <tr class="sum"><td>Total cost for this order</td><td id="rTotalCost">$89</td></tr>
+          <tr class="floor"><td>Break-even price — never quote below</td><td id="rBreakEven">$69</td></tr>
+          <tr class="minor"><td>Your time <span class="det" id="dHours">6 baking + 2 × 20 min travel</span></td><td id="rHours">6.67 h</td></tr>
+        </tbody>
+      </table>
+      <p class="note" id="suggestedFormulaNote">Suggested price = (6.67 h × $25.00/h + $62.24 base cost) ÷ (1 − 10% overhead), rounded to the dollar.</p>
+      <div class="check">
+        <label for="yourPrice">Your price for the order ($)</label>
+        <div class="inline">
+          <input id="yourPrice" type="number" inputmode="decimal" value="254" min="0" step="5" aria-describedby="verdict">
+          <button type="button" class="ghost" id="useSuggested">Use suggested</button>
+        </div>
+        <div class="verdict ok" id="verdict" aria-live="polite">Beats your $25.00/h target — at $264 you keep $175 ($26.29/h across 6.67 h, $8.80 per serving).</div>
+        <table class="breakdown">
+          <caption>At your price</caption>
+          <tbody>
+            <tr><td>Gross price (price + delivery fee)</td><td id="rGrossPrice">$264</td></tr>
+            <tr><td>Profit after costs &amp; overhead</td><td id="rProfit" class="pos">$175</td></tr>
+            <tr><td>Profit margin</td><td id="rMargin">66.4%</td></tr>
+            <tr><td>Profit per hour of your time</td><td id="rProfitHour">$26/h</td></tr>
+            <tr><td>Price per serving</td><td id="rPriceServing">$8.80</td></tr>
+            <tr><td>Cost per serving</td><td id="rCostServing">$2.95</td></tr>
+            <tr><td>Gap vs suggested price</td><td id="rGap">+$10</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+
+  <aside class="cta" aria-labelledby="cta-h">
+    <div class="kicker">Full spreadsheet · Google Sheets &amp; Excel</div>
+    <h2 id="cta-h">Want the full 10-tab Google Sheets &amp; Excel OS (Client Tracker, Invoices &amp; Annual Tax Summary)?</h2>
+    <p>This calculator prices one order. The <b>Home Bakery &amp; Catering Business Finance OS</b> keeps every customer, order, baking hour, helper, ingredient, expense, invoice and month in one file — with the same order-pricing and profit-per-serving logic built in.</p>
+    <ul class="ticks">
+      <li>10 linked tabs: Client Tracker, Quote, Orders (cancellations kept out of revenue), Expenses, Invoices, Dashboard, Annual &amp; Mileage</li>
+      <li>Works in Google Sheets and Microsoft Excel — no macros, no subscription</li>
+      <li>Instant download: .xlsx + plain-English PDF guide, with example rows filled in</li>
+    </ul>
+    <div class="btnrow">
+      <a class="btn primary" id="cta-gumroad" href="https://ledgerkitdesign.gumroad.com/l/bakery-catering-finance-os/LAUNCH30" target="_blank" rel="noopener">Get it on Gumroad — $12.60</a>
+    </div>
+    <p class="fine"><s>$18</s> <b>$12.60</b> with 30% off code <code>LAUNCH30</code> on Gumroad · Instant digital download.</p>
+  </aside>
+
+  <section class="section" aria-labelledby="how-h">
+    <h2 id="how-h">How the home bakery pricing calculator works</h2>
+    <div class="explain">
+      <div><b>1 · Count your time</b><span>Baking and decorating hours + travel time each way. Your time × target hourly rate is the core of the suggested price.</span></div>
+      <div><b>2 · Add the real costs</b><span>Helper hours × helper rate + ingredients + packaging &amp; labels + round-trip drive cost at the IRS mileage rate. Overhead is a % of your price.</span></div>
+      <div><b>3 · Set the price</b><span>Suggested price = (your time × target rate + base cost) ÷ (1 − overhead %). Check any price for profit, profit per hour and profit per serving.</span></div>
+    </div>
+    <pre class="formula">Your time          = baking &amp; decorating hours + 2 × travel time each way
+Helper cost        = helper hours × helper hourly rate
+Drive cost         = 2 × one-way miles × mileage rate
+Base cost          = helper cost + ingredients + packaging &amp; labels + drive cost
+Gross price        = your price + delivery fee
+Overhead           = gross price × overhead %
+Total cost         = base cost + overhead
+Profit             = gross price − total cost
+Profit per hour    = profit ÷ your time
+Suggested price    = (your time × target hourly rate + base cost) ÷ (1 − overhead %)
+Break-even price   = base cost ÷ (1 − overhead %)
+Price per serving  = gross price ÷ servings
+Cost per serving   = total cost ÷ servings</pre>
+    <p class="note">Estimates only. Ingredient prices, packaging and local cottage-food rules vary — use your own numbers and check your local food-safety rules. Drive mileage uses the 2026 IRS business rate (76¢/mile Jul 1–Dec 31, 2026; 72.5¢/mile Jan 1–Jun 30, 2026).</p>
+  </section>
+
+  <section class="section" aria-labelledby="faq-h">
+    <h2 id="faq-h">Home bakery pricing FAQ</h2>
+    <details>
+      <summary>How do I price a home bakery cake order?</summary>
+      <p>Work from your time and your real costs: your time is baking and decorating hours + travel time each way. Multiply those hours by your target hourly rate, add the base cost (helper, ingredients, packaging and drive cost), then divide by 1 − your overhead percentage. For a 30-serving custom cake with 6 baking hours, 20 minutes of travel each way, $38 ingredients, $6 packaging, 12 miles each way and 10% overhead, the suggested price at a $25/h target is $254.</p>
+    </details>
+    <details>
+      <summary>What counts as the base cost of a cake order?</summary>
+      <p>Helper hours × their hourly rate, plus ingredients, packaging and labels, plus the round-trip drive cost at the 2026 IRS business rate of 76 cents per mile (July 1–December 31, 2026; 72.5 cents January 1–June 30, 2026). For the 30-serving example, $38 ingredients + $6 packaging + $18.24 drive cost (12 miles each way × 2 × $0.76) makes a $62.24 base cost.</p>
+    </details>
+    <details>
+      <summary>How do I set a price per serving for cakes and catering?</summary>
+      <p>Divide the gross price (your order price + the delivery fee) by the servings or guests. For the example, $264 gross price ÷ 30 servings is $8.80 per serving. Cost per serving divides the total cost (base cost + overhead) by servings — $88.64 ÷ 30 is $2.95 — so you can see the spread on every plate.</p>
+    </details>
+    <details>
+      <summary>How do I know what I really earn per hour baking?</summary>
+      <p>Subtract the helper cost, ingredients, packaging, drive cost and overhead from the gross price, then divide by your time (baking and decorating hours + travel time each way). A $250 cake with a $10 delivery fee leaves $171.76 after $88.24 of total cost, which is $25.75 per hour across 6.67 hours. A $250 custom cake can still pay under $25 an hour once packaging and delivery are counted.</p>
+    </details>
+    <details>
+      <summary>Is this calculator free, and is my data private?</summary>
+      <p>Yes, it is free and there is no sign-up. Everything runs in your browser; nothing you type is sent anywhere.</p>
+    </details>
+  </section>
+
+  <section class="section" aria-labelledby="rel-h">
+    <h2 id="rel-h">More free calculators</h2>
+    <div class="related">
+      <a href="cleaning-pricing-calculator.html">Cleaning quote calculator</a>
+      <a href="pet-grooming-pricing-calculator.html">Pet grooming pricing calculator</a>
+      <a href="handyman-estimate-calculator.html">Handyman estimate calculator</a>
+      <a href="airbnb-profit-calculator.html">Airbnb profit calculator</a>
+      <a href="lawn-care-pricing-calculator.html">Lawn care quote calculator</a>
+      <a href="mobile-detailing-pricing-calculator.html">Mobile detailing pricing calculator</a>
+      <a href="painting-estimate-calculator.html">Painting estimate calculator</a>
+      <a href="wedding-planner-pricing-calculator.html">Wedding planner fee calculator</a>
+      <a href="photographer-pricing-calculator.html">Photographer pricing calculator</a>
+      <a href="./">All calculators</a>
+    </div>
+  </section>
+</main>
+<footer class="site">
+  <div class="fwrap">
+    <p><b>Small Biz Pricing Tools</b> by <a href="https://ledgerkitdesign.gumroad.com" target="_blank" rel="noopener">LedgerKitDesign</a> · Free calculators for planning only — estimates, not tax, legal or accounting advice.</p>
+    <p>© 2026 LedgerKitDesign.</p>
+  </div>
+</footer>
+<script>
+(function(){
+  var $ = function(id){ return document.getElementById(id); };
+  var usd = function(n){ return (n < 0 ? '−$' : '$') + Math.round(Math.abs(n)).toLocaleString('en-US'); };
+  var usd2 = function(n){ return (n < 0 ? '−$' : '$') + Math.abs(n).toLocaleString('en-US', {minimumFractionDigits:2, maximumFractionDigits:2}); };
+  var pctStr = function(x, d){ return (x * 100).toFixed(d === undefined ? 1 : d).replace('-', '−') + '%'; };
+  var signedUsd = function(n){ return (n >= 0 ? '+$' : '−$') + Math.abs(Math.round(n)).toLocaleString('en-US'); };
+  var trimNum = function(n){ return (Math.round(n * 100) / 100).toLocaleString('en-US'); };
+
+  /* ==CALC-START== */
+  var MILEAGE_RATE = 0.76; /* IRS business standard mileage rate, Jul 1 - Dec 31, 2026 (72.5c for Jan-Jun 2026) */
+  var ORDER_TYPES = ['Custom cake', 'Cupcakes', 'Dessert table', 'Catering (per person)', 'Cookies & treats', 'Wedding cake'];
+
+  function calcBakery(p) {
+    var orderType = ORDER_TYPES.indexOf(p.orderType) >= 0 ? p.orderType : 'Custom cake';
+    var servings = Math.max(0, Number(p.servings) || 0);
+    var bakeHours = Math.max(0, Number(p.bakeHours) || 0);
+    var helperHours = Math.max(0, Number(p.helperHours) || 0);
+    var helperRate = Math.max(0, Number(p.helperRate) || 0);
+    var travelMin = Math.max(0, Number(p.travelMin) || 0);
+    var miles = Math.max(0, Number(p.miles) || 0);
+    var ingredients = Math.max(0, Number(p.ingredients) || 0);
+    var packaging = Math.max(0, Number(p.packaging) || 0);
+    var deliveryFee = Math.max(0, Number(p.deliveryFee) || 0);
+    var targetRate = Math.max(0, Number(p.targetRate) || 0);
+    var ovh = Math.min(0.9, Math.max(0, (Number(p.overheadPct) || 0) / 100));
+
+    var helperCost = Math.round(helperHours * helperRate * 100) / 100;
+    var ingredientsPackaging = ingredients + packaging;
+    var driveCost = Math.round(2 * miles * MILEAGE_RATE * 100) / 100;
+    var baseCost = helperCost + ingredientsPackaging + driveCost;
+    var yourTime = Math.round((bakeHours + 2 * travelMin / 60) * 100) / 100;
+
+    var price = Math.max(0, Number(p.yourPrice) || 0);
+    var grossPrice = price + deliveryFee;
+    var overhead = Math.round(grossPrice * ovh * 100) / 100;
+    var totalCost = baseCost + overhead;
+    var profit = grossPrice - totalCost;
+    var profitMargin = grossPrice > 0 ? profit / grossPrice : 0;
+    var profitPerHour = yourTime > 0 ? profit / yourTime : 0;
+    var pricePerServing = servings > 0 ? grossPrice / servings : 0;
+    var costPerServing = servings > 0 ? totalCost / servings : 0;
+
+    var breakEven = baseCost / Math.max(0.05, 1 - ovh);
+    var rawSuggested = (yourTime * targetRate + baseCost) / Math.max(0.05, 1 - ovh);
+    var suggestedRound = rawSuggested > 0 ? Math.round(rawSuggested) : 0;
+    var gap = grossPrice - suggestedRound;
+
+    return {
+      orderType: orderType, servings: servings, bakeHours: bakeHours,
+      helperHours: helperHours, helperRate: helperRate, helperCost: helperCost,
+      travelMin: travelMin, miles: miles, driveCost: driveCost, mileageRate: MILEAGE_RATE,
+      ingredients: ingredients, packaging: packaging, ingredientsPackaging: ingredientsPackaging,
+      deliveryFee: deliveryFee, baseCost: baseCost, yourTime: yourTime,
+      targetRate: targetRate, overheadPct: ovh * 100,
+      price: price, grossPrice: grossPrice, overhead: overhead, totalCost: totalCost,
+      profit: profit, profitMargin: profitMargin, profitPerHour: profitPerHour,
+      pricePerServing: pricePerServing, costPerServing: costPerServing,
+      breakEven: breakEven, suggested: rawSuggested, suggestedRound: suggestedRound, gap: gap,
+      belowBreakEven: grossPrice > 0 && grossPrice < breakEven - 1e-9,
+      belowTarget: grossPrice > 0 && grossPrice >= breakEven - 1e-9 && profitPerHour < targetRate - 1e-9
+    };
+  }
+  /* ==CALC-END== */
+
+  var priceTouched = false;
+
+  function read() {
+    return {
+      orderType: $('orderType').value, servings: $('servings').value, bakeHours: $('bakeHours').value,
+      helperHours: $('helperHours').value, helperRate: $('helperRate').value, travelMin: $('travelMin').value,
+      miles: $('miles').value, ingredients: $('ingredients').value, packaging: $('packaging').value,
+      deliveryFee: $('deliveryFee').value, targetRate: $('targetRate').value, overheadPct: $('overheadPct').value,
+      yourPrice: $('yourPrice').value
+    };
+  }
+
+  function render() {
+    var p = read();
+    var r = calcBakery(p);
+    if (!priceTouched) {
+      $('yourPrice').value = r.suggestedRound;
+      p.yourPrice = r.suggestedRound;
+      r = calcBakery(p);
+    }
+
+    $('suggested').textContent = usd(r.suggestedRound);
+    $('suggestedNote').textContent = 'Covers ' + usd2(r.baseCost) + ' base cost + ' + pctStr(r.overheadPct / 100, 0) + ' overhead and your ' + trimNum(r.yourTime) + ' hours at a ' + usd2(r.targetRate) + '/h target.';
+    $('servingPill').textContent = r.servings > 0 ? usd2(r.pricePerServing) + ' / serving' : '— / serving';
+
+    $('dHelper').textContent = trimNum(r.helperHours) + ' h × ' + usd2(r.helperRate) + '/h';
+    $('rHelper').textContent = usd(r.helperCost);
+    $('rIngredients').textContent = usd(r.ingredientsPackaging);
+    $('dDrive').textContent = trimNum(r.miles) + ' mi one way × 2 × $' + r.mileageRate.toFixed(2) + '/mi';
+    $('rDrive').textContent = usd(r.driveCost);
+    $('rBaseCost').textContent = usd(r.baseCost);
+    $('dGross').textContent = usd(r.price) + ' price + ' + usd(r.deliveryFee) + ' delivery fee';
+    $('rGross').textContent = usd(r.grossPrice);
+    $('dOverhead').textContent = pctStr(r.overheadPct / 100, 0) + ' of gross price';
+    $('rOverhead').textContent = usd(r.overhead);
+    $('rTotalCost').textContent = usd(r.totalCost);
+    $('rBreakEven').textContent = usd(r.breakEven);
+    $('dHours').textContent = trimNum(r.bakeHours) + ' baking + 2 × ' + trimNum(r.travelMin) + ' min travel';
+    $('rHours').textContent = trimNum(r.yourTime) + ' h';
+    $('suggestedFormulaNote').textContent = 'Suggested price = (' + trimNum(r.yourTime) + ' h × ' + usd2(r.targetRate) + '/h + ' + usd2(r.baseCost) + ' base cost) ÷ (1 − ' + pctStr(r.overheadPct / 100, 0) + ' overhead), rounded to the dollar.';
+
+    $('rGrossPrice').textContent = usd(r.grossPrice);
+    $('rProfit').textContent = usd(r.profit);
+    $('rProfit').className = r.profit >= 0 ? 'pos' : 'neg';
+    $('rMargin').textContent = pctStr(r.profitMargin, 1);
+    $('rProfitHour').textContent = r.yourTime > 0 ? usd(r.profitPerHour) + '/h' : '—';
+    $('rPriceServing').textContent = r.servings > 0 ? usd2(r.pricePerServing) : '—';
+    $('rCostServing').textContent = r.servings > 0 ? usd2(r.costPerServing) : '—';
+    $('rGap').textContent = signedUsd(r.gap);
+
+    var v = $('verdict');
+    var perServingText = r.servings > 0 ? usd2(r.pricePerServing) + ' per serving' : 'enter servings for per-serving price';
+    if (r.grossPrice <= 0) {
+      v.className = 'verdict neutral';
+      v.textContent = 'Enter your order price to check profit, profit per hour and profit per serving.';
+    } else if (r.belowBreakEven) {
+      v.className = 'verdict bad';
+      v.textContent = 'Below your break-even price of ' + usd(r.breakEven) + ' — this order ' + (r.profit < 0 ? 'loses ' + usd(Math.abs(r.profit)) : 'keeps only ' + usd(r.profit)) + ' after overhead.';
+    } else if (r.belowTarget) {
+      v.className = 'verdict warn';
+      v.textContent = 'Above break-even, but below your ' + usd2(r.targetRate) + '/h target — at ' + usd(r.grossPrice) + ' you keep ' + usd(r.profit) + ' (' + usd2(r.profitPerHour) + '/h across ' + trimNum(r.yourTime) + ' h, ' + perServingText + ').';
+    } else {
+      v.className = 'verdict ok';
+      v.textContent = 'Beats your ' + usd2(r.targetRate) + '/h target — at ' + usd(r.grossPrice) + ' you keep ' + usd(r.profit) + ' (' + usd2(r.profitPerHour) + '/h across ' + trimNum(r.yourTime) + ' h, ' + perServingText + ').';
+    }
+  }
+
+  $('yourPrice').addEventListener('input', function(){ priceTouched = true; render(); });
+  $('useSuggested').addEventListener('click', function(){ priceTouched = false; render(); });
+  ['orderType','servings','bakeHours','helperHours','helperRate','travelMin','miles','ingredients','packaging','deliveryFee','targetRate','overheadPct'].forEach(function(id){
+    $(id).addEventListener('input', render);
+    $(id).addEventListener('change', render);
+  });
+  render();
+})();
+</script>
+</body>
+</html>
