@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free Invoice &amp; Estimate Generator — Print or Save PDF</title>
+<meta name="description" content="Free invoice and estimate generator for small service businesses. Add your business, client, line items, tax and discount, see total due live, then print or save a clean PDF.">
+<link rel="canonical" href="https://dotorymook-studio.github.io/small-biz-pricing-tools/invoice-estimate-generator.html">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#1B3A5C">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Small Biz Pricing Tools">
+<meta property="og:title" content="Free Invoice &amp; Estimate Generator — Print or Save PDF">
+<meta property="og:description" content="Create a free invoice or estimate in your browser — line items, discount, sales tax and total due update live. Print or save a clean PDF. No sign-up.">
+<meta property="og:url" content="https://dotorymook-studio.github.io/small-biz-pricing-tools/invoice-estimate-generator.html">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://dotorymook-studio.github.io/small-biz-pricing-tools/og_image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Free Invoice &amp; Estimate Generator — Print or Save PDF">
+<meta name="twitter:description" content="Free invoice and estimate generator: line items, discount, sales tax and total due live. Print or save a clean PDF. No sign-up, runs in your browser.">
+<meta name="twitter:image" content="https://dotorymook-studio.github.io/small-biz-pricing-tools/og_image.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231B3A5C'/%3E%3Ctext x='32' y='45' font-size='38' font-family='Arial,sans-serif' font-weight='700' text-anchor='middle' fill='%23fff'%3E%24%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<style>/* E14 invoice & estimate generator */
+.seg-toggle{display:flex;gap:8px;margin:0 0 12px}
+.seg-toggle label{flex:1;position:relative;display:flex;align-items:center;justify-content:center;gap:8px;border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;font-weight:700;font-size:14px;color:#33475B;background:#FFFDF7;cursor:pointer}
+.seg-toggle label.on{border-color:var(--teal);background:var(--soft);color:var(--navy);box-shadow:inset 0 0 0 1px var(--teal)}
+.seg-toggle input{accent-color:var(--teal);width:16px;height:16px;margin:0}
+input[type=text],input[type=date],textarea{width:100%;padding:11px 12px;font-size:15px;border:1px solid var(--line);border-radius:10px;background:#FFFDF7;color:var(--ink);font-family:inherit}
+textarea{font-size:14px;resize:vertical;min-height:62px;line-height:1.45}
+input[type=text]:focus,input[type=date]:focus,textarea:focus{outline:2px solid var(--teal);outline-offset:1px}
+.item-head,.item-row{display:grid;grid-template-columns:1fr 62px 96px 92px 30px;gap:6px;align-items:center}
+.item-head{font-size:11.5px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);margin:0 0 4px}
+.item-head span:nth-child(n+2){text-align:right}
+.item-row{margin-bottom:6px}
+.item-row input{padding:9px 10px;font-size:14px}
+.item-row .line-amount{text-align:right;font-weight:700;font-size:13.5px;color:var(--navy);white-space:nowrap}
+.remove-row{width:30px;height:36px;border:1px solid var(--line);border-radius:9px;background:#fff;color:var(--muted);font-size:17px;line-height:1;cursor:pointer}
+.remove-row:hover{border-color:var(--warn);color:var(--warn)}
+.item-foot{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-top:4px}
+.preview-card{padding:18px}
+.print-bar{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:0 0 12px;padding-bottom:12px;border-bottom:1px dashed var(--line)}
+button.btn-print{font:inherit;font-size:14.5px;font-weight:800;color:#fff;background:var(--teal);border:0;border-radius:11px;padding:12px 18px;cursor:pointer}
+button.btn-print:hover{background:var(--teal-dark)}
+.print-hint{font-size:12.5px;color:var(--muted)}
+.doc-sheet{background:#fff;border:1px solid var(--line);border-radius:12px;padding:24px 24px 22px;color:#182330;font-size:13px;line-height:1.5}
+.doc-top{display:flex;justify-content:space-between;gap:18px;align-items:flex-start}
+.doc-biz-name{font-size:19px;font-weight:800;color:var(--navy);letter-spacing:-.2px;margin:0 0 3px}
+.doc-contact{font-size:12.5px;color:var(--muted);white-space:pre-line;margin:0}
+.doc-headright{text-align:right}
+.doc-title{font-size:30px;font-weight:800;letter-spacing:.06em;color:var(--navy);margin:0 0 8px;line-height:1.05}
+.doc-title.estimate{color:var(--teal-dark)}
+.doc-meta{margin:0 0 0 auto;border-collapse:collapse;font-size:12.5px}
+.doc-meta td{padding:2px 0 2px 14px;text-align:right}
+.doc-meta td:first-child{color:var(--muted);padding-left:0;white-space:nowrap}
+.doc-meta td:last-child{font-weight:700;color:var(--ink);white-space:nowrap}
+.doc-billto{margin:18px 0 14px;padding-top:12px;border-top:1px solid var(--line)}
+.doc-label{font-size:10.5px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:var(--teal);margin:0 0 3px}
+.doc-client-name{font-weight:800;font-size:14px;color:var(--navy);margin:0}
+.doc-client-addr{font-size:12.5px;color:var(--muted);white-space:pre-line;margin:1px 0 0}
+table.doc-items{width:100%;border-collapse:collapse;font-size:13px;margin:6px 0 0}
+table.doc-items th{font-size:10.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);text-align:left;border-bottom:2px solid var(--navy);padding:6px 4px}
+table.doc-items td{padding:8px 4px;border-bottom:1px solid var(--line);vertical-align:top}
+table.doc-items .n{text-align:right;white-space:nowrap}
+table.doc-items td.d{padding-right:12px;word-break:break-word}
+table.doc-items tr.doc-empty td{color:var(--muted);font-style:italic;text-align:center;padding:16px 4px}
+.doc-totals-wrap{text-align:right;margin-top:10px}
+table.doc-totals{display:inline-table;border-collapse:collapse;font-size:13px;min-width:240px}
+.doc-totals td{padding:5px 4px;text-align:right}
+.doc-totals td:first-child{color:#33475B;padding-right:18px;white-space:nowrap}
+.doc-totals tr.grand td{font-size:16px;font-weight:800;color:var(--navy);border-top:2px solid var(--navy);padding-top:8px}
+.doc-notes{margin:18px 0 0;padding:12px 14px;background:var(--bg);border-radius:10px;font-size:12.5px;color:#33475B;white-space:pre-line}
+@media (max-width:760px){
+  .item-head{display:none}
+  .item-row{grid-template-columns:1fr 1fr 1fr;gap:5px;padding:10px;border:1px solid var(--line);border-radius:12px;margin-bottom:8px}
+  .item-row .item-desc{grid-column:1 / -1}
+  .item-row .line-amount{align-self:center}
+  .doc-top{flex-direction:column}
+  .doc-headright{text-align:left}
+  .doc-meta{margin-left:0}
+  .doc-meta td:first-child{padding-left:0}
+}
+@media print{
+  @page{size:auto;margin:12mm}
+  html,body{background:#fff !important}
+  header.site,footer.site{display:none !important}
+  main{max-width:none;margin:0;padding:0}
+  main > :not(.calc-grid){display:none !important}
+  .calc-grid{display:block}
+  .calc-grid > .stack{display:none !important}
+  .no-print{display:none !important}
+  .card.result.preview-card{border:0 !important;border-radius:0 !important;padding:0 !important;box-shadow:none !important}
+  .doc-sheet{border:0;border-radius:0;padding:0;font-size:11.5pt;line-height:1.45}
+  .doc-title{font-size:26pt}
+  .doc-notes{background:#F4F6F8}
+  tr,.doc-notes{page-break-inside:avoid}
+  a{color:inherit;text-decoration:none}
+}</style>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareApplication", "@id": "https://dotorymook-studio.github.io/small-biz-pricing-tools/invoice-estimate-generator.html#app", "name": "Free Invoice & Estimate Generator", "url": "https://dotorymook-studio.github.io/small-biz-pricing-tools/invoice-estimate-generator.html", "description": "Free invoice and estimate generator for small service businesses. Add your business, client, line items, tax and discount, see subtotal and total due live, then print or save a clean PDF. No sign-up, runs in your browser.", "applicationCategory": "BusinessApplication", "applicationSubCategory": "Invoice Generator", "operatingSystem": "Web browser (desktop and mobile)", "browserRequirements": "Requires JavaScript", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "featureList": ["Invoice or Estimate / Quote toggle", "Line items with description, quantity and unit price (add or remove rows)", "Discount by percent or dollar amount", "Sales tax rate with live subtotal, discount, tax and total due", "Print or save to PDF in a clean Letter / A4 invoice layout", "Runs offline in your browser — nothing is uploaded, no sign-up"], "inLanguage": "en-US", "publisher": {"@type": "Organization", "name": "LedgerKitDesign", "url": "https://ledgerkitdesign.gumroad.com"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is this invoice and estimate generator really free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The generator is free to use with no account, no email and no payment. Everything runs in your own browser, and there is no limit on how many invoices or estimates you create."}}, {"@type": "Question", "name": "What is the difference between an invoice and an estimate?", "acceptedAnswer": {"@type": "Answer", "text": "An invoice is a request for payment after the work is done or agreed, with a due date. An estimate (also called a quote) is a proposed price before the work starts, usually valid until a set date. Flip the Invoice / Estimate toggle and the title, number label, date label and total label change to match."}}, {"@type": "Question", "name": "Is my business or client data uploaded anywhere?", "acceptedAnswer": {"@type": "Answer", "text": "No. All of the math and preview run in your browser with plain JavaScript. Nothing you type is sent to a server, stored in a cookie or shared with anyone. Close the tab and it is gone, so save your PDF before you leave."}}, {"@type": "Question", "name": "How do I save the invoice or estimate as a PDF?", "acceptedAnswer": {"@type": "Answer", "text": "Press Print / Save PDF above the preview, then choose Save as PDF as the destination in your browser print dialog. The print layout hides the form and the rest of the page and prints only the clean invoice sheet on Letter or A4 paper."}}, {"@type": "Question", "name": "Is sales tax calculated before or after the discount?", "acceptedAnswer": {"@type": "Answer", "text": "After the discount. The calculator takes the subtotal, subtracts the discount (percent or dollar amount), then applies the sales tax rate to the discounted amount. Enter 0 in the sales tax field if you do not charge sales tax."}}, {"@type": "Question", "name": "Can I use this invoice generator for any type of service business?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. It is built for cleaners, groomers, handymen, lawn care crews, detailers, painters, mobile beauty pros, wedding planners, photographers, bakers, trainers and any other small service business. Each line item takes any description, quantity and unit price."}}]}]}
+</script>
+</head>
+<body>
+<header class="site">
+  <div class="hwrap">
+    <a class="brand" href="./">Small Biz Pricing Tools</a>
+    <span class="byline">by LedgerKitDesign</span>
+    <nav aria-label="Calculators">
+      <a href="./">All calculators</a>
+      <a href="cleaning-pricing-calculator.html">Cleaning</a>
+      <a href="pet-grooming-pricing-calculator.html">Pet grooming</a>
+      <a href="mobile-beauty-pricing-calculator.html">Mobile beauty</a>
+      <a href="handyman-estimate-calculator.html">Handyman</a>
+      <a href="airbnb-profit-calculator.html">Airbnb</a>
+      <a href="lawn-care-pricing-calculator.html">Lawn care</a>
+      <a href="mobile-detailing-pricing-calculator.html">Detailing</a>
+      <a href="painting-estimate-calculator.html">Painting</a>
+      <a href="wedding-planner-pricing-calculator.html">Wedding</a>
+      <a href="photographer-pricing-calculator.html">Photography</a>
+      <a href="bakery-pricing-calculator.html">Bakery</a>
+      <a href="fitness-coach-pricing-calculator.html">Fitness</a>
+      <a href="quarterly-tax-calculator.html">Quarterly tax</a>
+      <a href="invoice-estimate-generator.html">Invoice</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <p class="crumb"><a href="./">← All free calculators</a></p>
+  <div class="kicker">Invoice &amp; estimate generator · Free</div>
+  <h1>Free Invoice &amp; Estimate Generator</h1>
+  <p class="lead">Create a clean invoice or estimate for any service business — add your business and client details, line items, sales tax and a discount, and see the subtotal, tax and total due update as you type. Then print or save it as a PDF. No sign-up; nothing leaves your browser.</p>
+
+  <div class="calc-grid">
+    <div class="stack no-print">
+      <section class="card" aria-labelledby="parties-h">
+        <h2 id="parties-h">1 · Your business &amp; client</h2>
+        <div class="grid2">
+          <div class="field">
+            <label for="businessName">Business name</label>
+            <input id="businessName" type="text" value="Sparkle Home Cleaning" autocomplete="organization">
+          </div>
+          <div class="field">
+            <label for="clientName">Client name</label>
+            <input id="clientName" type="text" value="Jordan Miller" autocomplete="off">
+          </div>
+        </div>
+        <div class="grid2">
+          <div class="field">
+            <label for="businessContact">Your contact (email · phone · address)</label>
+            <textarea id="businessContact" rows="2">hello@sparklehome.example · (555) 010-0142 · 123 Main St, Springfield, IL 62704</textarea>
+          </div>
+          <div class="field">
+            <label for="clientAddress">Client address</label>
+            <textarea id="clientAddress" rows="2">88 Oak Street, Springfield, IL 62704</textarea>
+          </div>
+        </div>
+      </section>
+
+      <section class="card" aria-labelledby="doc-h">
+        <h2 id="doc-h">2 · Document</h2>
+        <div class="seg-toggle" role="radiogroup" aria-label="Document type">
+          <label for="docTypeInvoice" id="segInvoice" class="on"><input type="radio" id="docTypeInvoice" name="docType" value="invoice" checked> Invoice</label>
+          <label for="docTypeEstimate" id="segEstimate"><input type="radio" id="docTypeEstimate" name="docType" value="estimate"> Estimate / Quote</label>
+        </div>
+        <div class="grid3">
+          <div class="field">
+            <label for="docNumber"><span id="numLabel">Invoice #</span></label>
+            <input id="docNumber" type="text" value="INV-2026-001">
+          </div>
+          <div class="field">
+            <label for="issueDate"><span id="dateLabel">Issue date</span></label>
+            <input id="issueDate" type="date" value="2026-12-19">
+          </div>
+          <div class="field">
+            <label for="dueDate"><span id="dueLabel">Due date</span></label>
+            <input id="dueDate" type="date" value="2027-01-18">
+          </div>
+        </div>
+      </section>
+
+      <section class="card" aria-labelledby="items-h">
+        <h2 id="items-h">3 · Line items</h2>
+        <div class="item-head" aria-hidden="true"><span>Description</span><span>Qty</span><span>Unit price</span><span>Amount</span><span></span></div>
+        <div id="itemRows">
+        <div class="item-row">
+          <input class="item-desc" type="text" value="House cleaning — 3 bed / 2 bath deep clean" aria-label="Item description">
+          <input class="item-qty" type="number" inputmode="decimal" value="1" min="0" step="0.25" aria-label="Quantity">
+          <input class="item-price" type="number" inputmode="decimal" value="180" min="0" step="1" aria-label="Unit price">
+          <span class="line-amount">$180.00</span>
+          <button type="button" class="remove-row" aria-label="Remove item">×</button>
+        </div>
+        <div class="item-row">
+          <input class="item-desc" type="text" value="Inside oven &amp; fridge add-on" aria-label="Item description">
+          <input class="item-qty" type="number" inputmode="decimal" value="1" min="0" step="0.25" aria-label="Quantity">
+          <input class="item-price" type="number" inputmode="decimal" value="45" min="0" step="1" aria-label="Unit price">
+          <span class="line-amount">$45.00</span>
+          <button type="button" class="remove-row" aria-label="Remove item">×</button>
+        </div>
+        <div class="item-row">
+          <input class="item-desc" type="text" value="Supplies &amp; travel" aria-label="Item description">
+          <input class="item-qty" type="number" inputmode="decimal" value="1" min="0" step="0.25" aria-label="Quantity">
+          <input class="item-price" type="number" inputmode="decimal" value="15" min="0" step="1" aria-label="Unit price">
+          <span class="line-amount">$15.00</span>
+          <button type="button" class="remove-row" aria-label="Remove item">×</button>
+        </div>
+        </div>
+        <div class="item-foot">
+          <button type="button" class="ghost" id="addRow">+ Add line item</button>
+          <span class="print-hint">Qty × unit price is calculated live.</span>
+        </div>
+      </section>
+
+      <section class="card" aria-labelledby="tax-h">
+        <h2 id="tax-h">4 · Tax, discount &amp; notes</h2>
+        <div class="grid3">
+          <div class="field">
+            <label for="taxRate">Sales tax (%)</label>
+            <input id="taxRate" type="number" inputmode="decimal" value="8.25" min="0" max="100" step="0.01">
+            <div class="hint">Applied to the subtotal after discount. Enter 0 if you do not charge sales tax.</div>
+          </div>
+          <div class="field">
+            <label for="discountType">Discount type</label>
+            <select id="discountType">
+              <option value="pct" selected>Percent (%)</option>
+              <option value="amount">Dollar amount ($)</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="discountValue" id="discountLabel">Discount (%)</label>
+            <input id="discountValue" type="number" inputmode="decimal" value="10" min="0" step="0.5">
+            <div class="hint">Set to 0 for no discount.</div>
+          </div>
+        </div>
+        <div class="field">
+          <label for="notes">Payment terms / notes</label>
+          <textarea id="notes" rows="2">Payment is due by the date shown. Thank you for your business!</textarea>
+        </div>
+      </section>
+    </div>
+
+    <section class="card result preview-card" aria-labelledby="result-h">
+      <div class="result-head no-print">
+        <div>
+          <div class="kicker" id="result-h">Total due</div>
+          <div class="big" id="totalBig">$233.82</div>
+          <p class="sub" id="totalSub">Subtotal $240.00 · Discount −$24.00 · Sales tax $17.82 · updates as you type.</p>
+        </div>
+        <span class="pill" id="totalPill">Invoice · Total Due</span>
+      </div>
+      <div class="print-bar no-print">
+        <button type="button" class="btn-print" id="printBtn">Print / Save PDF</button>
+        <span class="print-hint">Opens your browser print dialog — choose <b>Save as PDF</b> for a paperless copy. Prints on Letter or A4.</span>
+      </div>
+      <div class="doc-sheet" id="docSheet">
+        <div class="doc-top">
+          <div class="doc-biz">
+            <div class="doc-biz-name" id="docBizName">Sparkle Home Cleaning</div>
+            <p class="doc-contact" id="docBizContact">hello@sparklehome.example · (555) 010-0142 · 123 Main St, Springfield, IL 62704</p>
+          </div>
+          <div class="doc-headright">
+            <div class="doc-title" id="docTitle">INVOICE</div>
+            <table class="doc-meta"><tbody>
+              <tr><td id="docNumberLabel">Invoice #</td><td id="docNumberVal">INV-2026-001</td></tr>
+              <tr><td id="docDateLabel">Issue date</td><td id="docDateVal">Dec 19, 2026</td></tr>
+              <tr><td id="docDueLabel">Due date</td><td id="docDueVal">Jan 18, 2027</td></tr>
+            </tbody></table>
+          </div>
+        </div>
+        <div class="doc-billto">
+          <div class="doc-label" id="docBillToLabel">Bill To</div>
+          <p class="doc-client-name" id="docClientName">Jordan Miller</p>
+          <p class="doc-client-addr" id="docClientAddress">88 Oak Street, Springfield, IL 62704</p>
+        </div>
+        <table class="doc-items">
+          <thead><tr><th>Description</th><th class="n">Qty</th><th class="n">Unit price</th><th class="n">Amount</th></tr></thead>
+          <tbody id="docItems"></tbody>
+        </table>
+        <div class="doc-totals-wrap">
+          <table class="doc-totals"><tbody>
+            <tr><td>Subtotal</td><td id="docSubtotal">$240.00</td></tr>
+            <tr id="docDiscountRow"><td id="docDiscountLabel">Discount (10%)</td><td id="docDiscount">−$24.00</td></tr>
+            <tr><td id="docTaxLabel">Sales tax (8.25%)</td><td id="docTax">$17.82</td></tr>
+            <tr class="grand"><td id="docTotalLabel">Total Due</td><td id="docTotal">$233.82</td></tr>
+          </tbody></table>
+        </div>
+        <div class="doc-notes" id="docNotesWrap">
+          <div class="doc-label" id="docNotesLabel">Payment terms &amp; notes</div>
+          <div id="docNotes">Payment is due by the date shown. Thank you for your business!</div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <aside class="cta" aria-labelledby="cta-h">
+    <div class="kicker">Full spreadsheet · Google Sheets &amp; Excel</div>
+    <h2 id="cta-h">Want the full 10-tab Google Sheets &amp; Excel OS (Client Tracker, Invoices &amp; Annual Tax Summary)?</h2>
+    <p>This generator makes one invoice or estimate. The <b>LedgerKit Finance &amp; Pricing OS</b> keeps every client, quote, job, expense, invoice and month in one file — with the same pricing and invoice logic built in, plus a Client Tracker, an invoice log and an Annual Tax Summary.</p>
+    <ul class="ticks">
+      <li>10 linked tabs: Client Tracker, Quote, Jobs, Expenses, Invoices, Dashboard, Annual, Mileage</li>
+      <li>Works in Google Sheets and Microsoft Excel — no macros, no subscription</li>
+      <li>Instant download: .xlsx + plain-English PDF guide, with example rows filled in</li>
+    </ul>
+    <div class="bundle-grid">
+      <a class="bundle-card" id="bundle-home-services" href="https://ledgerkitdesign.gumroad.com/l/home-services-finance-os-bundle/LAUNCH30" target="_blank" rel="noopener">
+        <div class="kicker">6 spreadsheets · Home services &amp; trades</div>
+        <h3>Home Services &amp; Trades Finance OS Bundle</h3>
+        <p>Cleaning · Lawn care · Handyman · Mobile car detailing · Painting · Short-term rental</p>
+        <div class="bundle-price"><span class="bundle-save">Save 55%</span><s>$49</s> <b>$34.30</b></div>
+        <span class="bundle-note">with code <code>LAUNCH30</code> · $108 if bought separately</span>
+        <span class="bundle-meta">6 × 10-tab .xlsx + 6 PDF guides · 60 tabs · 13 files</span>
+        <span class="go">Get the 6-spreadsheet bundle →</span>
+      </a>
+      <a class="bundle-card" id="bundle-mega" href="https://ledgerkitdesign.gumroad.com/l/complete-small-business-finance-bundle/LAUNCH30" target="_blank" rel="noopener">
+        <div class="kicker">All 12 spreadsheets · Best value</div>
+        <h3>Complete Small Business Finance OS Mega Bundle</h3>
+        <p>Every profession edition: cleaning, pet grooming, mobile beauty, handyman, rentals, lawn care, detailing, painting, wedding, photography, bakery, fitness</p>
+        <div class="bundle-price"><span class="bundle-save">Save 63%</span><s>$79</s> <b>$55.30</b></div>
+        <span class="bundle-note">with code <code>LAUNCH30</code> · $216 if bought separately</span>
+        <span class="bundle-meta">12 × 10-tab .xlsx + 12 PDF guides · 120 tabs · 25 files</span>
+        <span class="go">Get the 12-spreadsheet mega bundle →</span>
+      </a>
+    </div>
+    <div class="btnrow">
+      <a class="btn primary" id="cta-gumroad" href="https://ledgerkitdesign.gumroad.com" target="_blank" rel="noopener">Shop on Gumroad</a>
+      <a class="btn ghost" id="cta-etsy" href="https://www.etsy.com/shop/LedgerKitDesign" target="_blank" rel="noopener">Shop on Etsy</a>
+    </div>
+    <p class="fine"><s>$18</s> <b>$12.60</b> per profession template with 30% off code <code>LAUNCH30</code> on Gumroad · Etsy shop sale 30% off · Instant digital download.</p>
+  </aside>
+
+  <section class="section" aria-labelledby="how-h">
+    <h2 id="how-h">How the invoice &amp; estimate generator works</h2>
+    <div class="explain">
+      <div><b>1 · Pick invoice or estimate</b><span>The document title, number label, date label, due date label and total label switch between Invoice and Estimate / Quote.</span></div>
+      <div><b>2 · Fill in the line items</b><span>Each row takes a description, quantity and unit price; add or remove rows and every amount, the subtotal and the total recalculate as you type.</span></div>
+      <div><b>3 · Print or save as PDF</b><span>The preview is a clean Letter / A4 sheet. Press Print / Save PDF and choose Save as PDF — nothing leaves your browser.</span></div>
+    </div>
+    <pre class="formula">Line amount      = quantity × unit price
+Subtotal         = sum of all line amounts
+Discount (%)     = subtotal × discount % ÷ 100
+Discount ($)     = the dollar amount, capped at the subtotal
+Taxable amount   = subtotal − discount
+Sales tax        = taxable amount × sales tax % ÷ 100
+Total due        = taxable amount + sales tax</pre>
+    <p class="note">Estimates only. Sales tax rules, invoice requirements and payment terms vary by state and country — confirm them for your business and keep your records. This generator does not store or send anything you type.</p>
+  </section>
+
+  <section class="section" aria-labelledby="faq-h">
+    <h2 id="faq-h">Invoice &amp; estimate generator FAQ</h2>
+    <details>
+      <summary>Is this invoice and estimate generator really free?</summary>
+      <p>Yes. The generator is free to use with no account, no email and no payment. Everything runs in your own browser, and there is no limit on how many invoices or estimates you create.</p>
+    </details>
+    <details>
+      <summary>What is the difference between an invoice and an estimate?</summary>
+      <p>An invoice is a request for payment after the work is done or agreed, with a due date. An estimate (also called a quote) is a proposed price before the work starts, usually valid until a set date. Flip the Invoice / Estimate toggle and the title, number label, date label and total label change to match.</p>
+    </details>
+    <details>
+      <summary>Is my business or client data uploaded anywhere?</summary>
+      <p>No. All of the math and preview run in your browser with plain JavaScript. Nothing you type is sent to a server, stored in a cookie or shared with anyone. Close the tab and it is gone, so save your PDF before you leave.</p>
+    </details>
+    <details>
+      <summary>How do I save the invoice or estimate as a PDF?</summary>
+      <p>Press Print / Save PDF above the preview, then choose Save as PDF as the destination in your browser print dialog. The print layout hides the form and the rest of the page and prints only the clean invoice sheet on Letter or A4 paper.</p>
+    </details>
+    <details>
+      <summary>Is sales tax calculated before or after the discount?</summary>
+      <p>After the discount. The calculator takes the subtotal, subtracts the discount (percent or dollar amount), then applies the sales tax rate to the discounted amount. Enter 0 in the sales tax field if you do not charge sales tax.</p>
+    </details>
+    <details>
+      <summary>Can I use this invoice generator for any type of service business?</summary>
+      <p>Yes. It is built for cleaners, groomers, handymen, lawn care crews, detailers, painters, mobile beauty pros, wedding planners, photographers, bakers, trainers and any other small service business. Each line item takes any description, quantity and unit price.</p>
+    </details>
+  </section>
+
+  <section class="section" aria-labelledby="rel-h">
+    <h2 id="rel-h">More free calculators</h2>
+    <div class="related">
+      <a href="cleaning-pricing-calculator.html">Cleaning quote calculator</a>
+      <a href="pet-grooming-pricing-calculator.html">Pet grooming pricing calculator</a>
+      <a href="mobile-beauty-pricing-calculator.html">Mobile beauty pricing calculator</a>
+      <a href="handyman-estimate-calculator.html">Handyman estimate calculator</a>
+      <a href="airbnb-profit-calculator.html">Airbnb profit calculator</a>
+      <a href="lawn-care-pricing-calculator.html">Lawn care quote calculator</a>
+      <a href="mobile-detailing-pricing-calculator.html">Mobile detailing pricing calculator</a>
+      <a href="painting-estimate-calculator.html">Painting estimate calculator</a>
+      <a href="wedding-planner-pricing-calculator.html">Wedding planner fee calculator</a>
+      <a href="photographer-pricing-calculator.html">Photographer pricing calculator</a>
+      <a href="bakery-pricing-calculator.html">Bakery pricing calculator</a>
+      <a href="fitness-coach-pricing-calculator.html">Personal trainer pricing calculator</a>
+      <a href="quarterly-tax-calculator.html">Quarterly tax set-aside calculator</a>
+      <a href="./">All calculators</a>
+    </div>
+  </section>
+</main>
+<footer class="site">
+  <div class="fwrap">
+    <p><b>Small Biz Pricing Tools</b> by <a href="https://ledgerkitdesign.gumroad.com" target="_blank" rel="noopener">LedgerKitDesign</a> · Free calculators for planning only — estimates, not tax, legal or accounting advice.</p>
+    <p>© 2026 LedgerKitDesign. Airbnb and VRBO are trademarks of their respective owners; this site is not affiliated with or endorsed by them.</p>
+  </div>
+</footer>
+<template id="rowTemplate">
+  <div class="item-row">
+    <input class="item-desc" type="text" value="" placeholder="Describe the work or product" aria-label="Item description">
+    <input class="item-qty" type="number" inputmode="decimal" value="1" min="0" step="0.25" aria-label="Quantity">
+    <input class="item-price" type="number" inputmode="decimal" value="" min="0" step="1" aria-label="Unit price">
+    <span class="line-amount">$0.00</span>
+    <button type="button" class="remove-row" aria-label="Remove item">×</button>
+  </div>
+</template>
+<script>
+(function(){
+  var $ = function(id){ return document.getElementById(id); };
+  var NOTES_DEFAULT = {
+    invoice: 'Payment is due by the date shown. Thank you for your business!',
+    estimate: 'This estimate is valid until the date shown. Prices are subject to change after that date.'
+  };
+
+  /* ==CALC-START== */
+  function toNum(v){
+    var n = Number(v);
+    return isFinite(n) ? n : 0;
+  }
+  function round2(n){
+    return Math.round((n + Number.EPSILON) * 100) / 100;
+  }
+  function docLabels(docType){
+    var est = docType === 'estimate';
+    return {
+      docType: est ? 'estimate' : 'invoice',
+      isEstimate: est,
+      title: est ? 'ESTIMATE' : 'INVOICE',
+      numberLabel: est ? 'Estimate #' : 'Invoice #',
+      issueLabel: est ? 'Date' : 'Issue date',
+      dueLabel: est ? 'Valid until' : 'Due date',
+      billToLabel: est ? 'Prepared For' : 'Bill To',
+      totalLabel: est ? 'Estimated Total' : 'Total Due',
+      totalKicker: est ? 'Estimated total' : 'Total due',
+      notesLabel: est ? 'Notes & terms' : 'Payment terms & notes',
+      defaultNotes: est
+        ? 'This estimate is valid until the date shown. Prices are subject to change after that date.'
+        : 'Payment is due by the date shown. Thank you for your business!'
+    };
+  }
+  function calcInvoice(p){
+    p = p || {};
+    var labels = docLabels(p.docType || 'invoice');
+    var rawItems = (p.items && p.items.length) ? p.items : [];
+    var lines = [];
+    var subtotal = 0, totalQty = 0;
+    for (var i = 0; i < rawItems.length; i++){
+      var it = rawItems[i] || {};
+      var desc = String(it.desc == null ? '' : it.desc).trim();
+      var qty = Math.max(0, toNum(it.qty));
+      var price = Math.max(0, toNum(it.price));
+      if (desc === '' && qty === 0 && price === 0) continue;
+      var amount = round2(qty * price);
+      lines.push({ desc: desc || ('Item ' + (lines.length + 1)), qty: qty, price: price, amount: amount });
+      subtotal += amount;
+      totalQty += qty;
+    }
+    subtotal = round2(subtotal);
+    var dType = (p.discountType === 'amount') ? 'amount' : 'pct';
+    var dVal = Math.max(0, toNum(p.discountValue));
+    var discount = 0, discountPct = 0;
+    if (dType === 'pct'){
+      discountPct = Math.min(100, dVal);
+      discount = round2(subtotal * discountPct / 100);
+    } else {
+      discount = round2(Math.min(subtotal, dVal));
+      discountPct = subtotal > 0 ? (discount / subtotal) * 100 : 0;
+    }
+    var afterDiscount = round2(subtotal - discount);
+    var taxRate = Math.min(100, Math.max(0, toNum(p.taxRatePct)));
+    var tax = round2(afterDiscount * taxRate / 100);
+    var total = round2(afterDiscount + tax);
+    return {
+      labels: labels, isEstimate: labels.isEstimate, docType: labels.docType,
+      lines: lines, lineCount: lines.length, totalQty: round2(totalQty),
+      subtotal: subtotal,
+      discountType: dType, discountValue: dVal, discountPct: discountPct, discount: discount,
+      afterDiscount: afterDiscount,
+      taxRatePct: taxRate, tax: tax,
+      total: total,
+      hasDiscount: discount > 0, hasTax: taxRate > 0
+    };
+  }
+  function formatDateShort(iso){
+    if (!iso) return '';
+    var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(iso));
+    if (!m) return String(iso);
+    var months = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+    var mi = parseInt(m[2], 10) - 1;
+    if (mi < 0 || mi > 11) return String(iso);
+    return months[mi] + ' ' + parseInt(m[3], 10) + ', ' + m[1];
+  }
+  function fmtMoney(n){
+    var v = round2(toNum(n));
+    var neg = v < -0.0001;
+    var abs = Math.abs(v);
+    var whole = Math.floor(abs + 1e-9);
+    var cents = Math.round((abs - whole) * 100);
+    if (cents === 100){ whole += 1; cents = 0; }
+    var withCommas = String(whole).replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+    return (neg ? '−$' : '$') + withCommas + '.' + (cents < 10 ? '0' : '') + cents;
+  }
+  function fmtQty(q){
+    var v = round2(toNum(q));
+    return String(v);
+  }
+  function fmtPct(x){
+    var v = Math.round(toNum(x) * 100) / 100;
+    return String(v) + '%';
+  }
+  /* ==CALC-END== */
+
+  function escapeHtml(s){
+    return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  }
+
+  function readItems(){
+    var rows = $('itemRows').querySelectorAll('.item-row');
+    var items = [];
+    for (var i = 0; i < rows.length; i++){
+      items.push({
+        desc: rows[i].querySelector('.item-desc').value,
+        qty: rows[i].querySelector('.item-qty').value,
+        price: rows[i].querySelector('.item-price').value
+      });
+    }
+    return items;
+  }
+
+  function checkedDocType(){
+    var dt = document.querySelector('input[name="docType"]:checked');
+    return dt ? dt.value : 'invoice';
+  }
+
+  function readForm(){
+    return {
+      docType: checkedDocType(),
+      items: readItems(),
+      discountType: $('discountType').value,
+      discountValue: $('discountValue').value,
+      taxRatePct: $('taxRate').value
+    };
+  }
+
+  function render(){
+    var r = calcInvoice(readForm());
+    var L = r.labels;
+
+    var rows = $('itemRows').querySelectorAll('.item-row');
+    for (var i = 0; i < rows.length; i++){
+      var q = Math.max(0, toNum(rows[i].querySelector('.item-qty').value));
+      var pr = Math.max(0, toNum(rows[i].querySelector('.item-price').value));
+      rows[i].querySelector('.line-amount').textContent = fmtMoney(round2(q * pr));
+    }
+
+    $('docTitle').textContent = L.title;
+    $('docTitle').className = 'doc-title' + (r.isEstimate ? ' estimate' : '');
+    $('numLabel').textContent = L.numberLabel;
+    $('dateLabel').textContent = L.issueLabel;
+    $('dueLabel').textContent = L.dueLabel;
+    $('docNumberLabel').textContent = L.numberLabel;
+    $('docDateLabel').textContent = L.issueLabel;
+    $('docDueLabel').textContent = L.dueLabel;
+    $('docBillToLabel').textContent = L.billToLabel;
+    $('docTotalLabel').textContent = L.totalLabel;
+    $('docNotesLabel').textContent = L.notesLabel;
+    $('result-h').textContent = L.totalKicker;
+    $('totalPill').textContent = (r.isEstimate ? 'Estimate' : 'Invoice') + ' · ' + L.totalLabel;
+
+    $('docBizName').textContent = $('businessName').value.trim() || 'Your Business Name';
+    var bizContact = $('businessContact').value.trim();
+    $('docBizContact').textContent = bizContact;
+    $('docBizContact').hidden = bizContact === '';
+    $('docClientName').textContent = $('clientName').value.trim() || 'Client Name';
+    var clientAddr = $('clientAddress').value.trim();
+    $('docClientAddress').textContent = clientAddr;
+    $('docClientAddress').hidden = clientAddr === '';
+    $('docNumberVal').textContent = $('docNumber').value.trim() || '—';
+    $('docDateVal').textContent = formatDateShort($('issueDate').value) || '—';
+    $('docDueVal').textContent = formatDateShort($('dueDate').value) || '—';
+
+    var lineHtml = '';
+    if (r.lines.length === 0){
+      lineHtml = '<tr class="doc-empty"><td colspan="4">Add a line item to start your ' + (r.isEstimate ? 'estimate' : 'invoice') + '.</td></tr>';
+    } else {
+      for (var j = 0; j < r.lines.length; j++){
+        var ln = r.lines[j];
+        lineHtml += '<tr><td class="d">' + escapeHtml(ln.desc) + '</td><td class="n">' + fmtQty(ln.qty) + '</td><td class="n">' + fmtMoney(ln.price) + '</td><td class="n">' + fmtMoney(ln.amount) + '</td></tr>';
+      }
+    }
+    $('docItems').innerHTML = lineHtml;
+
+    $('docSubtotal').textContent = fmtMoney(r.subtotal);
+    $('docDiscountRow').hidden = !r.hasDiscount;
+    $('docDiscountLabel').textContent = r.discountType === 'pct' ? ('Discount (' + fmtPct(r.discountPct) + ')') : 'Discount';
+    $('docDiscount').textContent = fmtMoney(-r.discount);
+    $('docTaxLabel').textContent = 'Sales tax (' + fmtPct(r.taxRatePct) + ')';
+    $('docTax').textContent = fmtMoney(r.tax);
+    $('docTotal').textContent = fmtMoney(r.total);
+    $('totalBig').textContent = fmtMoney(r.total);
+    $('totalSub').textContent = 'Subtotal ' + fmtMoney(r.subtotal) + (r.hasDiscount ? ' · Discount ' + fmtMoney(-r.discount) : '') + ' · Sales tax ' + fmtMoney(r.tax) + ' · updates as you type.';
+    $('discountLabel').textContent = r.discountType === 'pct' ? 'Discount (%)' : 'Discount ($)';
+    $('docNotes').textContent = $('notes').value.trim();
+    $('docNotesWrap').hidden = $('notes').value.trim() === '';
+  }
+
+  function syncSeg(){
+    var type = checkedDocType();
+    $('segInvoice').className = type === 'invoice' ? 'on' : '';
+    $('segEstimate').className = type === 'estimate' ? 'on' : '';
+  }
+
+  function onDocTypeChange(){
+    var type = checkedDocType();
+    var other = type === 'estimate' ? 'invoice' : 'estimate';
+    if ($('notes').value.trim() === NOTES_DEFAULT[other]){
+      $('notes').value = NOTES_DEFAULT[type];
+    }
+    syncSeg();
+    render();
+  }
+
+  $('addRow').addEventListener('click', function(){
+    var row = $('rowTemplate').content.firstElementChild.cloneNode(true);
+    $('itemRows').appendChild(row);
+    render();
+    var first = row.querySelector('.item-desc');
+    if (first) first.focus();
+  });
+
+  $('itemRows').addEventListener('click', function(e){
+    var btn = e.target && e.target.closest ? e.target.closest('.remove-row') : null;
+    if (!btn) return;
+    var row = btn.closest('.item-row');
+    var rows = $('itemRows').querySelectorAll('.item-row');
+    if (rows.length <= 1){
+      row.querySelector('.item-desc').value = '';
+      row.querySelector('.item-qty').value = '1';
+      row.querySelector('.item-price').value = '';
+    } else {
+      row.parentNode.removeChild(row);
+    }
+    render();
+  });
+
+  $('itemRows').addEventListener('input', render);
+  $('printBtn').addEventListener('click', function(){ window.print(); });
+
+  ['businessName','businessContact','clientName','clientAddress','docNumber','issueDate','dueDate','taxRate','discountType','discountValue','notes'].forEach(function(id){
+    $(id).addEventListener('input', render);
+    $(id).addEventListener('change', render);
+  });
+  var radios = document.querySelectorAll('input[name="docType"]');
+  for (var k = 0; k < radios.length; k++){
+    radios[k].addEventListener('change', onDocTypeChange);
+  }
+
+  syncSeg();
+  render();
+})();
+</script>
+</body>
+</html>
