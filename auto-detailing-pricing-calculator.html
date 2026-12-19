@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Auto Detailing &amp; Ceramic Coating Pricing Calculator (Free)</title>
+<meta name="description" content="Free auto detailing & ceramic coating pricing calculator: package x vehicle size, chemical cost, supplies, detailer labor, shop cost, target margin, break-even price and profit per hour.">
+<link rel="canonical" href="https://dotorymook-studio.github.io/small-biz-pricing-tools/auto-detailing-pricing-calculator.html">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#1B3A5C">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Small Biz Pricing Tools">
+<meta property="og:title" content="Auto Detailing &amp; Ceramic Coating Pricing Calculator (Free)">
+<meta property="og:description" content="Price a detail, paint correction or ceramic coating by package and vehicle size: hours by size factor, chemical cost, supplies, detailer labor and shop cost → break-even, a suggested price in $5 steps, profit and profit per hour.">
+<meta property="og:url" content="https://dotorymook-studio.github.io/small-biz-pricing-tools/auto-detailing-pricing-calculator.html">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://dotorymook-studio.github.io/small-biz-pricing-tools/og_image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Auto Detailing &amp; Ceramic Coating Pricing Calculator (Free)">
+<meta name="twitter:description" content="10 detail, paint correction and ceramic coating packages × Sedan 1.00 / SUV 1.15 / Truck 1.25 / Van 1.35 → hours, chemical cost, supplies, equipment, labor, shop fixed cost, break-even, a suggested price, profit, margin and profit per hour. Free, no sign-up.">
+<meta name="twitter:image" content="https://dotorymook-studio.github.io/small-biz-pricing-tools/og_image.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231B3A5C'/%3E%3Ctext x='32' y='45' font-size='38' font-family='Arial,sans-serif' font-weight='700' text-anchor='middle' fill='%23fff'%3E%24%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareApplication", "@id": "https://dotorymook-studio.github.io/small-biz-pricing-tools/auto-detailing-pricing-calculator.html#app", "name": "Auto Detailing & Ceramic Coating Pricing Calculator", "url": "https://dotorymook-studio.github.io/small-biz-pricing-tools/auto-detailing-pricing-calculator.html", "description": "Free auto detailing and ceramic coating pricing calculator. Pick one of 10 detail, paint correction and coating packages and a vehicle size factor (Sedan 1.00, SUV 1.15, Truck 1.25, Van 1.35) to get the hours (nearest quarter hour), chemical cost, supplies and equipment wear, detailer labor, shop fixed cost, break-even price, a suggested price at your target margin rounded up to $5, profit, margin, profit per hour, revenue per hour and chemical share of price.", "applicationCategory": "BusinessApplication", "applicationSubCategory": "Pricing Calculator", "operatingSystem": "Web browser (desktop and mobile)", "browserRequirements": "Requires JavaScript", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "featureList": ["10-package menu: Interior, Exterior, Full Detail, Paint Correction and Ceramic Coating with base hours, chemical cost, supplies, equipment wear and menu price", "Vehicle size factors: Sedan 1.00, SUV 1.15, Truck 1.25, Van 1.35", "Hours = ROUND(base hours × size factor × 4, 0) ÷ 4 + extra hours (nearest quarter hour)", "Chemical cost, supplies and equipment wear scale with the vehicle size factor and stay editable", "Detailer labor at $/hour and shop fixed cost per bay-hour → break-even price", "Suggested price = break-even ÷ (1 − target net margin), rounded UP to the next $5", "Profit, profit margin, profit per hour, revenue per hour, chemical share and gap vs suggested price"], "inLanguage": "en-US", "publisher": {"@type": "Organization", "name": "LedgerKitDesign", "url": "https://ledgerkitdesign.gumroad.com"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I price a ceramic coating or auto detailing job?", "acceptedAnswer": {"@type": "Answer", "text": "Hours on the vehicle = ROUND(package base hours × vehicle size factor × 4, 0) ÷ 4 (nearest quarter hour) + extra hours. Then break-even price = chemical cost + supplies + equipment wear + detailer labor (hours × rate) + shop fixed cost (hours × bay-hour rate). On the default job — Ceramic Coating - 5-Year on an SUV: 10.0 base hours × 1.15 = 11.50 hours; chemical $245.00 × 1.15 = $281.75, supplies $46.00, equipment $28.75; labor 11.50 h × $26.00 = $299.00; shop 11.50 h × $12.00 = $138.00. Break-even = $793.50. At a 40% target margin the suggested price is $793.50 ÷ 0.60 = $1,322.50, rounded up to the next $5 = $1,325."}}, {"@type": "Question", "name": "What is the vehicle size factor for an SUV, truck or van?", "acceptedAnswer": {"@type": "Answer", "text": "The vehicle size factor scales the package's base hours, chemical cost, supplies and equipment wear. Sedan is 1.00, SUV 1.15, Truck 1.25 and Van 1.35. A Ceramic Coating - 5-Year is 10.0 base hours on a Sedan, so it is 11.50 hours on an SUV (× 1.15), 12.50 hours on a Truck (× 1.25) and 13.50 hours on a Van (× 1.35). The same factor lifts the chemical cost from $245.00 to $281.75 on an SUV, $306.25 on a Truck and $330.75 on a Van — and supplies and equipment wear move with it."}}, {"@type": "Question", "name": "How much profit should a ceramic coating job make?", "acceptedAnswer": {"@type": "Answer", "text": "Price it above break-even and check the margin, not just the dollar profit. On the default Ceramic Coating - 5-Year SUV at $1,795 the job makes $1,001.50 — a 55.8% margin and $87.09 per hour on 11.50 hours. Your target margin is set in the Target net margin % box (40% in the Finance OS SETUP tab). The suggested price is break-even ÷ (1 − target margin), rounded UP to the next $5, so at $1,325 the job would still make $531.50 (40.1%) and $46.22 per hour."}}, {"@type": "Question", "name": "What is break-even price on a detailing job?", "acceptedAnswer": {"@type": "Answer", "text": "Break-even is every direct cost of the job with no profit: chemical cost + supplies and consumables + equipment and bay wear + detailer labor + shop fixed cost. On the default job that is $281.75 + $46.00 + $28.75 + $299.00 + $138.00 = $793.50. Below that price the job loses money. The shop fixed cost is a pricing allowance — monthly overhead divided by the detail hours you can sell, $12 per bay hour in the Finance OS SETUP tab."}}, {"@type": "Question", "name": "How many hours does a two-step paint correction or full detail take?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on the package and the vehicle. In the 10-package catalog the base hours for a Sedan run from 1.5 h (Exterior Wash & Seal) and 2.0 h (Interior Detail) through 3.5 h (Full Detail), 4.0 h (One-Step Paint Correction) and 8.0 h (Two-Step Paint Correction) to 10.0 h (Ceramic Coating - 5-Year). Multiply by the vehicle size factor and round to the nearest quarter hour: Two-Step Paint Correction on a Van is 8.0 × 1.35 = 10.80 → 10.75 hours, and Ceramic Coating - 5-Year on an SUV is 11.50 hours."}}, {"@type": "Question", "name": "What counts as chemical cost, supplies and equipment wear?", "acceptedAnswer": {"@type": "Answer", "text": "Chemical cost is the product used on the job — coating, polish, shampoo, wheel cleaner, sealed in the CHEMICALS catalog where cost per application = cost per unit ÷ applications per unit. Supplies and consumables are pads, towels, clay, tape and applicators. Equipment and bay wear is the share of polishers, lights, extractors and the bay used on the job. In QUOTE, chemical cost, supplies and equipment wear are each the package base figure × the vehicle size factor, and all three stay editable for your own products."}}, {"@type": "Question", "name": "Is this auto detailing and ceramic coating pricing calculator free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, it is free and there is no sign-up. Everything runs in your browser; nothing you type is sent anywhere or stored on a server."}}]}]}
+</script>
+</head>
+<body>
+<header class="site">
+  <div class="hwrap">
+    <a class="brand" href="./">Small Biz Pricing Tools</a>
+    <span class="byline">by LedgerKitDesign</span>
+    <nav aria-label="Calculators">
+      <a href="./">All calculators</a>
+      <a href="cleaning-pricing-calculator.html">Cleaning</a>
+      <a href="commercial-cleaning-contract-calculator.html">Commercial cleaning</a>
+      <a href="pet-grooming-pricing-calculator.html">Pet grooming</a>
+      <a href="mobile-beauty-pricing-calculator.html">Mobile beauty</a>
+      <a href="handyman-estimate-calculator.html">Handyman</a>
+      <a href="airbnb-profit-calculator.html">Airbnb</a>
+      <a href="airbnb-str-profit-calculator.html">STR payout</a>
+      <a href="lawn-care-pricing-calculator.html">Lawn care</a>
+      <a href="landscaping-pricing-calculator.html">Landscaping</a>
+      <a href="mobile-detailing-pricing-calculator.html">Detailing</a>
+      <a href="auto-detailing-pricing-calculator.html" aria-current="page">Auto detailing</a>
+      <a href="painting-estimate-calculator.html">Painting</a>
+      <a href="painting-bid-calculator.html">Painting bid</a>
+      <a href="wedding-planner-pricing-calculator.html">Wedding</a>
+      <a href="photographer-pricing-calculator.html">Photography</a>
+      <a href="bakery-pricing-calculator.html">Bakery</a>
+      <a href="fitness-coach-pricing-calculator.html">Fitness</a>
+      <a href="quarterly-tax-calculator.html">Quarterly tax</a>
+      <a href="realtor-commission-tax-calculator.html">Realtor commission</a>
+      <a href="invoice-estimate-generator.html">Invoice</a>
+      <a href="hvac-pricing-calculator.html">HVAC</a>
+      <a href="roofing-bid-calculator.html">Roofing</a>
+      <a href="plumbing-pricing-calculator.html">Plumbing</a>
+      <a href="electrical-bid-calculator.html">Electrical</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <p class="crumb"><a href="./">← All free calculators</a></p>
+  <div class="kicker">Auto detailing &amp; ceramic coating · Free pricing calculator</div>
+  <h1>Auto Detailing &amp; Ceramic Coating Pricing Calculator</h1>
+  <p class="lead">Price a detail, paint correction or ceramic coating by package and vehicle size: pick one of 10 packages and the vehicle size factor (Sedan 1.00, SUV 1.15, Truck 1.25, Van 1.35) to get the hours rounded to the nearest quarter hour, chemical cost, supplies and equipment wear, then detailer labor at your loaded rate and shop fixed cost per bay hour. See the break-even price, a suggested price at your target margin in $5 steps, profit, margin and profit per hour. No sign-up; everything runs in your browser.</p>
+
+  <div class="calc-grid">
+    <section class="card" aria-labelledby="inputs-h">
+      <h2 id="inputs-h">This detail or coating job</h2>
+      <fieldset>
+        <legend>Package &amp; vehicle</legend>
+        <div class="grid2">
+          <div class="field">
+            <label for="packageName">Package (10 services)</label>
+            <select id="packageName">
+              <option value="Interior Detail">INT-01 · Interior Detail — 2.0 h base · $14 chem · $180 menu (Sedan)</option>
+              <option value="Interior Deep Clean + Odor">INT-02 · Interior Deep Clean + Odor — 3.0 h base · $22 chem · $260 menu (Sedan)</option>
+              <option value="Exterior Wash & Seal">EXT-01 · Exterior Wash & Seal — 1.5 h base · $12 chem · $130 menu (Sedan)</option>
+              <option value="Exterior Decon + Clay + Wax">EXT-02 · Exterior Decon + Clay + Wax — 2.5 h base · $20 chem · $220 menu (Sedan)</option>
+              <option value="Full Detail">FULL-01 · Full Detail — 3.5 h base · $24 chem · $320 menu (Sedan)</option>
+              <option value="Full Detail + Engine Bay">FULL-02 · Full Detail + Engine Bay — 4.5 h base · $30 chem · $420 menu (Sedan)</option>
+              <option value="One-Step Paint Correction">PC-01 · One-Step Paint Correction — 4.0 h base · $38 chem · $480 menu (Sedan)</option>
+              <option value="Two-Step Paint Correction">PC-02 · Two-Step Paint Correction — 8.0 h base · $65 chem · $900 menu (Sedan)</option>
+              <option value="Ceramic Coating - 2-Year">CC-01 · Ceramic Coating - 2-Year — 5.0 h base · $95 chem · $780 menu (Sedan)</option>
+              <option value="Ceramic Coating - 5-Year" selected>CC-02 · Ceramic Coating - 5-Year — 10.0 h base · $245 chem · $2100 menu (Sedan)</option>
+            </select>
+            <div class="hint">Picking a package fills in its base hours and its base chemical, supplies and equipment figures for a Sedan.</div>
+          </div>
+          <div class="field">
+            <label for="vehicle">Vehicle type (size factor)</label>
+            <select id="vehicle">
+              <option value="Sedan">Sedan — ×1.00 (Coupe, hatchback, small / mid sedan)</option>
+              <option value="SUV" selected>SUV — ×1.15 (Crossover, mid-size SUV)</option>
+              <option value="Truck">Truck — ×1.25 (Pickup, full-size truck)</option>
+              <option value="Van">Van — ×1.35 (Minivan, cargo van, 3-row)</option>
+            </select>
+            <div class="hint">The size factor scales base hours, chemical cost, supplies and equipment wear.</div>
+          </div>
+          <div class="field">
+            <label for="extraHours">Extra labor hours (optional)</label>
+            <input id="extraHours" type="number" inputmode="decimal" value="0" min="0" step="0.25">
+            <div class="hint">Heavy pet hair, tar, overspray or add-on work. Added after the quarter-hour rounding.</div>
+          </div>
+          <div class="field">
+            <label for="addon">Add-on / upsell ($)</label>
+            <input id="addon" type="number" inputmode="decimal" value="0" min="0" step="10">
+            <div class="hint">Extras billed on top of your price — ozone, engine bay, headlight restoration.</div>
+          </div>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Job costs</legend>
+        <div class="grid2">
+          <div class="field">
+            <label for="chemicalCost">Chemical cost ($)</label>
+            <input id="chemicalCost" type="number" inputmode="decimal" value="281.75" min="0" step="0.01">
+            <div class="hint">Base chemical cost × vehicle size factor — $245.00 × 1.15 for the 5-year coating on an SUV. Stays editable.</div>
+          </div>
+          <div class="field">
+            <label for="supplies">Supplies &amp; consumables ($)</label>
+            <input id="supplies" type="number" inputmode="decimal" value="46" min="0" step="0.01">
+            <div class="hint">Pads, towels, clay, tape and applicators — base $40.00 × 1.15.</div>
+          </div>
+          <div class="field">
+            <label for="equipment">Equipment &amp; bay wear ($)</label>
+            <input id="equipment" type="number" inputmode="decimal" value="28.75" min="0" step="0.01">
+            <div class="hint">Polishers, lights, extractor and bay share — base $25.00 × 1.15.</div>
+          </div>
+          <div class="field">
+            <label for="detailerRate">Detailer cost per hour ($ / hour)</label>
+            <input id="detailerRate" type="number" inputmode="decimal" value="26" min="0" step="1">
+            <div class="hint">What a detailer hour really costs you: wages + payroll taxes + workers' comp. The Finance OS default is $26.</div>
+          </div>
+          <div class="field">
+            <label for="shopRate">Shop fixed cost per bay hour ($ / bay hour)</label>
+            <input id="shopRate" type="number" inputmode="decimal" value="12" min="0" step="1">
+            <div class="hint">Monthly overhead ÷ the detail hours you can sell. The Finance OS default is $12 per bay hour.</div>
+          </div>
+          <div class="field">
+            <label for="marginPct">Target net margin %</label>
+            <input id="marginPct" type="number" inputmode="decimal" value="40" min="0" max="90" step="1">
+            <div class="hint">Suggested price = break-even ÷ (1 − target), rounded UP to the next $5.</div>
+          </div>
+          <div class="field">
+            <label for="price">Your price ($)</label>
+            <input id="price" type="number" inputmode="decimal" value="1795" min="0" step="5">
+            <div class="hint">The price you are about to quote.</div>
+          </div>
+          <div class="field">
+            <label for="useSuggested">&nbsp;</label>
+            <button class="btn ghost" id="useSuggested" type="button">Use suggested price</button>
+            <div class="hint">Copies the suggested price into your price box.</div>
+          </div>
+        </div>
+      </fieldset>
+    </section>
+
+    <section class="card result" aria-labelledby="result-h">
+      <div class="result-head">
+        <div>
+          <div class="kicker" id="result-h">Suggested price</div>
+          <div class="big" id="suggested" aria-live="polite">$1,325</div>
+          <p class="sub" id="suggestedNote">Covers $793.50 break-even at a 40% target margin — 11.50 h on this SUV.</p>
+        </div>
+        <span class="pill" id="hourPill">$87.09 / h</span>
+      </div>
+      <table class="breakdown">
+        <caption>Hours &amp; job cost breakdown</caption>
+        <tbody>
+          <tr><td>Package base hours (Sedan) <span class="det" id="dBase">CC-02 · Ceramic Coating - 5-Year</span></td><td id="rBaseHours">10.00 h</td></tr>
+          <tr><td>Vehicle size factor <span class="det" id="dVehicle">SUV</span></td><td id="rFactor">×1.15</td></tr>
+          <tr class="sum"><td>Hours on this vehicle</td><td id="rHours">11.50 h</td></tr>
+          <tr><td>Chemical cost <span class="det" id="dChem">base $245.00 × 1.15</span></td><td id="rChem">$281.75</td></tr>
+          <tr><td>Supplies &amp; consumables <span class="det" id="dSup">base $40.00 × 1.15</span></td><td id="rSup">$46.00</td></tr>
+          <tr><td>Equipment &amp; bay wear <span class="det" id="dEq">base $25.00 × 1.15</span></td><td id="rEq">$28.75</td></tr>
+          <tr><td>Detailer labor <span class="det" id="dLabor">11.50 h × $26.00/h</span></td><td id="rLabor">$299.00</td></tr>
+          <tr><td>Shop fixed cost <span class="det" id="dShop">11.50 h × $12.00/bay h</span></td><td id="rShop">$138.00</td></tr>
+          <tr class="floor"><td>Break-even price (profit = $0)</td><td id="rBreakEven">$793.50</td></tr>
+          <tr><td>Suggested price <span class="det" id="dSuggested">target 40% margin · $5 steps</span></td><td id="rSuggested">$1,325</td></tr>
+        </tbody>
+      </table>
+      <p class="note" id="priceFormulaNote">Hours = ROUND(base hours × size factor × 4, 0) ÷ 4 + extra hours. Break-even = chemical + supplies + equipment + labor + shop fixed cost. Suggested price = break-even ÷ (1 − target margin), rounded up to the next $5.</p>
+      <div class="check">
+        <div class="kicker" id="yourprice-h">Your price</div>
+        <table class="breakdown">
+          <caption>Profit on your price</caption>
+          <tbody>
+            <tr><td>Your price (incl. add-on)</td><td id="rPrice">$1,795.00</td></tr>
+            <tr><td>Break-even price</td><td id="rBBreakEven">$793.50</td></tr>
+            <tr class="sum"><td>Profit on your price</td><td id="rProfit">$1,001.50</td></tr>
+            <tr><td>Profit margin on your price</td><td id="rMargin">55.8%</td></tr>
+            <tr class="minor"><td>Profit per hour</td><td id="rProfitHour">$87.09/h</td></tr>
+            <tr class="minor"><td>Revenue per hour</td><td id="rRevenueHour">$156.09</td></tr>
+            <tr class="minor"><td>Chemical share of price</td><td id="rChemShare">15.7%</td></tr>
+            <tr class="minor"><td>Gap: your price vs suggested price</td><td id="rGap">+$470.00</td></tr>
+          </tbody>
+        </table>
+        <div class="verdict ok" id="verdict" aria-live="polite">Meets your 40.0% target — at $1,795.00 this job keeps $1,001.50 (55.8% margin, $87.09 per hour) and sits $470.00 above the suggested price of $1,325.</div>
+      </div>
+    </section>
+  </div>
+
+  <aside class="cta" aria-labelledby="cta-h">
+    <div class="kicker">Full spreadsheet · Google Sheets &amp; Excel</div>
+    <h2 id="cta-h">Want the full 10-tab Google Sheets &amp; Excel OS (Client Tracker, Invoices &amp; Annual Tax Summary)?</h2>
+    <p>This calculator prices one job. The <b>Auto Detailing &amp; Ceramic Coating Shop Finance OS</b> keeps your customers, every job, chemical usage, supplies, equipment, expenses, invoices and months in one file — with the same 10-package menu, vehicle size matrix, quarter-hour formula, $5-step suggested price and profit per hour built in.</p>
+    <ul class="ticks">
+      <li>10 linked tabs: START HERE, DASHBOARD, SETUP, PACKAGES, QUOTE, JOBS, EXPENSES, INVOICES, ANNUAL, CHEMICALS</li>
+      <li>Works in Google Sheets and Microsoft Excel — no macros, no subscription</li>
+      <li>Instant download: .xlsx + plain-English PDF guide, with example rows filled in</li>
+    </ul>
+    <div class="btnrow">
+      <a class="btn primary" id="cta-gumroad" href="https://ledgerkitdesign.gumroad.com/l/auto-detailing-ceramic-coating-finance-os/LAUNCH30" target="_blank" rel="noopener">Get it on Gumroad — $12.60</a>
+    </div>
+    <p class="fine"><s>$18</s> <b>$12.60</b> with 30% off code <code>LAUNCH30</code> on Gumroad · Instant digital download.</p>
+  </aside>
+
+  <p class="upsell" id="upsell-bundle"><b>Want the whole library?</b> Get all 12 profession editions in the <a href="https://ledgerkitdesign.gumroad.com/l/complete-small-business-finance-bundle/LAUNCH30" target="_blank" rel="noopener">Complete Small Business Mega Bundle (12 spreadsheets)</a> — <s>$79</s> <b>$55.30</b> with code <code>LAUNCH30</code> (save 63% vs $216 separately).</p>
+
+  <section class="section" aria-labelledby="how-h">
+    <h2 id="how-h">How the auto detailing &amp; ceramic coating pricing calculator works</h2>
+    <div class="explain">
+      <div><b>1 · Hours and product cost</b><span>Base hours, chemical cost, supplies and equipment wear come from your package. Multiply each by the vehicle size factor (Sedan 1.00, SUV 1.15, Truck 1.25, Van 1.35); hours are rounded to the nearest quarter hour: ROUND(base hours × factor × 4, 0) ÷ 4. Add any extra labor hours. Chemical, supplies and equipment stay editable.</span></div>
+      <div><b>2 · What the job costs you</b><span>Detailer labor = hours × detailer cost per hour. Shop fixed cost = hours × shop fixed cost per bay hour. Break-even price = chemical cost + supplies + equipment &amp; bay wear + detailer labor + shop fixed cost. Below break-even the job loses money.</span></div>
+      <div><b>3 · What to charge and what it makes</b><span>Suggested price = break-even ÷ (1 − target net margin %), rounded UP to the next $5. Total price = your price + add-on. Profit = total price − break-even. Profit margin = profit ÷ total price. Profit per hour = profit ÷ hours. Revenue per hour = total price ÷ hours. Chemical share = chemical cost ÷ total price.</span></div>
+    </div>
+    <pre class="formula">Hours on this vehicle   = ROUND(base hours × vehicle size factor × 4, 0) ÷ 4 + extra hours
+Chemical cost           = base chemical cost × vehicle size factor   (editable)
+Supplies &amp; consumables  = base supplies × vehicle size factor      (editable)
+Equipment &amp; bay wear    = base equipment wear × vehicle size factor (editable)
+Detailer labor          = hours × detailer cost per hour
+Shop fixed cost         = hours × shop fixed cost per bay hour
+Break-even price        = chemical + supplies + equipment + detailer labor + shop fixed cost
+Suggested price         = break-even price ÷ (1 − target net margin %), rounded UP to the next $5
+Total price             = your price + add-on
+Profit on your price    = total price − break-even price
+Profit margin           = profit ÷ total price
+Profit per hour         = profit ÷ hours
+Revenue per hour        = total price ÷ hours
+Chemical share of price = chemical cost ÷ total price</pre>
+    <p class="note">Estimates only. Chemical prices, coverage, labor rates and local rules vary — use your own numbers. The 10 packages are the PACKAGES tab of the Auto Detailing &amp; Ceramic Coating Shop Finance OS (rows 5-14); the vehicle size factors are Sedan 1.00, SUV 1.15, Truck 1.25 and Van 1.35. Chemical cost is the base chemical figure × the vehicle size factor, which is the same as looking up the PACKAGE x VEHICLE matrix on the PACKAGES tab.</p>
+  </section>
+
+  <section class="section" aria-labelledby="matrix-h">
+    <h2 id="matrix-h">The 10 packages and vehicle size factors</h2>
+    <p>Base figures below are for a Sedan (factor 1.00). Multiply hours, chemical cost, supplies and equipment wear by the vehicle size factor for an SUV, Truck or Van. The menu price is the Sedan list price from the PACKAGES tab.</p>
+    <table class="breakdown">
+      <caption>Package catalog — base figures for a Sedan</caption>
+      <tbody>
+        <tr><td><b>Package</b></td><td><b>Base hours</b></td><td><b>Chemical</b></td><td><b>Supplies</b></td><td><b>Equipment</b></td><td><b>Menu price</b></td></tr>
+          <tr><td>INT-01 · Interior Detail <span class="det">Interior</span></td><td>2.0 h</td><td>$14.00</td><td>$6.00</td><td>$4.00</td><td>$180</td></tr>
+          <tr><td>INT-02 · Interior Deep Clean + Odor <span class="det">Interior</span></td><td>3.0 h</td><td>$22.00</td><td>$9.00</td><td>$6.00</td><td>$260</td></tr>
+          <tr><td>EXT-01 · Exterior Wash & Seal <span class="det">Exterior</span></td><td>1.5 h</td><td>$12.00</td><td>$5.00</td><td>$4.00</td><td>$130</td></tr>
+          <tr><td>EXT-02 · Exterior Decon + Clay + Wax <span class="det">Exterior</span></td><td>2.5 h</td><td>$20.00</td><td>$8.00</td><td>$5.00</td><td>$220</td></tr>
+          <tr><td>FULL-01 · Full Detail <span class="det">Full Detail</span></td><td>3.5 h</td><td>$24.00</td><td>$10.00</td><td>$8.00</td><td>$320</td></tr>
+          <tr><td>FULL-02 · Full Detail + Engine Bay <span class="det">Full Detail</span></td><td>4.5 h</td><td>$30.00</td><td>$12.00</td><td>$10.00</td><td>$420</td></tr>
+          <tr><td>PC-01 · One-Step Paint Correction <span class="det">Paint Correction</span></td><td>4.0 h</td><td>$38.00</td><td>$18.00</td><td>$12.00</td><td>$480</td></tr>
+          <tr><td>PC-02 · Two-Step Paint Correction <span class="det">Paint Correction</span></td><td>8.0 h</td><td>$65.00</td><td>$28.00</td><td>$20.00</td><td>$900</td></tr>
+          <tr><td>CC-01 · Ceramic Coating - 2-Year <span class="det">Ceramic Coating</span></td><td>5.0 h</td><td>$95.00</td><td>$25.00</td><td>$15.00</td><td>$780</td></tr>
+          <tr><td>CC-02 · Ceramic Coating - 5-Year <span class="det">Ceramic Coating</span></td><td>10.0 h</td><td>$245.00</td><td>$40.00</td><td>$25.00</td><td>$2,100</td></tr>
+      </tbody>
+    </table>
+    <table class="breakdown">
+      <caption>Vehicle size factors</caption>
+      <tbody>
+        <tr><td><b>Vehicle type</b></td><td><b>Size factor</b></td></tr>
+          <tr><td>Sedan <span class="det">Coupe, hatchback, small / mid sedan</span></td><td>×1.00</td></tr>
+          <tr><td>SUV <span class="det">Crossover, mid-size SUV</span></td><td>×1.15</td></tr>
+          <tr><td>Truck <span class="det">Pickup, full-size truck</span></td><td>×1.25</td></tr>
+          <tr><td>Van <span class="det">Minivan, cargo van, 3-row</span></td><td>×1.35</td></tr>
+      </tbody>
+    </table>
+    <p class="note">Worked example of the size factor: Ceramic Coating - 5-Year is 10.0 base hours, $245.00 chemical, $40.00 supplies, $25.00 equipment and a $2,100 Sedan menu price. On an SUV (× 1.15) it becomes 11.50 hours, $281.75 chemical, $46.00 supplies and $28.75 equipment; on a Truck (× 1.25) 12.50 hours, $306.25, $50.00 and $31.25; on a Van (× 1.35) 13.50 hours, $330.75, $54.00 and $33.75.</p>
+  </section>
+
+  <section class="section" aria-labelledby="faq-h">
+    <h2 id="faq-h">Auto detailing and ceramic coating pricing FAQ</h2>
+    <details>
+      <summary>How do I price a ceramic coating or auto detailing job?</summary>
+      <p>Hours on the vehicle = ROUND(package base hours × vehicle size factor × 4, 0) ÷ 4 (nearest quarter hour) + extra hours. Then break-even price = chemical cost + supplies + equipment wear + detailer labor (hours × rate) + shop fixed cost (hours × bay-hour rate). On the default job — Ceramic Coating - 5-Year on an SUV: 10.0 base hours × 1.15 = 11.50 hours; chemical $245.00 × 1.15 = $281.75, supplies $46.00, equipment $28.75; labor 11.50 h × $26.00 = $299.00; shop 11.50 h × $12.00 = $138.00. Break-even = $793.50. At a 40% target margin the suggested price is $793.50 ÷ 0.60 = $1,322.50, rounded up to the next $5 = $1,325.</p>
+    </details>
+    <details>
+      <summary>What is the vehicle size factor for an SUV, truck or van?</summary>
+      <p>The vehicle size factor scales the package's base hours, chemical cost, supplies and equipment wear. Sedan is 1.00, SUV 1.15, Truck 1.25 and Van 1.35. A Ceramic Coating - 5-Year is 10.0 base hours on a Sedan, so it is 11.50 hours on an SUV (× 1.15), 12.50 hours on a Truck (× 1.25) and 13.50 hours on a Van (× 1.35). The same factor lifts the chemical cost from $245.00 to $281.75 on an SUV, $306.25 on a Truck and $330.75 on a Van — and supplies and equipment wear move with it.</p>
+    </details>
+    <details>
+      <summary>How much profit should a ceramic coating job make?</summary>
+      <p>Price it above break-even and check the margin, not just the dollar profit. On the default Ceramic Coating - 5-Year SUV at $1,795 the job makes $1,001.50 — a 55.8% margin and $87.09 per hour on 11.50 hours. Your target margin is set in the Target net margin % box (40% in the Finance OS SETUP tab). The suggested price is break-even ÷ (1 − target margin), rounded UP to the next $5, so at $1,325 the job would still make $531.50 (40.1%) and $46.22 per hour.</p>
+    </details>
+    <details>
+      <summary>What is break-even price on a detailing job?</summary>
+      <p>Break-even is every direct cost of the job with no profit: chemical cost + supplies and consumables + equipment and bay wear + detailer labor + shop fixed cost. On the default job that is $281.75 + $46.00 + $28.75 + $299.00 + $138.00 = $793.50. Below that price the job loses money. The shop fixed cost is a pricing allowance — monthly overhead divided by the detail hours you can sell, $12 per bay hour in the Finance OS SETUP tab.</p>
+    </details>
+    <details>
+      <summary>How many hours does a two-step paint correction or full detail take?</summary>
+      <p>It depends on the package and the vehicle. In the 10-package catalog the base hours for a Sedan run from 1.5 h (Exterior Wash & Seal) and 2.0 h (Interior Detail) through 3.5 h (Full Detail), 4.0 h (One-Step Paint Correction) and 8.0 h (Two-Step Paint Correction) to 10.0 h (Ceramic Coating - 5-Year). Multiply by the vehicle size factor and round to the nearest quarter hour: Two-Step Paint Correction on a Van is 8.0 × 1.35 = 10.80 → 10.75 hours, and Ceramic Coating - 5-Year on an SUV is 11.50 hours.</p>
+    </details>
+    <details>
+      <summary>What counts as chemical cost, supplies and equipment wear?</summary>
+      <p>Chemical cost is the product used on the job — coating, polish, shampoo, wheel cleaner, sealed in the CHEMICALS catalog where cost per application = cost per unit ÷ applications per unit. Supplies and consumables are pads, towels, clay, tape and applicators. Equipment and bay wear is the share of polishers, lights, extractors and the bay used on the job. In QUOTE, chemical cost, supplies and equipment wear are each the package base figure × the vehicle size factor, and all three stay editable for your own products.</p>
+    </details>
+    <details>
+      <summary>Is this auto detailing and ceramic coating pricing calculator free?</summary>
+      <p>Yes, it is free and there is no sign-up. Everything runs in your browser; nothing you type is sent anywhere or stored on a server.</p>
+    </details>
+  </section>
+
+  <section class="section" aria-labelledby="rel-h">
+    <h2 id="rel-h">More free calculators</h2>
+    <div class="related">
+      <a href="cleaning-pricing-calculator.html">Cleaning quote calculator</a>
+      <a href="commercial-cleaning-contract-calculator.html">Commercial cleaning contract &amp; MRR calculator</a>
+      <a href="pet-grooming-pricing-calculator.html">Pet grooming pricing calculator</a>
+      <a href="mobile-beauty-pricing-calculator.html">Mobile beauty pricing calculator</a>
+      <a href="handyman-estimate-calculator.html">Handyman estimate calculator</a>
+      <a href="airbnb-profit-calculator.html">Airbnb profit calculator</a>
+      <a href="airbnb-str-profit-calculator.html">Airbnb STR payout &amp; NOI calculator</a>
+      <a href="lawn-care-pricing-calculator.html">Lawn care quote calculator</a>
+      <a href="landscaping-pricing-calculator.html">Landscaping quote &amp; MRR calculator</a>
+      <a href="mobile-detailing-pricing-calculator.html">Mobile detailing pricing calculator</a>
+      <a href="painting-estimate-calculator.html">Painting estimate calculator</a>
+      <a href="painting-bid-calculator.html">Painting bid &amp; gallon cost calculator</a>
+      <a href="wedding-planner-pricing-calculator.html">Wedding planner fee calculator</a>
+      <a href="photographer-pricing-calculator.html">Photographer pricing calculator</a>
+      <a href="bakery-pricing-calculator.html">Bakery pricing calculator</a>
+      <a href="fitness-coach-pricing-calculator.html">Personal trainer pricing calculator</a>
+      <a href="quarterly-tax-calculator.html">Quarterly tax set-aside calculator</a>
+      <a href="realtor-commission-tax-calculator.html">Real estate commission &amp; tax calculator</a>
+      <a href="invoice-estimate-generator.html">Invoice &amp; estimate generator</a>
+      <a href="hvac-pricing-calculator.html">HVAC job costing calculator</a>
+      <a href="roofing-bid-calculator.html">Roofing bid calculator</a>
+      <a href="plumbing-pricing-calculator.html">Plumbing job costing calculator</a>
+      <a href="electrical-bid-calculator.html">Electrical bid calculator</a>
+      <a href="./">All calculators</a>
+    </div>
+  </section>
+</main>
+<footer class="site">
+  <div class="fwrap">
+    <p><b>Small Biz Pricing Tools</b> by <a href="https://ledgerkitdesign.gumroad.com" target="_blank" rel="noopener">LedgerKitDesign</a> · Free calculators for planning only — estimates, not tax, legal or accounting advice.</p>
+    <p>© 2026 LedgerKitDesign.</p>
+  </div>
+</footer>
+<script>
+(function(){
+  var $ = function(id){ return document.getElementById(id); };
+  var usd = function(n){ return (n < 0 ? '−$' : '$') + Math.round(Math.abs(n)).toLocaleString('en-US'); };
+  var usd2 = function(n){ return (n < 0 ? '−$' : '$') + Math.abs(n).toLocaleString('en-US', {minimumFractionDigits:2, maximumFractionDigits:2}); };
+  var pctStr = function(x, d){ return (x * 100).toFixed(d === undefined ? 1 : d).replace('-', '−') + '%'; };
+  var signedUsd2 = function(n){ return (n >= 0 ? '+$' : '−$') + Math.abs(n).toLocaleString('en-US', {minimumFractionDigits:2, maximumFractionDigits:2}); };
+  var trimNum = function(n){ return (Math.round(n * 100) / 100).toLocaleString('en-US'); };
+
+  /* ==CALC-START== */
+  var AD_PACKAGES = {
+    'Interior Detail': { code: 'INT-01', category: 'Interior', hours: 2.00, chem: 14.00, supplies: 6.00, equip: 4.00, menu: 180 },
+    'Interior Deep Clean + Odor': { code: 'INT-02', category: 'Interior', hours: 3.00, chem: 22.00, supplies: 9.00, equip: 6.00, menu: 260 },
+    'Exterior Wash & Seal': { code: 'EXT-01', category: 'Exterior', hours: 1.50, chem: 12.00, supplies: 5.00, equip: 4.00, menu: 130 },
+    'Exterior Decon + Clay + Wax': { code: 'EXT-02', category: 'Exterior', hours: 2.50, chem: 20.00, supplies: 8.00, equip: 5.00, menu: 220 },
+    'Full Detail': { code: 'FULL-01', category: 'Full Detail', hours: 3.50, chem: 24.00, supplies: 10.00, equip: 8.00, menu: 320 },
+    'Full Detail + Engine Bay': { code: 'FULL-02', category: 'Full Detail', hours: 4.50, chem: 30.00, supplies: 12.00, equip: 10.00, menu: 420 },
+    'One-Step Paint Correction': { code: 'PC-01', category: 'Paint Correction', hours: 4.00, chem: 38.00, supplies: 18.00, equip: 12.00, menu: 480 },
+    'Two-Step Paint Correction': { code: 'PC-02', category: 'Paint Correction', hours: 8.00, chem: 65.00, supplies: 28.00, equip: 20.00, menu: 900 },
+    'Ceramic Coating - 2-Year': { code: 'CC-01', category: 'Ceramic Coating', hours: 5.00, chem: 95.00, supplies: 25.00, equip: 15.00, menu: 780 },
+    'Ceramic Coating - 5-Year': { code: 'CC-02', category: 'Ceramic Coating', hours: 10.00, chem: 245.00, supplies: 40.00, equip: 25.00, menu: 2100 }
+  };
+  var AD_VEHICLES = {
+    'Sedan': 1.00,
+    'SUV': 1.15,
+    'Truck': 1.25,
+    'Van': 1.35
+  };
+
+  function round2(n){ return Math.round((n + Number.EPSILON) * 100) / 100; }
+
+  function calcAutoDetailing(p) {
+    p = p || {};
+    var pkgName = p.packageName || 'Ceramic Coating - 5-Year';
+    var pkg = AD_PACKAGES[pkgName] || AD_PACKAGES['Ceramic Coating - 5-Year'];
+    var vehicle = p.vehicle || 'Sedan';
+    var factor = AD_VEHICLES[vehicle];
+    if (factor === undefined) { factor = 1; }
+
+    var extraHours = Math.max(0, Number(p.extraHours) || 0);
+    var addon = Math.max(0, Number(p.addon) || 0);
+    var chemicalCost = Math.max(0, Number(p.chemicalCost) || 0);
+    var supplies = Math.max(0, Number(p.supplies) || 0);
+    var equipment = Math.max(0, Number(p.equipment) || 0);
+    var detailerRate = Math.max(0, Number(p.detailerRate) || 0);
+    var shopRate = Math.max(0, Number(p.shopRate) || 0);
+    var marginPct = Math.min(90, Math.max(0, Number(p.marginPct) || 0));
+    var price = Math.max(0, Number(p.price) || 0);
+
+    var baseHours = pkg.hours;
+    var baseChem = pkg.chem;
+    var baseSupplies = pkg.supplies;
+    var baseEquip = pkg.equip;
+    var hours = Math.round(baseHours * factor * 4) / 4 + extraHours;
+    var labor = round2(hours * detailerRate);
+    var shop = round2(hours * shopRate);
+    var breakEven = round2(chemicalCost + supplies + equipment + labor + shop);
+    var suggestedRaw = breakEven / (1 - marginPct / 100);
+    var suggested = Math.ceil(suggestedRaw / 5 - 1e-9) * 5;
+    var suggestedProfit = round2(suggested - breakEven);
+    var suggestedPerHour = hours > 0 ? round2(suggestedProfit / hours) : 0;
+    var totalPrice = round2(price + addon);
+    var profit = round2(totalPrice - breakEven);
+    var profitMargin = totalPrice > 0 ? profit / totalPrice : 0;
+    var profitPerHour = hours > 0 ? round2(profit / hours) : 0;
+    var revenuePerHour = hours > 0 ? round2(totalPrice / hours) : 0;
+    var chemicalShare = totalPrice > 0 ? chemicalCost / totalPrice : 0;
+    var gap = round2(totalPrice - suggested);
+    var belowBreakEven = totalPrice > 0 && totalPrice < breakEven;
+    var belowTarget = !belowBreakEven && totalPrice > 0 && profitMargin < (marginPct / 100) - 1e-9;
+
+    return {
+      packageName: pkgName, packageCode: pkg.code, category: pkg.category, vehicle: vehicle,
+      baseHours: baseHours, factor: factor, extraHours: extraHours, addon: addon,
+      chemicalCost: chemicalCost, supplies: supplies, equipment: equipment,
+      detailerRate: detailerRate, shopRate: shopRate, marginPct: marginPct, price: price,
+      baseChem: baseChem, baseSupplies: baseSupplies, baseEquip: baseEquip, menu: pkg.menu,
+      hours: hours, labor: labor, shop: shop,
+      breakEven: breakEven, suggestedRaw: suggestedRaw, suggested: suggested,
+      suggestedProfit: suggestedProfit, suggestedPerHour: suggestedPerHour,
+      totalPrice: totalPrice, profit: profit, profitMargin: profitMargin,
+      profitPerHour: profitPerHour, revenuePerHour: revenuePerHour,
+      chemicalShare: chemicalShare, gap: gap,
+      belowBreakEven: belowBreakEven, belowTarget: belowTarget
+    };
+  }
+
+  function adCostsFor(packageName, vehicle) {
+    var pkg = AD_PACKAGES[packageName] || AD_PACKAGES['Ceramic Coating - 5-Year'];
+    var f = AD_VEHICLES[vehicle];
+    if (f === undefined) { f = 1; }
+    return {
+      chemicalCost: Math.round(pkg.chem * f * 100) / 100,
+      supplies: Math.round(pkg.supplies * f * 100) / 100,
+      equipment: Math.round(pkg.equip * f * 100) / 100
+    };
+  }
+  /* ==CALC-END== */
+
+  function read() {
+    return {
+      packageName: $('packageName').value, vehicle: $('vehicle').value,
+      extraHours: $('extraHours').value, addon: $('addon').value,
+      chemicalCost: $('chemicalCost').value, supplies: $('supplies').value, equipment: $('equipment').value,
+      detailerRate: $('detailerRate').value, shopRate: $('shopRate').value,
+      marginPct: $('marginPct').value, price: $('price').value
+    };
+  }
+
+  function fillCosts() {
+    var c = adCostsFor($('packageName').value, $('vehicle').value);
+    $('chemicalCost').value = c.chemicalCost;
+    $('supplies').value = c.supplies;
+    $('equipment').value = c.equipment;
+  }
+
+  function render() {
+    var p = read();
+    var r = calcAutoDetailing(p);
+
+    $('suggested').textContent = usd(r.suggested);
+    $('suggestedNote').textContent = 'Covers ' + usd2(r.breakEven) + ' break-even at a ' + trimNum(r.marginPct) + '% target margin — ' + r.hours.toFixed(2) + ' h on this ' + r.vehicle + '.';
+    $('hourPill').textContent = r.hours > 0 ? usd2(r.profitPerHour) + ' / h' : '— / h';
+
+    $('dBase').textContent = r.packageCode + ' · ' + r.packageName;
+    $('rBaseHours').textContent = r.baseHours.toFixed(2) + ' h';
+    $('dVehicle').textContent = r.vehicle;
+    $('rFactor').textContent = '×' + r.factor.toFixed(2);
+    $('rHours').textContent = r.hours.toFixed(2) + ' h';
+    $('dChem').textContent = 'base ' + usd2(r.baseChem) + ' × ' + r.factor.toFixed(2);
+    $('rChem').textContent = usd2(r.chemicalCost);
+    $('dSup').textContent = 'base ' + usd2(r.baseSupplies) + ' × ' + r.factor.toFixed(2);
+    $('rSup').textContent = usd2(r.supplies);
+    $('dEq').textContent = 'base ' + usd2(r.baseEquip) + ' × ' + r.factor.toFixed(2);
+    $('rEq').textContent = usd2(r.equipment);
+    $('dLabor').textContent = r.hours.toFixed(2) + ' h × ' + usd2(r.detailerRate) + '/h';
+    $('rLabor').textContent = usd2(r.labor);
+    $('dShop').textContent = r.hours.toFixed(2) + ' h × ' + usd2(r.shopRate) + '/bay h';
+    $('rShop').textContent = usd2(r.shop);
+    $('rBreakEven').textContent = usd2(r.breakEven);
+    $('dSuggested').textContent = 'target ' + trimNum(r.marginPct) + '% margin · $5 steps';
+    $('rSuggested').textContent = usd(r.suggested);
+    $('priceFormulaNote').textContent = 'Hours = ROUND(' + r.baseHours.toFixed(1) + ' base h × ' + r.factor.toFixed(2) + ' × 4, 0) ÷ 4 = ' + r.hours.toFixed(2) + ' h. Break-even = ' + usd2(r.chemicalCost) + ' chemical + ' + usd2(r.supplies) + ' supplies + ' + usd2(r.equipment) + ' equipment + ' + usd2(r.labor) + ' labor + ' + usd2(r.shop) + ' shop = ' + usd2(r.breakEven) + '. Suggested price = ' + usd2(r.breakEven) + ' ÷ (1 − ' + trimNum(r.marginPct) + '%) = ' + usd2(r.suggestedRaw) + ', rounded up to the next $5 → ' + usd(r.suggested) + '.';
+
+    $('rPrice').textContent = usd2(r.totalPrice);
+    $('rBBreakEven').textContent = usd2(r.breakEven);
+    $('rProfit').textContent = usd2(r.profit);
+    $('rProfit').className = r.profit >= 0 ? 'pos' : 'neg';
+    $('rMargin').textContent = pctStr(r.profitMargin, 1);
+    $('rProfitHour').textContent = r.hours > 0 ? usd2(r.profitPerHour) + '/h' : '—';
+    $('rRevenueHour').textContent = r.hours > 0 ? usd2(r.revenuePerHour) : '—';
+    $('rChemShare').textContent = pctStr(r.chemicalShare, 1);
+    $('rGap').textContent = signedUsd2(r.gap);
+
+    var v = $('verdict');
+    if (r.totalPrice <= 0) {
+      v.className = 'verdict neutral';
+      v.textContent = 'Enter your price to see profit, margin, revenue per hour and profit per hour.';
+    } else if (r.belowBreakEven) {
+      v.className = 'verdict bad';
+      v.textContent = 'Below your break-even price of ' + usd2(r.breakEven) + ' — at ' + usd2(r.totalPrice) + ' this job ' + (r.profit < 0 ? 'loses ' + usd2(Math.abs(r.profit)) : 'keeps only ' + usd2(r.profit)) + ' after direct costs.';
+    } else if (r.belowTarget) {
+      v.className = 'verdict warn';
+      v.textContent = 'Above break-even, but under your ' + pctStr(r.marginPct / 100, 1) + ' target — at ' + usd2(r.totalPrice) + ' this job keeps ' + usd2(r.profit) + ' (' + pctStr(r.profitMargin, 1) + ' margin, ' + usd2(r.profitPerHour) + ' per hour). The suggested price is ' + usd(r.suggested) + ' — ' + usd2(Math.abs(r.gap)) + ' more.';
+    } else {
+      v.className = 'verdict ok';
+      v.textContent = 'Meets your ' + pctStr(r.marginPct / 100, 1) + ' target — at ' + usd2(r.totalPrice) + ' this job keeps ' + usd2(r.profit) + ' (' + pctStr(r.profitMargin, 1) + ' margin, ' + usd2(r.profitPerHour) + ' per hour) and sits ' + usd2(Math.abs(r.gap)) + ' ' + (r.gap >= 0 ? 'above' : 'below') + ' the suggested price of ' + usd(r.suggested) + '.';
+    }
+  }
+
+  $('packageName').addEventListener('change', function(){ fillCosts(); render(); });
+  $('vehicle').addEventListener('change', function(){ fillCosts(); render(); });
+  $('useSuggested').addEventListener('click', function(){
+    var r = calcAutoDetailing(read());
+    $('price').value = r.suggested;
+    render();
+  });
+  ['extraHours','addon','chemicalCost','supplies','equipment','detailerRate','shopRate','marginPct','price'].forEach(function(id){
+    $(id).addEventListener('input', render);
+    $(id).addEventListener('change', render);
+  });
+  render();
+})();
+</script>
+</body>
+</html>
