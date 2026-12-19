@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wedding Budget &amp; Catering Cost per Guest Calculator (Free)</title>
+<meta name="description" content="Free wedding budget & catering cost per guest calculator: plate prices, service charge, tax, bar and RSVP count give cost per guest and the budget left.">
+<link rel="canonical" href="https://dotorymook-studio.github.io/small-biz-pricing-tools/wedding-budget-calculator.html">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#1B3A5C">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Small Biz Pricing Tools">
+<meta property="og:title" content="Wedding Budget &amp; Catering Cost per Guest Calculator (Free)">
+<meta property="og:description" content="RSVP counts, six meal prices, 20% service, 8.5% tax and a $36 bar → catering and bar total, cost per confirmed guest, no-reply forecast, budget remaining and a Tight / On track verdict.">
+<meta property="og:url" content="https://dotorymook-studio.github.io/small-biz-pricing-tools/wedding-budget-calculator.html">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://dotorymook-studio.github.io/small-biz-pricing-tools/og_image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Wedding Budget &amp; Catering Cost per Guest Calculator (Free)">
+<meta name="twitter:description" content="Emma &amp; Daniel's wedding: 110 invited, 84 attending (76.4%), $6,704 plates, $8,614.64 catering, $3,793.32 bar, $12,407.96 total catering &amp; bar ($147.71 a guest), $1,325 left of the $45,000 budget and $14,180.53 if all 12 no-replies attend. Free, no sign-up.">
+<meta name="twitter:image" content="https://dotorymook-studio.github.io/small-biz-pricing-tools/og_image.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231B3A5C'/%3E%3Ctext x='32' y='45' font-size='38' font-family='Arial,sans-serif' font-weight='700' text-anchor='middle' fill='%23fff'%3E%24%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareApplication", "@id": "https://dotorymook-studio.github.io/small-biz-pricing-tools/wedding-budget-calculator.html#app", "name": "Wedding Budget & Catering Cost per Guest Calculator", "url": "https://dotorymook-studio.github.io/small-biz-pricing-tools/wedding-budget-calculator.html", "description": "Free wedding budget and catering cost per guest calculator. Enter guests invited, no replies, six meal counts and plate prices, service charge %, sales tax %, bar per adult guest and a wedding budget with signed contracts and payments to get catering and bar total, cost per confirmed guest, no-reply forecast, budgeting remaining, balance due and a budget verdict.", "applicationCategory": "BusinessApplication", "applicationSubCategory": "Wedding Budget Calculator", "operatingSystem": "Web browser (desktop and mobile)", "browserRequirements": "Requires JavaScript", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "featureList": ["Six meal types with per-plate prices: Beef $92, Chicken $78, Fish $86, Vegetarian $66, Vegan $62, Kids $36", "Service charge 20% and sales tax 8.5% applied to every plate and the $36 bar per adult guest", "Plate subtotal, catering total, bar total, TOTAL CATERING & BAR and cost per confirmed guest", "Forecast if every no-reply guest attends and attending % of invited", "Wedding budget vs signed contracts: remaining budget, % committed, paid to date and balance due", "Budget verdict OVER BUDGET / Tight - little room left / On track and catering estimate vs the caterer contract"], "inLanguage": "en-US", "publisher": {"@type": "Organization", "name": "LedgerKitDesign", "url": "https://ledgerkitdesign.gumroad.com"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I calculate catering cost per wedding guest?", "acceptedAnswer": {"@type": "Answer", "text": "Plate price × (1 + service charge % + sales tax %) is the real cost per plate, plus the bar per adult guest × (1 + service charge % + sales tax %). On the default Emma & Daniel wedding: 84 attending guests at 26 Beef ($92), 30 Chicken ($78), 10 Fish ($86), 12 Vegetarian ($66), 4 Vegan ($62) and 2 Kids ($36) give a $6,704.00 plate subtotal; × 1.285 (20% service + 8.5% tax) = $8,614.64 of catering. 82 adults × $36 bar × 1.285 = $3,793.32. Total catering and bar $12,407.96 ÷ 84 guests = $147.71 per confirmed guest."}}, {"@type": "Question", "name": "How does the wedding budget calculator decide if we are over budget?", "acceptedAnswer": {"@type": "Answer", "text": "It compares the contracted total with your total budget. Over budget when contracted exceeds the budget; Tight - little room left when 95% or more of the budget is committed; On track below 95%. On the default $45,000 budget and $43,675 of signed contracts, 97.1% is committed and $1,325 is left, so the verdict reads Tight - little room left. The $550 Misc / buffer category is still unspent."}}, {"@type": "Question", "name": "What is the cost per guest if all no-reply guests attend?", "acceptedAnswer": {"@type": "Answer", "text": "The calculator forecasts it at the current cost per confirmed guest: total catering and bar + no-reply guests × cost per guest. With 84 attending, 12 no reply and $147.71 per guest: 96 guests × $147.71 = $14,180.53 — about $1,772.57 more than the confirmed $12,407.96. That is why the final headcount is usually due to the caterer 30 days out, after the RSVP deadline."}}, {"@type": "Question", "name": "How are the service charge and sales tax applied to plates and the bar?", "acceptedAnswer": {"@type": "Answer", "text": "Both are applied to every plate and to the bar per adult guest: plate × (1 + 20% service + 8.5% tax = 1.285). Beef at $92 becomes $118.22; Chicken $78 becomes $100.23; Kids $36 becomes $46.26 (no bar for kids). Bar $36 becomes $46.26 per adult. At 15% service the total is $11,925.16 ($141.97 a guest); at 25% service it is $12,890.76 ($153.46 a guest); with no bar it would be $8,614.64 ($102.56 a guest)."}}, {"@type": "Question", "name": "How many guests should we count for the final headcount?", "acceptedAnswer": {"@type": "Answer", "text": "Use attending (RSVP Yes) as the confirmed count and keep no-reply guests as a separate forecast. In the example, 110 invited, 84 attending (76.4%), 14 declined and 12 no reply. At $147.71 a guest the cost is $12,407.96 for 84 guests, $10,339.97 for 70, $14,180.53 for 96 (all no-replies attending) and $16,248.52 if all 110 invited came. The attending percentage is the single number to watch after the RSVP deadline."}}, {"@type": "Question", "name": "Does the wedding budget include a buffer for surprises?", "acceptedAnswer": {"@type": "Answer", "text": "Yes — the default 14-category budget allocates $550 to Misc / buffer and leaves it unspent until it is needed. If contracted cost rises by more than $1,325 the plan goes OVER BUDGET unless another category is cut or the buffer absorbs it. Two categories are already over in the example: Venue & rentals $13,950 vs $13,500 (−$450) and Photography & video $4,250 vs $4,100 (−$150)."}}, {"@type": "Question", "name": "Is this wedding budget and catering calculator free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, it is free and there is no sign-up. Everything runs in your browser; nothing you type is sent anywhere or stored on a server. It is a planning estimate — check your venue, caterer and vendor contracts, local sales tax and service charge terms before you sign."}}]}]}
+</script>
+</head>
+<body>
+<header class="site">
+  <div class="hwrap">
+    <a class="brand" href="./">Small Biz Pricing Tools</a>
+    <span class="byline">by LedgerKitDesign</span>
+    <nav aria-label="Calculators">
+      <a href="./">All calculators</a>
+      <a href="cleaning-pricing-calculator.html">Cleaning</a>
+      <a href="commercial-cleaning-contract-calculator.html">Commercial cleaning</a>
+      <a href="pet-grooming-pricing-calculator.html">Pet grooming</a>
+      <a href="mobile-beauty-pricing-calculator.html">Mobile beauty</a>
+      <a href="handyman-estimate-calculator.html">Handyman</a>
+      <a href="airbnb-profit-calculator.html">Airbnb</a>
+      <a href="airbnb-str-profit-calculator.html">STR payout</a>
+      <a href="lawn-care-pricing-calculator.html">Lawn care</a>
+      <a href="landscaping-pricing-calculator.html">Landscaping</a>
+      <a href="mobile-detailing-pricing-calculator.html">Detailing</a>
+      <a href="auto-detailing-pricing-calculator.html">Auto detailing</a>
+      <a href="painting-estimate-calculator.html">Painting</a>
+      <a href="painting-bid-calculator.html">Painting bid</a>
+      <a href="wedding-planner-pricing-calculator.html">Wedding</a>
+      <a href="photographer-pricing-calculator.html">Photography</a>
+      <a href="bakery-pricing-calculator.html">Bakery</a>
+      <a href="fitness-coach-pricing-calculator.html">Fitness</a>
+      <a href="quarterly-tax-calculator.html">Quarterly tax</a>
+      <a href="realtor-commission-tax-calculator.html">Realtor commission</a>
+      <a href="invoice-estimate-generator.html">Invoice</a>
+      <a href="hvac-pricing-calculator.html">HVAC</a>
+      <a href="roofing-bid-calculator.html">Roofing</a>
+      <a href="plumbing-pricing-calculator.html">Plumbing</a>
+      <a href="electrical-bid-calculator.html">Electrical</a>
+      <a href="food-truck-pricing-calculator.html">Food truck</a>
+      <a href="pet-sitting-pricing-calculator.html">Pet sitting</a>
+      <a href="mobile-dj-pricing-calculator.html">Mobile DJ</a>
+      <a href="pool-service-route-calculator.html">Pool service</a>
+      <a href="house-flipping-deal-calculator.html">House flipping</a>
+      <a href="wedding-budget-calculator.html" aria-current="page">Wedding budget</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <p class="crumb"><a href="./">← All free calculators</a></p>
+  <div class="kicker">Wedding budget &amp; catering · Free cost-per-guest calculator</div>
+  <h1>Wedding Budget &amp; Catering Cost per Guest Calculator</h1>
+  <p class="lead">Find out what every guest really costs and whether the wedding is still inside the budget: enter guests invited, replies, six meal counts and plate prices, the service charge %, sales tax %, bar per adult guest and the wedding budget with signed contracts and payments → plate subtotal, catering, bar, total catering &amp; bar, cost per confirmed guest, forecast if every no-reply guest attends, remaining budget, balance due and a budget verdict. No sign-up; everything runs in your browser.</p>
+
+  <div class="calc-grid">
+    <section class="card" aria-labelledby="inputs-h">
+      <h2 id="inputs-h">This wedding</h2>
+      <fieldset>
+        <legend>Guests &amp; RSVP</legend>
+        <div class="grid2">
+          <div class="field">
+            <label for="invited">Guests invited</label>
+            <input id="invited" type="number" inputmode="numeric" value="110" min="0" max="1000" step="1">
+            <div class="hint">The full guest list — 110 invited on the A28 GUESTS tab.</div>
+          </div>
+          <div class="field">
+            <label for="noReply">No reply (still waiting)</label>
+            <input id="noReply" type="number" inputmode="numeric" value="12" min="0" max="1000" step="1">
+            <div class="hint">12 guests have not answered — the forecast shows the cost if they all attend.</div>
+          </div>
+          <div class="field">
+            <label for="countBeef">Beef guests</label>
+            <input id="countBeef" type="number" inputmode="numeric" value="26" min="0" max="1000" step="1">
+            <div class="hint">Sirloin, potato, seasonal veg · $92 per plate</div>
+          </div>
+          <div class="field">
+            <label for="countChicken">Chicken guests</label>
+            <input id="countChicken" type="number" inputmode="numeric" value="30" min="0" max="1000" step="1">
+            <div class="hint">Herb chicken breast · $78 per plate</div>
+          </div>
+          <div class="field">
+            <label for="countFish">Fish guests</label>
+            <input id="countFish" type="number" inputmode="numeric" value="10" min="0" max="1000" step="1">
+            <div class="hint">Salmon, lemon butter · $86 per plate</div>
+          </div>
+          <div class="field">
+            <label for="countVegetarian">Vegetarian guests</label>
+            <input id="countVegetarian" type="number" inputmode="numeric" value="12" min="0" max="1000" step="1">
+            <div class="hint">Stuffed portobello · $66 per plate</div>
+          </div>
+          <div class="field">
+            <label for="countVegan">Vegan guests</label>
+            <input id="countVegan" type="number" inputmode="numeric" value="4" min="0" max="1000" step="1">
+            <div class="hint">Vegan risotto · $62 per plate</div>
+          </div>
+          <div class="field">
+            <label for="countKids">Kids guests</label>
+            <input id="countKids" type="number" inputmode="numeric" value="2" min="0" max="1000" step="1">
+            <div class="hint">Chicken tenders &amp; fries (age 10 &amp; under) · $36 per plate</div>
+          </div>
+        </div>
+        <p class="note">Attending = the sum of the six meal counts (84 on the default). Declined = invited − attending − no reply (14).</p>
+      </fieldset>
+      <fieldset>
+        <legend>Meal prices, service &amp; bar</legend>
+        <div class="grid2">
+          <div class="field">
+            <label for="priceBeef">Beef plate price ($)</label>
+            <input id="priceBeef" type="number" inputmode="decimal" value="92" min="0" max="1000" step="1">
+            <div class="hint">Sirloin, potato, seasonal veg</div>
+          </div>
+          <div class="field">
+            <label for="priceChicken">Chicken plate price ($)</label>
+            <input id="priceChicken" type="number" inputmode="decimal" value="78" min="0" max="1000" step="1">
+            <div class="hint">Herb chicken breast</div>
+          </div>
+          <div class="field">
+            <label for="priceFish">Fish plate price ($)</label>
+            <input id="priceFish" type="number" inputmode="decimal" value="86" min="0" max="1000" step="1">
+            <div class="hint">Salmon, lemon butter</div>
+          </div>
+          <div class="field">
+            <label for="priceVegetarian">Vegetarian plate price ($)</label>
+            <input id="priceVegetarian" type="number" inputmode="decimal" value="66" min="0" max="1000" step="1">
+            <div class="hint">Stuffed portobello</div>
+          </div>
+          <div class="field">
+            <label for="priceVegan">Vegan plate price ($)</label>
+            <input id="priceVegan" type="number" inputmode="decimal" value="62" min="0" max="1000" step="1">
+            <div class="hint">Vegan risotto</div>
+          </div>
+          <div class="field">
+            <label for="priceKids">Kids plate price ($)</label>
+            <input id="priceKids" type="number" inputmode="decimal" value="36" min="0" max="1000" step="1">
+            <div class="hint">Chicken tenders &amp; fries (age 10 &amp; under)</div>
+          </div>
+          <div class="field">
+            <label for="servicePct">Catering service charge &amp; gratuity %</label>
+            <input id="servicePct" type="number" inputmode="decimal" value="20" min="0" max="50" step="0.5">
+            <div class="hint">Added to each plate and to the bar per guest — SETUP default 20%.</div>
+          </div>
+          <div class="field">
+            <label for="taxPct">Sales tax on catering %</label>
+            <input id="taxPct" type="number" inputmode="decimal" value="8.5" min="0" max="30" step="0.1">
+            <div class="hint">Added to each plate and to the bar per guest — SETUP default 8.5%.</div>
+          </div>
+          <div class="field">
+            <label for="barPerAdult">Bar / beverage per adult guest ($)</label>
+            <input id="barPerAdult" type="number" inputmode="decimal" value="36" min="0" max="500" step="1">
+            <div class="hint">Before service and tax. Kids meal guests are excluded — SETUP default $36.</div>
+          </div>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Wedding budget</legend>
+        <div class="grid2">
+          <div class="field">
+            <label for="totalBudget">Total wedding budget ($)</label>
+            <input id="totalBudget" type="number" inputmode="decimal" value="45000" min="0" max="1000000" step="500">
+            <div class="hint">The whole budget across all 14 categories — SETUP default $45,000.</div>
+          </div>
+          <div class="field">
+            <label for="contractedTotal">Signed contracts — projected total ($)</label>
+            <input id="contractedTotal" type="number" inputmode="decimal" value="43675" min="0" max="1000000" step="100">
+            <div class="hint">Booked vendors' contract total (or your projected cost) — default $43,675.</div>
+          </div>
+          <div class="field">
+            <label for="paidToDate">Paid to date ($)</label>
+            <input id="paidToDate" type="number" inputmode="decimal" value="16285" min="0" max="1000000" step="100">
+            <div class="hint">Deposits and installments already paid — default $16,285.</div>
+          </div>
+          <div class="field">
+            <label for="catererContract">Caterer contract / quote ($)</label>
+            <input id="catererContract" type="number" inputmode="decimal" value="12400" min="0" max="1000000" step="100">
+            <div class="hint">Compare the guest-list estimate with the signed caterer contract — default $12,400.</div>
+          </div>
+          <div class="field">
+            <label for="buffer">Misc / buffer allocated ($)</label>
+            <input id="buffer" type="number" inputmode="decimal" value="550" min="0" max="100000" step="50">
+            <div class="hint">The unspent Misc / buffer category — default $550.</div>
+          </div>
+        </div>
+      </fieldset>
+    </section>
+
+    <section class="card result" aria-labelledby="result-h">
+      <div class="result-head">
+        <div>
+          <div class="kicker" id="result-h">Cost per confirmed guest</div>
+          <div class="big" id="costPerGuest" aria-live="polite">$147.71</div>
+          <p class="sub" id="guestNote">$12,407.96 total catering &amp; bar ÷ 84 attending guests — 76.4% of 110 invited · 12 no reply.</p>
+        </div>
+        <span class="pill" id="statusPill">Tight - little room left</span>
+      </div>
+      <table class="breakdown">
+        <caption>Catering &amp; bar — from RSVP to cost per guest</caption>
+        <tbody>
+          <tr><td>Guests invited</td><td id="rInvited">110</td></tr>
+          <tr><td>Attending (RSVP Yes) <span class="det" id="dAttending">6 meal counts added up</span></td><td id="rAttending">84</td></tr>
+          <tr class="minor"><td>Declined (No) <span class="det" id="dDeclined">invited − attending − no reply</span></td><td id="rDeclined">14</td></tr>
+          <tr class="minor"><td>No reply</td><td id="rNoReply">12</td></tr>
+          <tr><td>Attending % of invited</td><td id="rAttendingPct">76.4%</td></tr>
+          <tr><td>Plate subtotal (food only) <span class="det" id="dPlateSubtotal">84 plates · average $79.81</span></td><td id="rPlateSubtotal">$6,704.00</td></tr>
+          <tr><td>Catering (food + 20% service + 8.5% tax) <span class="det" id="dCatering">× 1.285 on every plate</span></td><td id="rCatering">$8,614.64</td></tr>
+          <tr><td>Bar — adults <span class="det" id="dAdults">82 adults (84 attending − 2 kids)</span></td><td id="rAdults">82</td></tr>
+          <tr class="minor"><td>Bar per adult guest <span class="det" id="dBarPerAdult">$36.00 × 1.285</span></td><td id="rBarPerAdult">$46.26</td></tr>
+          <tr><td>Bar total <span class="det" id="dBarTotal">82 adults × $46.26</span></td><td id="rBarTotal">$3,793.32</td></tr>
+          <tr class="floor"><td>TOTAL CATERING &amp; BAR (confirmed)</td><td id="rTotalCatering">$12,407.96</td></tr>
+          <tr class="sum"><td>Cost per confirmed guest</td><td id="rCostPerGuest">$147.71</td></tr>
+          <tr class="minor"><td>Forecast if all no-replies attend <span class="det" id="dForecast">96 guests × $147.71</span></td><td id="rForecast">$14,180.53</td></tr>
+          <tr class="minor"><td>Catering estimate vs caterer contract <span class="det" id="dContract">contract $12,400.00</span></td><td id="rVsContract">+$7.96</td></tr>
+        </tbody>
+      </table>
+      <div class="check">
+        <div class="kicker" id="budget-h">Wedding budget</div>
+        <table class="breakdown">
+          <caption>Total budget vs signed contracts</caption>
+          <tbody>
+            <tr><td>Total wedding budget</td><td id="rBudget">$45,000.00</td></tr>
+            <tr><td>Signed contracts — projected total <span class="det" id="dCommitted">97.1% of budget committed</span></td><td id="rContracted">$43,675.00</td></tr>
+            <tr class="sum"><td>Remaining budget</td><td id="rRemaining">$1,325.00</td></tr>
+            <tr class="minor"><td>Paid to date</td><td id="rPaid">$16,285.00</td></tr>
+            <tr class="minor"><td>Balance due on contracts</td><td id="rBalance">$27,390.00</td></tr>
+            <tr class="minor"><td>Misc / buffer left <span class="det" id="dBuffer">buffer allocated $550.00</span></td><td id="rBufferLeft">$550.00</td></tr>
+            <tr class="minor"><td>Catering &amp; bar share of budget</td><td id="rShare">27.6%</td></tr>
+          </tbody>
+        </table>
+        <div class="verdict warn" id="verdict" aria-live="polite">Tight - little room left — $43,675.00 of signed contracts is 97.1% of the $45,000.00 budget, leaving $1,325.00. Catering estimate $12,407.96 vs the $12,400.00 contract (+$7.96).</div>
+      </div>
+    </section>
+  </div>
+
+  <aside class="cta" aria-labelledby="cta-h">
+    <div class="kicker">Full spreadsheet · Google Sheets &amp; Excel</div>
+    <h2 id="cta-h">Want the full 10-tab Google Sheets &amp; Excel OS (Budget, Vendors, Guests &amp; Payment Schedule)?</h2>
+    <p>This calculator prices the guests and the catering line. The <b>Wedding Planner &amp; Event Budget Tracker OS</b> keeps the whole wedding in one file: 14-category budget vs quote vs contract vs paid, vendor contracts and a 39-installment payment schedule with overdue alerts, the guest list with RSVP, meal choice and cost per guest, table seating with meal counts, and a D-365 to D-0 timeline and checklist.</p>
+    <ul class="ticks">
+      <li>10 linked tabs: START HERE, DASHBOARD, SETUP, BUDGET, VENDORS, PAYMENTS, GUESTS, SEATING, TIMELINE, CHECKLIST</li>
+      <li>Works in Google Sheets and Microsoft Excel — no macros, no subscription</li>
+      <li>Instant download: .xlsx + plain-English PDF guide, with Emma &amp; Daniel's 84-guest wedding filled in</li>
+    </ul>
+    <div class="btnrow">
+      <a class="btn primary" id="cta-gumroad" href="https://ledgerkitdesign.gumroad.com/l/wedding-planner-event-budget-tracker-os/LAUNCH30" target="_blank" rel="noopener">Get it on Gumroad — $12.60</a>
+    </div>
+    <p class="fine"><s>$18</s> <b>$12.60</b> with 30% off code <code>LAUNCH30</code> on Gumroad · Instant digital download.</p>
+  </aside>
+
+  <p class="upsell" id="upsell-bundle"><b>Looking at other service-business niches?</b> The <a href="https://ledgerkitdesign.gumroad.com/l/complete-small-business-finance-bundle/LAUNCH30" target="_blank" rel="noopener">Complete Small Business Mega Bundle (12 spreadsheets)</a> covers 12 service-business editions (cleaning, lawn care, handyman, HVAC, roofing and more) — <s>$79</s> <b>$55.30</b> with code <code>LAUNCH30</code> (save 63% vs $216 separately). This wedding-budget spreadsheet is sold separately and is not part of that bundle.</p>
+
+  <section class="section" aria-labelledby="how-h">
+    <h2 id="how-h">How the wedding budget &amp; catering calculator works</h2>
+    <div class="explain">
+      <div><b>1 · Guests and plates</b><span>Attending = Beef + Chicken + Fish + Vegetarian + Vegan + Kids meal counts. Plate subtotal = each meal count × its plate price. Catering = every plate × (1 + service charge % + sales tax %): Beef $92 × 1.285 = $118.22 a plate. Declined = invited − attending − no reply, and attending % = attending ÷ invited.</span></div>
+      <div><b>2 · Bar and cost per guest</b><span>Adults = attending − Kids. Bar per adult = bar per adult guest × (1 + service charge % + sales tax %): $36 × 1.285 = $46.26. Bar total = adults × bar per adult. TOTAL CATERING &amp; BAR = catering + bar total. Cost per confirmed guest = total ÷ attending. Forecast if all no-replies attend = total + no-reply guests × cost per guest.</span></div>
+      <div><b>3 · The wedding budget</b><span>Remaining budget = total budget − signed contracts. % committed = signed contracts ÷ total budget. Balance due = signed contracts − paid to date. Verdict: OVER BUDGET when contracts exceed the budget, Tight - little room left at 95% or more committed, otherwise On track. Catering estimate vs contract = total catering &amp; bar − caterer contract.</span></div>
+    </div>
+    <pre class="formula">Attending             = Beef + Chicken + Fish + Vegetarian + Vegan + Kids counts
+Declined              = guests invited − attending − no reply
+Attending %           = attending ÷ guests invited
+Plate subtotal        = Σ (meal count × plate price)
+Catering total        = Σ (meal count × ROUND(plate price × (1 + service % + tax %), 2))
+Adults                = attending − Kids
+Bar per adult guest   = ROUND(bar per adult × (1 + service % + tax %), 2)
+Bar total             = adults × bar per adult guest
+TOTAL CATERING &amp; BAR = catering total + bar total
+Cost per confirmed guest = TOTAL CATERING &amp; BAR ÷ attending
+Forecast (all no-replies attend) = TOTAL CATERING &amp; BAR + no reply × cost per confirmed guest
+Remaining budget      = total budget − signed contracts
+% of budget committed = signed contracts ÷ total budget
+Balance due           = signed contracts − paid to date
+Budget verdict        = OVER BUDGET if contracts &gt; budget · Tight - little room left if ≥ 95% committed · otherwise On track</pre>
+    <p class="note">Estimates only. Venue, caterer and vendor contracts, local sales tax and service charge terms vary — use your own numbers. The defaults reproduce GUESTS and BUDGET in the Wedding Planner &amp; Event Budget Tracker OS (Emma &amp; Daniel, 2027-06-12): 110 invited, 84 attending, 12 no reply, 20% service charge, 8.5% sales tax, $36 bar per adult, $45,000 budget, $43,675 in signed contracts, $16,285 paid and a $12,400 caterer contract.</p>
+  </section>
+
+  <section class="section" aria-labelledby="example-h">
+    <h2 id="example-h">Worked example: Emma &amp; Daniel — 84 guests at $147.71 each</h2>
+    <p>Take the calculator's default wedding: 110 invited, 84 attending across six meal choices, 14 declined and 12 not yet replied, with 20% service charge, 8.5% sales tax and a $36 bar per adult.</p>
+    <table class="breakdown">
+      <caption>Emma &amp; Daniel — catering and bar line by line</caption>
+      <tbody>
+        <tr><td><b>Line</b></td><td><b>Math</b></td><td><b>Amount</b></td></tr>
+        <tr><td>Plate subtotal (food only)</td><td>26×$92 + 30×$78 + 10×$86 + 12×$66 + 4×$62 + 2×$36</td><td>$6,704.00</td></tr>
+        <tr><td>Average plate (food only)</td><td>$6,704 ÷ 84 guests</td><td>$79.81</td></tr>
+        <tr><td>Catering total (food + 20% service + 8.5% tax)</td><td>$6,704.00 × 1.285</td><td>$8,614.64</td></tr>
+        <tr><td>Bar — adults</td><td>84 attending − 2 Kids = 82 adults</td><td>82</td></tr>
+        <tr><td>Bar per adult guest</td><td>$36.00 × 1.285</td><td>$46.26</td></tr>
+        <tr><td>Bar total</td><td>82 adults × $46.26</td><td>$3,793.32</td></tr>
+        <tr class="floor"><td><b>TOTAL CATERING &amp; BAR</b></td><td>$8,614.64 + $3,793.32</td><td><b>$12,407.96</b></td></tr>
+        <tr class="sum"><td><b>Cost per confirmed guest</b></td><td>$12,407.96 ÷ 84 guests</td><td><b>$147.71</b></td></tr>
+      </tbody>
+    </table>
+    <p>The check: $12,407.96 is within $8 of the $12,400 caterer contract (+$7.96). If all 12 no-reply guests also attend, 96 guests × $147.71 = $14,180.53 ($1,772.57 more). Against the $45,000 wedding budget, $43,675 of signed contracts is 97.1% committed, $1,325 is left, $16,285 has been paid and $27,390 is still due.</p>
+  </section>
+
+  <section class="section" aria-labelledby="meal-h">
+    <h2 id="meal-h">What each guest costs — by meal choice</h2>
+    <p>Every plate carries the service charge and sales tax; every adult also carries the bar. Kids meals get no bar:</p>
+    <table class="breakdown">
+      <caption>Per-meal cost with 20% service + 8.5% tax and the $36 bar per adult (Emma &amp; Daniel)</caption>
+      <tbody>
+        <tr><td><b>Meal</b></td><td><b>Guests</b></td><td><b>Plate price</b></td><td><b>Plate + service + tax</b></td><td><b>Bar</b></td><td><b>Total per guest</b></td><td><b>Line total</b></td></tr>
+          <tr><td>Beef</td><td>26</td><td>$92</td><td>$118.22</td><td>$46.26</td><td>$164.48</td><td>$4,276.48</td></tr>
+          <tr><td>Chicken</td><td>30</td><td>$78</td><td>$100.23</td><td>$46.26</td><td>$146.49</td><td>$4,394.70</td></tr>
+          <tr><td>Fish</td><td>10</td><td>$86</td><td>$110.51</td><td>$46.26</td><td>$156.77</td><td>$1,567.70</td></tr>
+          <tr><td>Vegetarian</td><td>12</td><td>$66</td><td>$84.81</td><td>$46.26</td><td>$131.07</td><td>$1,572.84</td></tr>
+          <tr><td>Vegan</td><td>4</td><td>$62</td><td>$79.67</td><td>$46.26</td><td>$125.93</td><td>$503.72</td></tr>
+          <tr><td>Kids</td><td>2</td><td>$36</td><td>$46.26</td><td>$0.00</td><td>$46.26</td><td>$92.52</td></tr>
+      </tbody>
+    </table>
+    <p>Beef is the most expensive plate at $164.48 a guest; moving one guest from Beef to Chicken saves $17.99, and from Beef to Vegetarian saves $33.41. The 2 Kids plates cost $46.26 each with no bar. The plate subtotal comes to $6,704.00 and the full confirmed catering and bar bill to $12,407.96.</p>
+  </section>
+
+  <section class="section" aria-labelledby="service-h">
+    <h2 id="service-h">Service charge, sales tax and bar price sensitivity</h2>
+    <p>Hold the 84 guests and the meal mix at the default, and change only the service charge &amp; gratuity % (8.5% sales tax stays on):</p>
+    <table class="breakdown">
+      <caption>Service charge % vs catering, bar, total and cost per guest</caption>
+      <tbody>
+        <tr><td><b>Service charge</b></td><td><b>Plate + service + tax factor</b></td><td><b>Catering total</b></td><td><b>Bar total</b></td><td><b>Total catering &amp; bar</b></td><td><b>Cost per guest</b></td></tr>
+          <tr><td>15%</td><td>1.235</td><td>$8,279.44</td><td>$3,645.72</td><td>$11,925.16</td><td>$141.97</td></tr>
+          <tr><td>18%</td><td>1.265</td><td>$8,480.56</td><td>$3,734.28</td><td>$12,214.84</td><td>$145.41</td></tr>
+          <tr><td>20%</td><td>1.285</td><td>$8,614.64</td><td>$3,793.32</td><td>$12,407.96</td><td>$147.71</td></tr>
+          <tr><td>22%</td><td>1.305</td><td>$8,748.72</td><td>$3,852.36</td><td>$12,601.08</td><td>$150.01</td></tr>
+          <tr><td>25%</td><td>1.335</td><td>$8,949.84</td><td>$3,940.92</td><td>$12,890.76</td><td>$153.46</td></tr>
+      </tbody>
+    </table>
+    <p>And change only the bar per adult (20% service + 8.5% tax stay on):</p>
+    <table class="breakdown">
+      <caption>Bar per adult vs bar total, catering total and cost per guest</caption>
+      <tbody>
+        <tr><td><b>Bar per adult</b></td><td><b>Bar per adult + service + tax</b></td><td><b>Bar total (82 adults)</b></td><td><b>Total catering &amp; bar</b></td><td><b>Cost per guest</b></td></tr>
+          <tr><td>$0</td><td>$0.00</td><td>$0.00</td><td>$8,614.64</td><td>$102.56</td></tr>
+          <tr><td>$25</td><td>$32.13</td><td>$2,634.66</td><td>$11,249.30</td><td>$133.92</td></tr>
+          <tr><td>$36</td><td>$46.26</td><td>$3,793.32</td><td>$12,407.96</td><td>$147.71</td></tr>
+          <tr><td>$45</td><td>$57.83</td><td>$4,742.06</td><td>$13,356.70</td><td>$159.01</td></tr>
+          <tr><td>$60</td><td>$77.10</td><td>$6,322.20</td><td>$14,936.84</td><td>$177.82</td></tr>
+      </tbody>
+    </table>
+    <p class="note">The bar is not a small line: at $36 a head with service and tax it adds $3,793.32 — about $45.16 for every attending guest. Switching to a $25 bar package drops the total to $11,249.30 ($133.92 a guest); no bar at all would leave $8,614.64 ($102.56 a guest). Each 1% of service charge moves this guest list by about $96.</p>
+  </section>
+
+  <section class="section" aria-labelledby="headcount-h">
+    <h2 id="headcount-h">What if more guests come? No-reply forecast and headcount</h2>
+    <p>At the default $147.71 cost per confirmed guest, here is what the catering and bar bill looks like at different final headcounts:</p>
+    <table class="breakdown">
+      <caption>Final headcount vs total catering &amp; bar at $147.71 per guest (110 invited)</caption>
+      <tbody>
+        <tr><td><b>Final headcount</b></td><td><b>% of 110 invited</b></td><td><b>Catering &amp; bar total</b></td><td><b>Change vs 84 confirmed</b></td></tr>
+          <tr><td>70 guests</td><td>63.6%</td><td>$10,339.97</td><td>−$2,067.99</td></tr>
+          <tr><td>84 guests</td><td>76.4%</td><td>$12,407.96</td><td>$0.00</td></tr>
+          <tr><td>96 guests</td><td>87.3%</td><td>$14,180.53</td><td>$1,772.57</td></tr>
+          <tr><td>110 guests</td><td>100.0%</td><td>$16,248.52</td><td>$3,840.56</td></tr>
+      </tbody>
+    </table>
+    <p>The confirmed 84 guests cost $12,407.96. If all 12 no-reply guests attend, 96 guests cost $14,180.53 — $1,772.57 more, still $3,494 below the theoretical 110-guest ceiling of $16,248.52. The 14 declined guests are already off the list. Send the final headcount and meal counts to the caterer after the RSVP deadline (the A28 timeline sets it 30 days before the wedding).</p>
+  </section>
+
+  <section class="section" aria-labelledby="budget-h2">
+    <h2 id="budget-h2">Wedding budget check — are we still inside the budget?</h2>
+    <p>The default wedding has $43,675 of signed contracts against a $45,000 budget — 97.1% committed, $1,325 remaining, so the verdict is Tight - little room left. At different total budgets (contracts stay at $43,675):</p>
+    <table class="breakdown">
+      <caption>Total budget vs remaining budget, % committed and budget verdict ($43,675 contracted)</caption>
+      <tbody>
+        <tr><td><b>Total budget</b></td><td><b>Remaining</b></td><td><b>% committed</b></td><td><b>Buffer left</b></td><td><b>Budget verdict</b></td></tr>
+          <tr><td>$40,000</td><td>−$3,675.00</td><td>109.2%</td><td>$0.00</td><td>OVER BUDGET</td></tr>
+          <tr><td>$45,000</td><td>$1,325.00</td><td>97.1%</td><td>$550.00</td><td>Tight - little room left</td></tr>
+          <tr><td>$50,000</td><td>$6,325.00</td><td>87.4%</td><td>$550.00</td><td>On track</td></tr>
+          <tr><td>$55,000</td><td>$11,325.00</td><td>79.4%</td><td>$550.00</td><td>On track</td></tr>
+      </tbody>
+    </table>
+    <p>Here is the 14-category BUDGET snapshot behind the default $45,000 — allocated vs contracted, with the same OVER BUDGET / Tight / On track status as the spreadsheet:</p>
+    <table class="breakdown">
+      <caption>Emma &amp; Daniel — 14-category budget vs contracted (A28 BUDGET tab)</caption>
+      <tbody>
+        <tr><td><b>Category</b></td><td><b>Allocated</b></td><td><b>Contracted</b></td><td><b>Remaining</b></td><td><b>% used</b></td><td><b>Status</b></td></tr>
+          <tr><td>Venue &amp; rentals</td><td>$13,500</td><td>$13,950</td><td>−$450.00</td><td>103.3%</td><td>OVER BUDGET</td></tr>
+          <tr><td>Catering &amp; bar</td><td>$12,900</td><td>$12,400</td><td>$500.00</td><td>96.1%</td><td>Tight</td></tr>
+          <tr><td>Cake &amp; desserts</td><td>$850</td><td>$780</td><td>$70.00</td><td>91.8%</td><td>On track</td></tr>
+          <tr><td>Photography &amp; video</td><td>$4,100</td><td>$4,250</td><td>−$150.00</td><td>103.7%</td><td>OVER BUDGET</td></tr>
+          <tr><td>Music &amp; entertainment</td><td>$2,300</td><td>$2,100</td><td>$200.00</td><td>91.3%</td><td>On track</td></tr>
+          <tr><td>Flowers &amp; decor</td><td>$3,050</td><td>$3,000</td><td>$50.00</td><td>98.4%</td><td>Tight</td></tr>
+          <tr><td>Attire &amp; beauty</td><td>$2,500</td><td>$2,350</td><td>$150.00</td><td>94.0%</td><td>On track</td></tr>
+          <tr><td>Rings &amp; gifts</td><td>$1,300</td><td>$1,150</td><td>$150.00</td><td>88.5%</td><td>On track</td></tr>
+          <tr><td>Stationery &amp; signage</td><td>$650</td><td>$620</td><td>$30.00</td><td>95.4%</td><td>Tight</td></tr>
+          <tr><td>Transportation</td><td>$1,000</td><td>$950</td><td>$50.00</td><td>95.0%</td><td>Tight</td></tr>
+          <tr><td>Officiant &amp; licenses</td><td>$500</td><td>$485</td><td>$15.00</td><td>97.0%</td><td>Tight</td></tr>
+          <tr><td>Planner &amp; insurance</td><td>$1,200</td><td>$1,160</td><td>$40.00</td><td>96.7%</td><td>Tight</td></tr>
+          <tr><td>Favors &amp; welcome bags</td><td>$600</td><td>$480</td><td>$120.00</td><td>80.0%</td><td>On track</td></tr>
+          <tr><td>Misc / buffer</td><td>$550</td><td>$0</td><td>$550.00</td><td>0.0%</td><td>On track</td></tr>
+        <tr class="floor"><td><b>TOTAL</b></td><td><b>$45,000</b></td><td><b>$43,675</b></td><td><b>$1,325.00</b></td><td><b>97.1%</b></td><td><b>Tight</b></td></tr>
+      </tbody>
+    </table>
+    <p class="note">Two categories are over budget — Venue &amp; rentals $13,950 vs $13,500 (−$450) and Photography &amp; video $4,250 vs $4,100 (−$150) — and six are Tight: Catering &amp; bar 96.1%, Flowers &amp; decor 98.4%, Stationery &amp; signage 95.4%, Transportation 95.0%, Officiant &amp; licenses 97.0% and Planner &amp; insurance 96.7%. The $550 Misc / buffer is still unspent. Signed contracts total $43,675: $16,285 is paid and $27,390 is still due.</p>
+  </section>
+
+  <section class="section" aria-labelledby="faq-h">
+    <h2 id="faq-h">Wedding budget and catering cost per guest FAQ</h2>
+    <details>
+      <summary>How do I calculate catering cost per wedding guest?</summary>
+      <p>Plate price × (1 + service charge % + sales tax %) is the real cost per plate, plus the bar per adult guest × (1 + service charge % + sales tax %). On the default Emma & Daniel wedding: 84 attending guests at 26 Beef ($92), 30 Chicken ($78), 10 Fish ($86), 12 Vegetarian ($66), 4 Vegan ($62) and 2 Kids ($36) give a $6,704.00 plate subtotal; × 1.285 (20% service + 8.5% tax) = $8,614.64 of catering. 82 adults × $36 bar × 1.285 = $3,793.32. Total catering and bar $12,407.96 ÷ 84 guests = $147.71 per confirmed guest.</p>
+    </details>
+    <details>
+      <summary>How does the wedding budget calculator decide if we are over budget?</summary>
+      <p>It compares the contracted total with your total budget. Over budget when contracted exceeds the budget; Tight - little room left when 95% or more of the budget is committed; On track below 95%. On the default $45,000 budget and $43,675 of signed contracts, 97.1% is committed and $1,325 is left, so the verdict reads Tight - little room left. The $550 Misc / buffer category is still unspent.</p>
+    </details>
+    <details>
+      <summary>What is the cost per guest if all no-reply guests attend?</summary>
+      <p>The calculator forecasts it at the current cost per confirmed guest: total catering and bar + no-reply guests × cost per guest. With 84 attending, 12 no reply and $147.71 per guest: 96 guests × $147.71 = $14,180.53 — about $1,772.57 more than the confirmed $12,407.96. That is why the final headcount is usually due to the caterer 30 days out, after the RSVP deadline.</p>
+    </details>
+    <details>
+      <summary>How are the service charge and sales tax applied to plates and the bar?</summary>
+      <p>Both are applied to every plate and to the bar per adult guest: plate × (1 + 20% service + 8.5% tax = 1.285). Beef at $92 becomes $118.22; Chicken $78 becomes $100.23; Kids $36 becomes $46.26 (no bar for kids). Bar $36 becomes $46.26 per adult. At 15% service the total is $11,925.16 ($141.97 a guest); at 25% service it is $12,890.76 ($153.46 a guest); with no bar it would be $8,614.64 ($102.56 a guest).</p>
+    </details>
+    <details>
+      <summary>How many guests should we count for the final headcount?</summary>
+      <p>Use attending (RSVP Yes) as the confirmed count and keep no-reply guests as a separate forecast. In the example, 110 invited, 84 attending (76.4%), 14 declined and 12 no reply. At $147.71 a guest the cost is $12,407.96 for 84 guests, $10,339.97 for 70, $14,180.53 for 96 (all no-replies attending) and $16,248.52 if all 110 invited came. The attending percentage is the single number to watch after the RSVP deadline.</p>
+    </details>
+    <details>
+      <summary>Does the wedding budget include a buffer for surprises?</summary>
+      <p>Yes — the default 14-category budget allocates $550 to Misc / buffer and leaves it unspent until it is needed. If contracted cost rises by more than $1,325 the plan goes OVER BUDGET unless another category is cut or the buffer absorbs it. Two categories are already over in the example: Venue & rentals $13,950 vs $13,500 (−$450) and Photography & video $4,250 vs $4,100 (−$150).</p>
+    </details>
+    <details>
+      <summary>Is this wedding budget and catering calculator free?</summary>
+      <p>Yes, it is free and there is no sign-up. Everything runs in your browser; nothing you type is sent anywhere or stored on a server. It is a planning estimate — check your venue, caterer and vendor contracts, local sales tax and service charge terms before you sign.</p>
+    </details>
+  </section>
+
+  <section class="section" aria-labelledby="rel-h">
+    <h2 id="rel-h">More free calculators</h2>
+    <div class="related">
+      <a href="house-flipping-deal-calculator.html">House flipping deal analyzer &amp; 70% rule MAO calculator</a>
+      <a href="mobile-dj-pricing-calculator.html">Mobile DJ &amp; event quote calculator</a>
+      <a href="pool-service-route-calculator.html">Pool service route &amp; monthly profit calculator</a>
+      <a href="food-truck-pricing-calculator.html">Food truck menu plate cost &amp; event profit calculator</a>
+      <a href="pet-sitting-pricing-calculator.html">Pet sitting &amp; dog walking pricing calculator</a>
+      <a href="cleaning-pricing-calculator.html">Cleaning quote calculator</a>
+      <a href="commercial-cleaning-contract-calculator.html">Commercial cleaning contract &amp; MRR calculator</a>
+      <a href="pet-grooming-pricing-calculator.html">Pet grooming pricing calculator</a>
+      <a href="mobile-beauty-pricing-calculator.html">Mobile beauty pricing calculator</a>
+      <a href="handyman-estimate-calculator.html">Handyman estimate calculator</a>
+      <a href="airbnb-profit-calculator.html">Airbnb profit calculator</a>
+      <a href="airbnb-str-profit-calculator.html">Airbnb STR payout &amp; NOI calculator</a>
+      <a href="lawn-care-pricing-calculator.html">Lawn care quote calculator</a>
+      <a href="landscaping-pricing-calculator.html">Landscaping quote &amp; MRR calculator</a>
+      <a href="mobile-detailing-pricing-calculator.html">Mobile detailing pricing calculator</a>
+      <a href="auto-detailing-pricing-calculator.html">Auto detailing &amp; ceramic coating pricing calculator</a>
+      <a href="painting-estimate-calculator.html">Painting estimate calculator</a>
+      <a href="painting-bid-calculator.html">Painting bid &amp; gallon cost calculator</a>
+      <a href="wedding-planner-pricing-calculator.html">Wedding planner fee calculator</a>
+      <a href="photographer-pricing-calculator.html">Photographer pricing calculator</a>
+      <a href="bakery-pricing-calculator.html">Bakery pricing calculator</a>
+      <a href="fitness-coach-pricing-calculator.html">Personal trainer pricing calculator</a>
+      <a href="quarterly-tax-calculator.html">Quarterly tax set-aside calculator</a>
+      <a href="realtor-commission-tax-calculator.html">Real estate commission &amp; tax calculator</a>
+      <a href="invoice-estimate-generator.html">Invoice &amp; estimate generator</a>
+      <a href="hvac-pricing-calculator.html">HVAC job costing calculator</a>
+      <a href="roofing-bid-calculator.html">Roofing bid calculator</a>
+      <a href="plumbing-pricing-calculator.html">Plumbing job costing calculator</a>
+      <a href="electrical-bid-calculator.html">Electrical bid calculator</a>
+      <a href="./">All calculators</a>
+    </div>
+  </section>
+</main>
+<footer class="site">
+  <div class="fwrap">
+    <p><b>Small Biz Pricing Tools</b> by <a href="https://ledgerkitdesign.gumroad.com" target="_blank" rel="noopener">LedgerKitDesign</a> · Free calculators for planning only — estimates, not tax, legal or accounting advice.</p>
+    <p>© 2026 LedgerKitDesign.</p>
+  </div>
+</footer>
+<script>
+(function(){
+  var $ = function(id){ return document.getElementById(id); };
+  var usd2 = function(n){ return (n < 0 ? '−$' : '$') + Math.abs(n).toLocaleString('en-US', {minimumFractionDigits:2, maximumFractionDigits:2}); };
+  var pctStr = function(x, d){ return (x * 100).toFixed(d === undefined ? 1 : d).replace('-', '−') + '%'; };
+  var trimNum = function(n){ return (Math.round(n * 100) / 100).toLocaleString('en-US'); };
+  var signed = function(n){ return (n < 0 ? '−$' : '+$') + Math.abs(n).toLocaleString('en-US', {minimumFractionDigits:2, maximumFractionDigits:2}); };
+
+  /* ==CALC-START== */
+  var WED_MEALS = [
+    { key: 'beef', label: 'Beef' },
+    { key: 'chicken', label: 'Chicken' },
+    { key: 'fish', label: 'Fish' },
+    { key: 'vegetarian', label: 'Vegetarian' },
+    { key: 'vegan', label: 'Vegan' },
+    { key: 'kids', label: 'Kids' }
+  ];
+  var WED_DEFAULTS = { servicePct: 20, taxPct: 8.5, barPerAdult: 36, totalBudget: 45000, contractedTotal: 43675, paidToDate: 16285, catererContract: 12400, buffer: 550 };
+
+  function round2(n){ return Math.round((n + Number.EPSILON) * 100) / 100; }
+
+  function calcWedding(p) {
+    p = p || {};
+    var invited = Math.min(1000, Math.max(0, p.invited === undefined ? 110 : (Number(p.invited) || 0)));
+    var noReply = Math.min(1000, Math.max(0, p.noReply === undefined ? 12 : (Number(p.noReply) || 0)));
+    var servicePct = Math.min(50, Math.max(0, p.servicePct === undefined ? WED_DEFAULTS.servicePct : (Number(p.servicePct) || 0)));
+    var taxPct = Math.min(30, Math.max(0, p.taxPct === undefined ? WED_DEFAULTS.taxPct : (Number(p.taxPct) || 0)));
+    var barPerAdult = Math.min(500, Math.max(0, p.barPerAdult === undefined ? WED_DEFAULTS.barPerAdult : (Number(p.barPerAdult) || 0)));
+    var totalBudget = Math.min(1000000, Math.max(0, p.totalBudget === undefined ? WED_DEFAULTS.totalBudget : (Number(p.totalBudget) || 0)));
+    var contractedTotal = Math.min(1000000, Math.max(0, p.contractedTotal === undefined ? WED_DEFAULTS.contractedTotal : (Number(p.contractedTotal) || 0)));
+    var paidToDate = Math.min(1000000, Math.max(0, p.paidToDate === undefined ? WED_DEFAULTS.paidToDate : (Number(p.paidToDate) || 0)));
+    var catererContract = Math.min(1000000, Math.max(0, p.catererContract === undefined ? WED_DEFAULTS.catererContract : (Number(p.catererContract) || 0)));
+    var buffer = Math.min(100000, Math.max(0, p.buffer === undefined ? WED_DEFAULTS.buffer : (Number(p.buffer) || 0)));
+
+    var factor = 1 + servicePct / 100 + taxPct / 100;
+    var defaultPrices = { beef: 92, chicken: 78, fish: 86, vegetarian: 66, vegan: 62, kids: 36 };
+    var mealRows = [];
+    var attending = 0;
+    var plateSubtotal = 0;
+    var catering = 0;
+    var kids = 0;
+    for (var i = 0; i < WED_MEALS.length; i++) {
+      var key = WED_MEALS[i].key;
+      var label = WED_MEALS[i].label;
+      var count = Math.min(1000, Math.max(0, Math.round(Number(p['count_' + key]) || 0)));
+      var price = Math.min(1000, Math.max(0, p['price_' + key] === undefined ? defaultPrices[key] : (Number(p['price_' + key]) || 0)));
+      var perPlate = round2(price * factor);
+      var line = round2(perPlate * count);
+      mealRows.push({ key: key, label: label, count: count, price: price, perPlate: perPlate, line: line });
+      attending += count;
+      plateSubtotal += count * price;
+      catering += line;
+      if (key === 'kids') { kids = count; }
+    }
+    plateSubtotal = round2(plateSubtotal);
+    catering = round2(catering);
+    var adults = Math.max(0, attending - kids);
+    var barPlugin = round2(barPerAdult * factor);
+    var barTotal = round2(barPlugin * adults);
+    var totalCatering = round2(catering + barTotal);
+    var costPerGuest = attending > 0 ? totalCatering / attending : 0;
+    var costPerGuestR = round2(costPerGuest);
+    var forecastHeadcount = attending + Math.round(noReply);
+    var forecastTotal = round2(totalCatering + noReply * costPerGuest);
+    var declined = Math.max(0, Math.round(invited) - attending - Math.round(noReply));
+    var attendingPct = invited > 0 ? attending / invited : 0;
+    var avgPlate = attending > 0 ? plateSubtotal / attending : 0;
+    var avgPerGuest = round2(costPerGuest);
+    var barPerGuest = attending > 0 ? barTotal / attending : 0;
+    var vsContract = round2(totalCatering - catererContract);
+    var cateringShare = totalBudget > 0 ? totalCatering / totalBudget : 0;
+    var remaining = round2(totalBudget - contractedTotal);
+    var pctCommitted = totalBudget > 0 ? contractedTotal / totalBudget : 0;
+    var balanceDue = round2(contractedTotal - paidToDate);
+    var bufferLeft = Math.min(buffer, Math.max(0, remaining));
+    var budgetVerdict = contractedTotal > totalBudget ? 'OVER BUDGET' : (pctCommitted >= 0.95 ? 'Tight - little room left' : 'On track');
+
+    return {
+      invited: invited, noReply: noReply, servicePct: servicePct, taxPct: taxPct, barPerAdult: barPerAdult,
+      totalBudget: totalBudget, contractedTotal: contractedTotal, paidToDate: paidToDate,
+      catererContract: catererContract, buffer: buffer, factor: factor, mealRows: mealRows,
+      attending: attending, declined: declined, attendingPct: attendingPct, kids: kids, adults: adults,
+      plateSubtotal: plateSubtotal, avgPlate: avgPlate, catering: catering, barPlugin: barPlugin,
+      barTotal: barTotal, totalCatering: totalCatering, costPerGuest: costPerGuest,
+      costPerGuestR: costPerGuestR, forecastHeadcount: forecastHeadcount, forecastTotal: forecastTotal,
+      avgPerGuest: avgPerGuest, barPerGuest: barPerGuest, vsContract: vsContract,
+      cateringShare: cateringShare, remaining: remaining, pctCommitted: pctCommitted,
+      balanceDue: balanceDue, bufferLeft: bufferLeft, budgetVerdict: budgetVerdict
+    };
+  }
+  /* ==CALC-END== */
+
+  function read() {
+    return {
+      invited: $('invited').value, noReply: $('noReply').value,
+      count_beef: $('countBeef').value, count_chicken: $('countChicken').value, count_fish: $('countFish').value,
+      count_vegetarian: $('countVegetarian').value, count_vegan: $('countVegan').value, count_kids: $('countKids').value,
+      price_beef: $('priceBeef').value, price_chicken: $('priceChicken').value, price_fish: $('priceFish').value,
+      price_vegetarian: $('priceVegetarian').value, price_vegan: $('priceVegan').value, price_kids: $('priceKids').value,
+      servicePct: $('servicePct').value, taxPct: $('taxPct').value, barPerAdult: $('barPerAdult').value,
+      totalBudget: $('totalBudget').value, contractedTotal: $('contractedTotal').value, paidToDate: $('paidToDate').value,
+      catererContract: $('catererContract').value, buffer: $('buffer').value
+    };
+  }
+
+  function render() {
+    var p = read();
+    var r = calcWedding(p);
+
+    $('costPerGuest').textContent = r.attending > 0 ? usd2(r.costPerGuestR) : '—';
+    $('guestNote').textContent = usd2(r.totalCatering) + ' total catering & bar ÷ ' + r.attending + ' attending guests — ' + (r.invited > 0 ? pctStr(r.attendingPct, 1) : '—') + ' of ' + trimNum(r.invited) + ' invited · ' + trimNum(r.noReply) + ' no reply.';
+    $('statusPill').textContent = r.budgetVerdict;
+
+    $('rInvited').textContent = trimNum(r.invited);
+    $('dAttending').textContent = '6 meal counts added up';
+    $('rAttending').textContent = trimNum(r.attending);
+    $('dDeclined').textContent = 'invited − attending − no reply';
+    $('rDeclined').textContent = trimNum(r.declined);
+    $('rNoReply').textContent = trimNum(r.noReply);
+    $('rAttendingPct').textContent = r.invited > 0 ? pctStr(r.attendingPct, 1) : '—';
+    $('dPlateSubtotal').textContent = r.attending + ' plates · average ' + usd2(r.avgPlate);
+    $('rPlateSubtotal').textContent = usd2(r.plateSubtotal);
+    $('dCatering').textContent = '× ' + r.factor.toFixed(3) + ' on every plate';
+    $('rCatering').textContent = usd2(r.catering);
+    $('dAdults').textContent = r.adults + ' adults (' + r.attending + ' attending − ' + r.kids + ' kids)';
+    $('rAdults').textContent = trimNum(r.adults);
+    $('dBarPerAdult').textContent = usd2(r.barPerAdult) + ' × ' + r.factor.toFixed(3);
+    $('rBarPerAdult').textContent = usd2(r.barPlugin);
+    $('dBarTotal').textContent = r.adults + ' adults × ' + usd2(r.barPlugin);
+    $('rBarTotal').textContent = usd2(r.barTotal);
+    $('rTotalCatering').textContent = usd2(r.totalCatering);
+    $('rCostPerGuest').textContent = r.attending > 0 ? usd2(r.costPerGuestR) : '—';
+    $('dForecast').textContent = r.forecastHeadcount + ' guests × ' + usd2(r.costPerGuestR);
+    $('rForecast').textContent = usd2(r.forecastTotal);
+    $('dContract').textContent = 'contract ' + usd2(r.catererContract);
+    $('rVsContract').textContent = signed(r.vsContract);
+    $('rVsContract').className = r.vsContract > 0 ? 'neg' : 'pos';
+
+    $('rBudget').textContent = usd2(r.totalBudget);
+    $('rContracted').textContent = usd2(r.contractedTotal);
+    $('dCommitted').textContent = (r.totalBudget > 0 ? pctStr(r.pctCommitted, 1) : '—') + ' of budget committed';
+    $('rRemaining').textContent = usd2(r.remaining);
+    $('rRemaining').className = r.remaining >= 0 ? 'pos' : 'neg';
+    $('rPaid').textContent = usd2(r.paidToDate);
+    $('rBalance').textContent = usd2(r.balanceDue);
+    $('dBuffer').textContent = 'buffer allocated ' + usd2(r.buffer);
+    $('rBufferLeft').textContent = usd2(r.bufferLeft);
+    $('rShare').textContent = r.totalBudget > 0 ? pctStr(r.cateringShare, 1) : '—';
+
+    var v = $('verdict');
+    if (r.budgetVerdict === 'OVER BUDGET') {
+      v.className = 'verdict bad';
+      v.textContent = 'OVER BUDGET — ' + usd2(r.contractedTotal) + ' of signed contracts is over the ' + usd2(r.totalBudget) + ' budget by ' + usd2(Math.abs(r.remaining)) + '. Catering estimate ' + usd2(r.totalCatering) + ' vs the ' + usd2(r.catererContract) + ' contract (' + signed(r.vsContract) + ').';
+    } else if (r.budgetVerdict === 'Tight - little room left') {
+      v.className = 'verdict warn';
+      v.textContent = 'Tight - little room left — ' + usd2(r.contractedTotal) + ' of signed contracts is ' + (r.totalBudget > 0 ? pctStr(r.pctCommitted, 1) : '—') + ' of the ' + usd2(r.totalBudget) + ' budget, leaving ' + usd2(r.remaining) + '. Catering estimate ' + usd2(r.totalCatering) + ' vs the ' + usd2(r.catererContract) + ' contract (' + signed(r.vsContract) + ').';
+    } else {
+      v.className = 'verdict ok';
+      v.textContent = 'On track — ' + usd2(r.contractedTotal) + ' of signed contracts is ' + (r.totalBudget > 0 ? pctStr(r.pctCommitted, 1) : '—') + ' of the ' + usd2(r.totalBudget) + ' budget, leaving ' + usd2(r.remaining) + '. Catering estimate ' + usd2(r.totalCatering) + ' vs the ' + usd2(r.catererContract) + ' contract (' + signed(r.vsContract) + ').';
+    }
+  }
+
+  ['invited','noReply','countBeef','countChicken','countFish','countVegetarian','countVegan','countKids','priceBeef','priceChicken','priceFish','priceVegetarian','priceVegan','priceKids','servicePct','taxPct','barPerAdult','totalBudget','contractedTotal','paidToDate','catererContract','buffer'].forEach(function(id){
+    $(id).addEventListener('input', render);
+    $(id).addEventListener('change', render);
+  });
+  render();
+})();
+</script>
+</body>
+</html>
