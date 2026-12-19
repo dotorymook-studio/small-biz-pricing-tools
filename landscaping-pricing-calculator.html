@@ -501,10 +501,10 @@ Monthly gross margin = MRR − monthly labor cost</pre>
     var n = $('mrrNote');
     if (!r.recurring) {
       n.className = 'verdict neutral';
-      n.textContent = 'One-time job: choose Weekly, Biweekly, Every 4 weeks or Monthly to see the contract's MRR.';
+      n.textContent = 'One-time job: choose Weekly, Biweekly, Every 4 weeks or Monthly to see the contract’s MRR.';
     } else if (r.mrr <= 0) {
       n.className = 'verdict neutral';
-      n.textContent = 'Enter a price to see the recurring contract's MRR.';
+      n.textContent = 'Enter a price to see the recurring contract’s MRR.';
     } else {
       n.className = 'verdict ok';
       n.textContent = r.frequency + ' at ' + usd2(r.price) + ' a visit = ' + usd2(r.mrr) + ' MRR (' + usd2(r.annualRunRate) + ' a year) · ' + r.monthlyCrewHours.toFixed(2) + ' crew h · ' + usd2(r.monthlyLabor) + ' labor · ' + usd2(r.monthlyGrossMargin) + ' gross margin (' + pctStr(r.grossMarginPct, 1) + ').';
