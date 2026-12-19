@@ -175,6 +175,18 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://dotorymook-studio.github.io/small-biz-pricing-tools/house-flipping-deal-calculator.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://dotorymook-studio.github.io/small-biz-pricing-tools/wedding-budget-calculator.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://dotorymook-studio.github.io/small-biz-pricing-tools/guides/</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
@@ -339,6 +351,18 @@
   <url>
     <loc>https://dotorymook-studio.github.io/small-biz-pricing-tools/guides/pool-service-route-pricing-guide.html</loc>
     <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dotorymook-studio.github.io/small-biz-pricing-tools/guides/house-flipping-deal-analyzer-guide.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dotorymook-studio.github.io/small-biz-pricing-tools/guides/wedding-budget-catering-cost-guide.html</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
