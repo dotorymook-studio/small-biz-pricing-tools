@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pet Sitting &amp; Dog Walking Pricing Calculator (Free)</title>
+<meta name="description" content="Free pet sitting and dog walking pricing calculator: service, extra pets, holiday surcharge, round-trip miles at $0.70, sitter share and supplies give fee, costs and net profit.">
+<link rel="canonical" href="https://dotorymook-studio.github.io/small-biz-pricing-tools/pet-sitting-pricing-calculator.html">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#1B3A5C">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Small Biz Pricing Tools">
+<meta property="og:title" content="Pet Sitting &amp; Dog Walking Pricing Calculator (Free)">
+<meta property="og:description" content="8 services × pets, holiday surcharge, round-trip miles at $0.70, contract sitter share and supplies % → service fee, costs, net profit, margin and profit per hour.">
+<meta property="og:url" content="https://dotorymook-studio.github.io/small-biz-pricing-tools/pet-sitting-pricing-calculator.html">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://dotorymook-studio.github.io/small-biz-pricing-tools/og_image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Pet Sitting &amp; Dog Walking Pricing Calculator (Free)">
+<meta name="twitter:description" content="Drop-in visit, dog walk, overnight, boarding, cat sitting, pet taxi, puppy visit: base + extra pet fee + holiday surcharge, supplies 3%, mileage $0.70/mi and contract sitter share → fee, net profit and margin. Free, no sign-up.">
+<meta name="twitter:image" content="https://dotorymook-studio.github.io/small-biz-pricing-tools/og_image.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231B3A5C'/%3E%3Ctext x='32' y='45' font-size='38' font-family='Arial,sans-serif' font-weight='700' text-anchor='middle' fill='%23fff'%3E%24%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareApplication", "@id": "https://dotorymook-studio.github.io/small-biz-pricing-tools/pet-sitting-pricing-calculator.html#app", "name": "Pet Sitting & Dog Walking Pricing Calculator", "url": "https://dotorymook-studio.github.io/small-biz-pricing-tools/pet-sitting-pricing-calculator.html", "description": "Free pet sitting and dog walking pricing calculator. Pick one of 8 services (drop-in visit, 30 or 60 minute dog walk, overnight sitting, boarding per night, cat sitting, pet taxi, puppy / medication visit), set the number of pets and holiday Y/N, round-trip miles at $0.70, contract sitter share (0% you / 60% contract) and supplies % to get the service fee, extra pet fee, holiday surcharge, sitter pay, supplies, mileage cost, total cost, net profit, margin and profit per hour.", "applicationCategory": "BusinessApplication", "applicationSubCategory": "Pricing Calculator", "operatingSystem": "Web browser (desktop and mobile)", "browserRequirements": "Requires JavaScript", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "featureList": ["8-service rate card: Drop-in Visit, Dog Walk 30 min and 60 min, Overnight Sitting, Boarding per night, Cat Sitting, Pet Taxi / Vet Visit, Puppy / Medication Visit", "Service fee = base price + extra pet fee × (pets − 1) + holiday surcharge (holiday %)", "Holiday Y/N with the service's own holiday % (20–30%)", "Round-trip miles × $0.70/mile; supplies % of service fee (3%)", "Contract sitter share % of service fee (0% you / 60% contract sitter)", "Net profit, margin, profit per hour and the contract sitter comparison"], "inLanguage": "en-US", "publisher": {"@type": "Organization", "name": "LedgerKitDesign", "url": "https://ledgerkitdesign.gumroad.com"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I price a dog walk or pet sitting visit?", "acceptedAnswer": {"@type": "Answer", "text": "Service fee = base price for the first pet + extra pet fee × (pets − 1) + holiday surcharge. On the default A24 BOOKINGS row BK-2010 — Dog Walk - 30 min, 2 dogs, Holiday Y, 10-mile round trip: $20.00 base + $5.00 extra dog + $5.00 holiday surcharge (20% of $25.00) = $30.00 service fee. Supplies 3% = $0.90 and mileage 10 mi × $0.70 = $7.00 → net profit $22.10 (73.7%). The BOOKINGS tab shows the same $30.00 fee and $22.10 net."}}, {"@type": "Question", "name": "How much should I charge for a second dog?", "acceptedAnswer": {"@type": "Answer", "text": "Charge the service's extra pet fee for each pet after the first. Dog Walk - 30 min is $20.00 for the first dog and $5.00 for each extra dog: 2 dogs = $25.00 before holiday; 3 dogs = $30.00; 4 dogs = $35.00. With the 20% holiday surcharge the $25.00 becomes $30.00 (2 dogs), $36.00 (3 dogs) and $42.00 (4 dogs); after $0.90–$1.26 supplies and $7.00 mileage the 2-dog visit nets $22.10 (73.7%)."}}, {"@type": "Question", "name": "Should I charge a holiday surcharge for pet sitting and dog walking?", "acceptedAnswer": {"@type": "Answer", "text": "Yes — holidays are the busiest days and cost you family time. Each service carries its own holiday %: 20% for dog walks, 25% for drop-in visits and cat sitting, 30% for overnight sitting and boarding. On the 30-minute walk, 2 dogs, no holiday is $25.00; with Holiday Y the 20% surcharge on ($20.00 + $5.00) adds $5.00 → $30.00. The Finance OS SETUP default for a service with no % entered is 25%."}}, {"@type": "Question", "name": "How do I calculate mileage for pet sitting and dog walking?", "acceptedAnswer": {"@type": "Answer", "text": "Mileage cost = round-trip miles × $0.70 (the A24 SETUP rate). On BK-2010 the Oakwood area is 10 miles round trip = $7.00. 5 miles = $3.50 (net $25.60); 20 miles = $14.00 (net $15.10); 30 miles = $21.00 (net $8.10). If your area is rural, price the drive into the visit or add a travel fee — at 30 miles the visit keeps only 27.0% of the fee."}}, {"@type": "Question", "name": "What should I pay a contract sitter?", "acceptedAnswer": {"@type": "Answer", "text": "The Finance OS SETUP default is 60% of the service fee to a contract sitter. On the $30.00 walk that is $18.00, and after $0.90 supplies and $7.00 mileage you keep $4.10 (13.7%). At a 50% share the sitter gets $15.00 and you keep $7.10 (23.7%); at 40%, $12.00 → $10.10 (33.7%). The same visit done yourself (Me) nets $22.10 (73.7%). If contract work leaves under about 20% margin, raise the price or do the visit yourself."}}, {"@type": "Question", "name": "What percentage of a pet sitting business should go to supplies?", "acceptedAnswer": {"@type": "Answer", "text": "The A24 SETUP default is 3% of the service fee: $0.90 on a $30.00 visit. At 5% it is $1.50 (net $21.50) and at 8% it is $2.40 (net $20.60). Supplies covers poop bags, treats, wipes and towels — the per-booking items; insurance, bonding, software and marketing are overhead logged in EXPENSES."}}, {"@type": "Question", "name": "Is this pet sitting and dog walking pricing calculator free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, it is free and there is no sign-up. Everything runs in your browser; nothing you type is sent anywhere or stored on a server. It is a planning estimate — check your own rates and local rules."}}]}]}
+</script>
+</head>
+<body>
+<header class="site">
+  <div class="hwrap">
+    <a class="brand" href="./">Small Biz Pricing Tools</a>
+    <span class="byline">by LedgerKitDesign</span>
+    <nav aria-label="Calculators">
+      <a href="./">All calculators</a>
+      <a href="cleaning-pricing-calculator.html">Cleaning</a>
+      <a href="commercial-cleaning-contract-calculator.html">Commercial cleaning</a>
+      <a href="pet-grooming-pricing-calculator.html">Pet grooming</a>
+      <a href="mobile-beauty-pricing-calculator.html">Mobile beauty</a>
+      <a href="handyman-estimate-calculator.html">Handyman</a>
+      <a href="airbnb-profit-calculator.html">Airbnb</a>
+      <a href="airbnb-str-profit-calculator.html">STR payout</a>
+      <a href="lawn-care-pricing-calculator.html">Lawn care</a>
+      <a href="landscaping-pricing-calculator.html">Landscaping</a>
+      <a href="mobile-detailing-pricing-calculator.html">Detailing</a>
+      <a href="auto-detailing-pricing-calculator.html">Auto detailing</a>
+      <a href="painting-estimate-calculator.html">Painting</a>
+      <a href="painting-bid-calculator.html">Painting bid</a>
+      <a href="wedding-planner-pricing-calculator.html">Wedding</a>
+      <a href="photographer-pricing-calculator.html">Photography</a>
+      <a href="bakery-pricing-calculator.html">Bakery</a>
+      <a href="fitness-coach-pricing-calculator.html">Fitness</a>
+      <a href="quarterly-tax-calculator.html">Quarterly tax</a>
+      <a href="realtor-commission-tax-calculator.html">Realtor commission</a>
+      <a href="invoice-estimate-generator.html">Invoice</a>
+      <a href="hvac-pricing-calculator.html">HVAC</a>
+      <a href="roofing-bid-calculator.html">Roofing</a>
+      <a href="plumbing-pricing-calculator.html">Plumbing</a>
+      <a href="electrical-bid-calculator.html">Electrical</a>
+      <a href="food-truck-pricing-calculator.html">Food truck</a>
+      <a href="pet-sitting-pricing-calculator.html" aria-current="page">Pet sitting</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <p class="crumb"><a href="./">← All free calculators</a></p>
+  <div class="kicker">Pet sitting &amp; dog walking · Free pricing calculator</div>
+  <h1>Pet Sitting &amp; Dog Walking Pricing Calculator</h1>
+  <p class="lead">Price a visit, walk, overnight or boarding night from your own rate card: pick one of 8 services, the number of pets and holiday Y/N, add round-trip miles at $0.70, the contract sitter share (0% you / 60% contract) and supplies % to see the service fee, extra pet fee, holiday surcharge, sitter pay, supplies, mileage cost, net profit, margin and profit per hour. No sign-up; everything runs in your browser.</p>
+
+  <div class="calc-grid">
+    <section class="card" aria-labelledby="inputs-h">
+      <h2 id="inputs-h">This booking</h2>
+      <fieldset>
+        <legend>Service &amp; pets</legend>
+        <div class="grid2">
+          <div class="field">
+            <label for="service">Service (8 services)</label>
+            <select id="service">
+              <option value="Drop-in Visit (30 min)">S-01 Drop-in Visit (30 min) — $22.00 base · +$6.00 extra pet · 25% holiday · 0.5 h</option>
+              <option value="Dog Walk - 30 min" selected>S-02 Dog Walk - 30 min — $20.00 base · +$5.00 extra pet · 20% holiday · 0.5 h</option>
+              <option value="Dog Walk - 60 min">S-03 Dog Walk - 60 min — $32.00 base · +$8.00 extra pet · 20% holiday · 1.0 h</option>
+              <option value="Overnight Sitting (12 h)">S-04 Overnight Sitting (12 h) — $85.00 base · +$15.00 extra pet · 30% holiday · 12.0 h</option>
+              <option value="Boarding - Per Night">S-05 Boarding - Per Night — $55.00 base · +$12.00 extra pet · 30% holiday · 24.0 h</option>
+              <option value="Cat Sitting Drop-in (30 min)">S-06 Cat Sitting Drop-in (30 min) — $20.00 base · +$4.00 extra pet · 25% holiday · 0.5 h</option>
+              <option value="Pet Taxi / Vet Visit">S-07 Pet Taxi / Vet Visit — $35.00 base · +$5.00 extra pet · 25% holiday · 1.0 h</option>
+              <option value="Puppy / Medication Visit (30 min)">S-08 Puppy / Medication Visit (30 min) — $26.00 base · +$6.00 extra pet · 25% holiday · 0.5 h</option>
+            </select>
+            <div class="hint">Picking a service fills in its base price, extra pet fee, holiday % and hours per booking from the A24 SERVICES tab. Every field stays editable.</div>
+          </div>
+          <div class="field">
+            <label for="pets">Number of pets</label>
+            <input id="pets" type="number" inputmode="numeric" value="2" min="1" step="1">
+            <div class="hint">Each pet after the first adds the extra pet fee. BK-2010 has 2 dogs.</div>
+          </div>
+          <div class="field">
+            <label for="holiday">Holiday? (Y/N)</label>
+            <select id="holiday">
+              <option value="Y" selected>Y — add the holiday surcharge</option>
+              <option value="N">N — regular day, no surcharge</option>
+            </select>
+            <div class="hint">Holiday surcharge = (base price + extra pets) × holiday %. BK-2010 is Holiday Y.</div>
+          </div>
+          <div class="field">
+            <label for="holidayPct">Holiday surcharge %</label>
+            <input id="holidayPct" type="number" inputmode="decimal" value="20" min="0" max="200" step="1">
+            <div class="hint">Auto-filled from the service — Dog Walk is 20%, drop-ins 25%, overnight and boarding 30%. The Finance OS SETUP default is 25% for a service with no %.</div>
+          </div>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Rates &amp; costs</legend>
+        <div class="grid2">
+          <div class="field">
+            <label for="basePrice">Base price — first pet ($)</label>
+            <input id="basePrice" type="number" inputmode="decimal" value="20" min="0" step="1">
+            <div class="hint">The service price for one pet — $20.00 for Dog Walk - 30 min (S-02).</div>
+          </div>
+          <div class="field">
+            <label for="extraPetFee">Extra pet fee (each pet after the first) ($)</label>
+            <input id="extraPetFee" type="number" inputmode="decimal" value="5" min="0" step="1">
+            <div class="hint">$5.00 for each extra dog on the 30-minute walk; the 60-minute walk adds $8.00.</div>
+          </div>
+          <div class="field">
+            <label for="miles">Round-trip miles</label>
+            <input id="miles" type="number" inputmode="decimal" value="10" min="0" step="1">
+            <div class="hint">There and back for this visit — the Oakwood area is 10 miles round trip.</div>
+          </div>
+          <div class="field">
+            <label for="mileageRate">Mileage rate ($ / mile)</label>
+            <input id="mileageRate" type="number" inputmode="decimal" value="0.70" min="0" max="10" step="0.01">
+            <div class="hint">The Finance OS SETUP mileage rate is $0.70 per mile.</div>
+          </div>
+          <div class="field">
+            <label for="suppliesPct">Supplies % of service fee</label>
+            <input id="suppliesPct" type="number" inputmode="decimal" value="3" min="0" max="100" step="0.5">
+            <div class="hint">Per-booking supplies (treats, bags, wipes, towels) — 3% in the SETUP tab ($0.90 on $30.00).</div>
+          </div>
+          <div class="field">
+            <label for="hours">Hours per booking</label>
+            <input id="hours" type="number" inputmode="decimal" value="0.5" min="0" step="0.25">
+            <div class="hint">Used for profit per hour — Dog Walk - 30 min is 0.5 h; overnight 12 h; boarding 24 h.</div>
+          </div>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Who does the visit?</legend>
+        <div class="grid2">
+          <div class="field">
+            <label for="sitter">Sitter</label>
+            <select id="sitter">
+              <option value="me" selected>Me — 0% sitter share</option>
+              <option value="contract">Contract sitter — share below</option>
+            </select>
+            <div class="hint">Choose Me if you do the visit yourself; Contract sitter to pay them their share of the service fee.</div>
+          </div>
+          <div class="field">
+            <label for="sitterSharePct">Contract sitter share %</label>
+            <input id="sitterSharePct" type="number" inputmode="decimal" value="60" min="0" max="100" step="1">
+            <div class="hint">What the contract sitter keeps from the service fee — 60% in the Finance OS SETUP tab (used only when Sitter is Contract sitter).</div>
+          </div>
+        </div>
+      </fieldset>
+    </section>
+
+    <section class="card result" aria-labelledby="result-h">
+      <div class="result-head">
+        <div>
+          <div class="kicker" id="result-h">Service fee</div>
+          <div class="big" id="serviceFee" aria-live="polite">$30.00</div>
+          <p class="sub" id="feeNote">$20.00 base + $5.00 extra dog + $5.00 holiday surcharge (20% of $25.00) — 2 dogs, Holiday Y.</p>
+        </div>
+        <span class="pill" id="netPill">$22.10 net · 73.7%</span>
+      </div>
+      <table class="breakdown">
+        <caption>Service fee breakdown</caption>
+        <tbody>
+          <tr><td>Service <span class="det" id="dService">S-02 · Dog Walk - 30 min</span></td><td id="rHours">0.5 h</td></tr>
+          <tr><td>Base price (first pet)</td><td id="rBase">$20.00</td></tr>
+          <tr><td>Extra pets <span class="det" id="dExtra">1 extra × $5.00</span></td><td id="rExtra">$5.00</td></tr>
+          <tr><td>Holiday surcharge <span class="det" id="dHoliday">20% of $25.00</span></td><td id="rHoliday">$5.00</td></tr>
+          <tr class="sum"><td>Service fee</td><td id="rFee">$30.00</td></tr>
+        </tbody>
+      </table>
+      <p class="note" id="feeFormulaNote">Service fee = base price + extra pet fee × (pets − 1) + holiday surcharge. Holiday surcharge = (base + extra pets) × holiday % when Holiday = Y.</p>
+      <div class="check">
+        <div class="kicker" id="cost-h">What this booking costs and keeps</div>
+        <table class="breakdown">
+          <caption>Costs and net profit</caption>
+          <tbody>
+            <tr><td>Sitter pay <span class="det" id="dSitter">Me — 0% share</span></td><td id="rSitterPay">$0.00</td></tr>
+            <tr><td>Supplies <span class="det" id="dSupplies">3% of $30.00</span></td><td id="rSupplies">$0.90</td></tr>
+            <tr><td>Mileage <span class="det" id="dMileage">10 mi × $0.70</span></td><td id="rMileage">$7.00</td></tr>
+            <tr class="floor"><td>Total cost</td><td id="rTotalCost">$7.90</td></tr>
+            <tr class="sum"><td>Net profit</td><td id="rNetProfit">$22.10</td></tr>
+            <tr><td>Margin on service fee</td><td id="rMargin">73.7%</td></tr>
+            <tr class="minor"><td>Profit per hour <span class="det" id="dPerHour">0.5 h booking</span></td><td id="rPerHour">$44.20</td></tr>
+            <tr class="minor"><td>If a contract sitter does it <span class="det" id="dContract">60% share = $18.00</span></td><td id="rContractNet">$4.10 (13.7%)</td></tr>
+          </tbody>
+        </table>
+        <div class="verdict ok" id="verdict" aria-live="polite">Nets $22.10 (73.7%) — $30.00 service fee less $0.90 supplies and $7.00 mileage. A contract sitter at 60% leaves $4.10 (13.7%).</div>
+      </div>
+    </section>
+  </div>
+
+  <aside class="cta" aria-labelledby="cta-h">
+    <div class="kicker">Full spreadsheet · Google Sheets &amp; Excel</div>
+    <h2 id="cta-h">Want the full 10-tab Google Sheets &amp; Excel OS (Client Tracker, Invoices &amp; Annual Tax Summary)?</h2>
+    <p>This calculator prices one booking. The <b>Pet Sitting, Dog Walking &amp; Boarding Business OS</b> keeps your clients, rate card, every booking, sitter pay, supplies, mileage, expenses, invoices and months in one file — with the same service fee formula, holiday surcharge, 60% contract sitter share, $0.70/mile mileage and net profit per booking built in.</p>
+    <ul class="ticks">
+      <li>10 linked tabs: START HERE, DASHBOARD, SETUP, CLIENTS, SERVICES, BOOKINGS, EXPENSES, INVOICES, ANNUAL, MILEAGE</li>
+      <li>Works in Google Sheets and Microsoft Excel — no macros, no subscription</li>
+      <li>Instant download: .xlsx + plain-English PDF guide, with example rows filled in</li>
+    </ul>
+    <div class="btnrow">
+      <a class="btn primary" id="cta-gumroad" href="https://ledgerkitdesign.gumroad.com/l/pet-sitting-dog-walking-boarding-business-os/LAUNCH30" target="_blank" rel="noopener">Get it on Gumroad — $12.60</a>
+    </div>
+    <p class="fine"><s>$18</s> <b>$12.60</b> with 30% off code <code>LAUNCH30</code> on Gumroad · Instant digital download.</p>
+  </aside>
+
+  <p class="upsell" id="upsell-bundle"><b>Want the whole library?</b> Get all 12 profession editions in the <a href="https://ledgerkitdesign.gumroad.com/l/complete-small-business-finance-bundle/LAUNCH30" target="_blank" rel="noopener">Complete Small Business Mega Bundle (12 spreadsheets)</a> — <s>$79</s> <b>$55.30</b> with code <code>LAUNCH30</code> (save 63% vs $216 separately).</p>
+
+  <section class="section" aria-labelledby="how-h">
+    <h2 id="how-h">How the pet sitting &amp; dog walking pricing calculator works</h2>
+    <div class="explain">
+      <div><b>1 · Build the service fee</b><span>Extra pets fee = extra pet fee × (pets − 1). Holiday surcharge = (base price + extra pets fee) × holiday % when Holiday = Y (0 when N). Service fee = base price + extra pets fee + holiday surcharge.</span></div>
+      <div><b>2 · What the booking costs you</b><span>Sitter pay = service fee × contract sitter share % when a contract sitter does the visit (0 when Me). Supplies = service fee × supplies % (3%). Mileage = round-trip miles × $0.70. Total cost = sitter pay + supplies + mileage.</span></div>
+      <div><b>3 · What you keep</b><span>Net profit = service fee − total cost. Margin = net profit ÷ service fee. Profit per hour = net profit ÷ hours per booking. The same booking is also priced with a contract sitter at your share %, so you can see the difference before you assign it.</span></div>
+    </div>
+    <pre class="formula">Extra pets fee          = extra pet fee × (pets − 1)
+Holiday surcharge       = (base price + extra pets fee) × holiday %   (when Holiday = Y)
+Service fee             = base price + extra pets fee + holiday surcharge
+Sitter pay              = service fee × contract sitter share %        (when sitter = Contract sitter)
+Supplies                = service fee × supplies %
+Mileage                 = round-trip miles × $0.70
+Total cost              = sitter pay + supplies + mileage
+Net profit              = service fee − total cost
+Margin                  = net profit ÷ service fee
+Profit per hour         = net profit ÷ hours per booking
+Contract sitter check   = service fee − (service fee × share % + supplies + mileage)</pre>
+    <p class="note">Estimates only. Prices, holiday %, mileage rate and local rules vary — use your own numbers. The 8 services are the SERVICES tab of the Pet Sitting, Dog Walking &amp; Boarding Business OS (rows 5-12); the rates ($0.70/mile, 60% contract sitter share, 3% supplies) are the SETUP tab defaults. The default booking reproduces BOOKINGS row BK-2010 (Sofia Martinez, 2027-07-05, Dog Walk - 30 min, 2 dogs, Holiday Y, Me, 10 miles).</p>
+  </section>
+
+  <section class="section" aria-labelledby="rate-h">
+    <h2 id="rate-h">The 8 services — rate card, fees and what one booking keeps</h2>
+    <p>Base prices, extra pet fees and holiday % are the A24 SERVICES tab. The last three columns price a 2-pet holiday booking over a 10-mile round trip, 3% supplies, you as the sitter (Me).</p>
+    <table class="breakdown">
+      <caption>Pet sitting &amp; dog walking rate card — 8 services (2 pets · holiday · 10 mi · supplies 3% · Me)</caption>
+      <tbody>
+        <tr><td><b>Service</b></td><td><b>Hours</b></td><td><b>Base (1st pet)</b></td><td><b>Extra pet</b></td><td><b>Holiday %</b></td><td><b>2 pets</b></td><td><b>Holiday fee</b></td><td><b>Net profit</b></td><td><b>Margin</b></td></tr>
+          <tr><td>S-01 · Drop-in Visit (30 min) <span class="det">Drop-in</span></td><td>0.5 h</td><td>$22.00</td><td>$6.00</td><td>25%</td><td>$28.00</td><td>$35.00</td><td>$26.95</td><td>77.0%</td></tr>
+          <tr><td>S-02 · Dog Walk - 30 min <span class="det">Walk</span></td><td>0.5 h</td><td>$20.00</td><td>$5.00</td><td>20%</td><td>$25.00</td><td>$30.00</td><td>$22.10</td><td>73.7%</td></tr>
+          <tr><td>S-03 · Dog Walk - 60 min <span class="det">Walk</span></td><td>1.0 h</td><td>$32.00</td><td>$8.00</td><td>20%</td><td>$40.00</td><td>$48.00</td><td>$39.56</td><td>82.4%</td></tr>
+          <tr><td>S-04 · Overnight Sitting (12 h) <span class="det">Overnight</span></td><td>12.0 h</td><td>$85.00</td><td>$15.00</td><td>30%</td><td>$100.00</td><td>$130.00</td><td>$119.10</td><td>91.6%</td></tr>
+          <tr><td>S-05 · Boarding - Per Night <span class="det">Boarding</span></td><td>24.0 h</td><td>$55.00</td><td>$12.00</td><td>30%</td><td>$67.00</td><td>$87.10</td><td>$77.49</td><td>89.0%</td></tr>
+          <tr><td>S-06 · Cat Sitting Drop-in (30 min) <span class="det">Drop-in</span></td><td>0.5 h</td><td>$20.00</td><td>$4.00</td><td>25%</td><td>$24.00</td><td>$30.00</td><td>$22.10</td><td>73.7%</td></tr>
+          <tr><td>S-07 · Pet Taxi / Vet Visit <span class="det">Transport</span></td><td>1.0 h</td><td>$35.00</td><td>$5.00</td><td>25%</td><td>$40.00</td><td>$50.00</td><td>$41.50</td><td>83.0%</td></tr>
+          <tr><td>S-08 · Puppy / Medication Visit (30 min) <span class="det">Drop-in</span></td><td>0.5 h</td><td>$26.00</td><td>$6.00</td><td>25%</td><td>$32.00</td><td>$40.00</td><td>$31.80</td><td>79.5%</td></tr>
+      </tbody>
+    </table>
+    <p class="note">Worked example: Dog Walk - 30 min (S-02) for 2 dogs on a holiday — $20.00 base + $5.00 extra dog = $25.00; holiday 20% of $25.00 = $5.00 → $30.00 service fee. Supplies 3% = $0.90; mileage 10 mi × $0.70 = $7.00 → net profit $22.10 (73.7%). If a contract sitter does the visit at a 60% share, sitter pay is $18.00 and you keep $4.10 (13.7%).</p>
+  </section>
+
+  <section class="section" aria-labelledby="pets-h">
+    <h2 id="pets-h">More pets, holiday and distance — what changes the take-home</h2>
+    <p>Same Dog Walk - 30 min, holiday Y (20%), 10-mile round trip, supplies 3%, you as the sitter. Only the number of pets changes:</p>
+    <table class="breakdown">
+      <caption>Same 30-minute walk with 1, 2, 3 or 4 dogs (holiday Y)</caption>
+      <tbody>
+        <tr><td><b>Pets</b></td><td><b>Extra pets fee</b></td><td><b>Holiday surcharge</b></td><td><b>Service fee</b></td><td><b>Supplies</b></td><td><b>Mileage</b></td><td><b>Net profit</b></td><td><b>Margin</b></td></tr>
+          <tr><td>1 pet</td><td>$0.00</td><td>$4.00</td><td>$24.00</td><td>$0.72</td><td>$7.00</td><td>$16.28</td><td>67.8%</td></tr>
+          <tr><td>2 pets</td><td>$5.00</td><td>$5.00</td><td>$30.00</td><td>$0.90</td><td>$7.00</td><td>$22.10</td><td>73.7%</td></tr>
+          <tr><td>3 pets</td><td>$10.00</td><td>$6.00</td><td>$36.00</td><td>$1.08</td><td>$7.00</td><td>$27.92</td><td>77.6%</td></tr>
+          <tr><td>4 pets</td><td>$15.00</td><td>$7.00</td><td>$42.00</td><td>$1.26</td><td>$7.00</td><td>$33.74</td><td>80.3%</td></tr>
+      </tbody>
+    </table>
+    <p>Round-trip miles at $0.70/mile — same 2-dog holiday walk:</p>
+    <table class="breakdown">
+      <caption>Round-trip miles and net profit (2 dogs · holiday · Me)</caption>
+      <tbody>
+        <tr><td><b>Round trip</b></td><td><b>Mileage cost</b></td><td><b>Total cost</b></td><td><b>Net profit</b></td><td><b>Margin</b></td></tr>
+          <tr><td>0 mi</td><td>$0.00</td><td>$0.90</td><td>$29.10</td><td>97.0%</td></tr>
+          <tr><td>5 mi</td><td>$3.50</td><td>$4.40</td><td>$25.60</td><td>85.3%</td></tr>
+          <tr><td>10 mi</td><td>$7.00</td><td>$7.90</td><td>$22.10</td><td>73.7%</td></tr>
+          <tr><td>20 mi</td><td>$14.00</td><td>$14.90</td><td>$15.10</td><td>50.3%</td></tr>
+          <tr><td>30 mi</td><td>$21.00</td><td>$21.90</td><td>$8.10</td><td>27.0%</td></tr>
+      </tbody>
+    </table>
+    <p>Contract sitter share % — same $30.00 2-dog holiday walk, 10-mile round trip, supplies 3%:</p>
+    <table class="breakdown">
+      <caption>Contract sitter share and what you keep</caption>
+      <tbody>
+        <tr><td><b>Share %</b></td><td><b>Sitter pay</b></td><td><b>Total cost</b></td><td><b>Net profit</b></td><td><b>Margin</b></td></tr>
+          <tr><td>0%</td><td>$0.00</td><td>$7.90</td><td>$22.10</td><td>73.7%</td></tr>
+          <tr><td>40%</td><td>$12.00</td><td>$19.90</td><td>$10.10</td><td>33.7%</td></tr>
+          <tr><td>50%</td><td>$15.00</td><td>$22.90</td><td>$7.10</td><td>23.7%</td></tr>
+          <tr><td>60%</td><td>$18.00</td><td>$25.90</td><td>$4.10</td><td>13.7%</td></tr>
+          <tr><td>70%</td><td>$21.00</td><td>$28.90</td><td>$1.10</td><td>3.7%</td></tr>
+      </tbody>
+    </table>
+    <p class="note">The A24 SETUP text puts it plainly: if a contract sitter leaves you under about 20% margin, raise that service's price or do the visit yourself. At a 60% share the $30.00 walk leaves $4.10 (13.7%) — the same visit done yourself nets $22.10 (73.7%).</p>
+  </section>
+
+  <section class="section" aria-labelledby="faq-h">
+    <h2 id="faq-h">Pet sitting and dog walking pricing FAQ</h2>
+    <details>
+      <summary>How do I price a dog walk or pet sitting visit?</summary>
+      <p>Service fee = base price for the first pet + extra pet fee × (pets − 1) + holiday surcharge. On the default A24 BOOKINGS row BK-2010 — Dog Walk - 30 min, 2 dogs, Holiday Y, 10-mile round trip: $20.00 base + $5.00 extra dog + $5.00 holiday surcharge (20% of $25.00) = $30.00 service fee. Supplies 3% = $0.90 and mileage 10 mi × $0.70 = $7.00 → net profit $22.10 (73.7%). The BOOKINGS tab shows the same $30.00 fee and $22.10 net.</p>
+    </details>
+    <details>
+      <summary>How much should I charge for a second dog?</summary>
+      <p>Charge the service's extra pet fee for each pet after the first. Dog Walk - 30 min is $20.00 for the first dog and $5.00 for each extra dog: 2 dogs = $25.00 before holiday; 3 dogs = $30.00; 4 dogs = $35.00. With the 20% holiday surcharge the $25.00 becomes $30.00 (2 dogs), $36.00 (3 dogs) and $42.00 (4 dogs); after $0.90–$1.26 supplies and $7.00 mileage the 2-dog visit nets $22.10 (73.7%).</p>
+    </details>
+    <details>
+      <summary>Should I charge a holiday surcharge for pet sitting and dog walking?</summary>
+      <p>Yes — holidays are the busiest days and cost you family time. Each service carries its own holiday %: 20% for dog walks, 25% for drop-in visits and cat sitting, 30% for overnight sitting and boarding. On the 30-minute walk, 2 dogs, no holiday is $25.00; with Holiday Y the 20% surcharge on ($20.00 + $5.00) adds $5.00 → $30.00. The Finance OS SETUP default for a service with no % entered is 25%.</p>
+    </details>
+    <details>
+      <summary>How do I calculate mileage for pet sitting and dog walking?</summary>
+      <p>Mileage cost = round-trip miles × $0.70 (the A24 SETUP rate). On BK-2010 the Oakwood area is 10 miles round trip = $7.00. 5 miles = $3.50 (net $25.60); 20 miles = $14.00 (net $15.10); 30 miles = $21.00 (net $8.10). If your area is rural, price the drive into the visit or add a travel fee — at 30 miles the visit keeps only 27.0% of the fee.</p>
+    </details>
+    <details>
+      <summary>What should I pay a contract sitter?</summary>
+      <p>The Finance OS SETUP default is 60% of the service fee to a contract sitter. On the $30.00 walk that is $18.00, and after $0.90 supplies and $7.00 mileage you keep $4.10 (13.7%). At a 50% share the sitter gets $15.00 and you keep $7.10 (23.7%); at 40%, $12.00 → $10.10 (33.7%). The same visit done yourself (Me) nets $22.10 (73.7%). If contract work leaves under about 20% margin, raise the price or do the visit yourself.</p>
+    </details>
+    <details>
+      <summary>What percentage of a pet sitting business should go to supplies?</summary>
+      <p>The A24 SETUP default is 3% of the service fee: $0.90 on a $30.00 visit. At 5% it is $1.50 (net $21.50) and at 8% it is $2.40 (net $20.60). Supplies covers poop bags, treats, wipes and towels — the per-booking items; insurance, bonding, software and marketing are overhead logged in EXPENSES.</p>
+    </details>
+    <details>
+      <summary>Is this pet sitting and dog walking pricing calculator free?</summary>
+      <p>Yes, it is free and there is no sign-up. Everything runs in your browser; nothing you type is sent anywhere or stored on a server. It is a planning estimate — check your own rates and local rules.</p>
+    </details>
+  </section>
+
+  <section class="section" aria-labelledby="rel-h">
+    <h2 id="rel-h">More free calculators</h2>
+    <div class="related">
+      <a href="food-truck-pricing-calculator.html">Food truck menu &amp; event profit calculator</a>
+      <a href="cleaning-pricing-calculator.html">Cleaning quote calculator</a>
+      <a href="commercial-cleaning-contract-calculator.html">Commercial cleaning contract &amp; MRR calculator</a>
+      <a href="pet-grooming-pricing-calculator.html">Pet grooming pricing calculator</a>
+      <a href="mobile-beauty-pricing-calculator.html">Mobile beauty pricing calculator</a>
+      <a href="handyman-estimate-calculator.html">Handyman estimate calculator</a>
+      <a href="airbnb-profit-calculator.html">Airbnb profit calculator</a>
+      <a href="airbnb-str-profit-calculator.html">Airbnb STR payout &amp; NOI calculator</a>
+      <a href="lawn-care-pricing-calculator.html">Lawn care quote calculator</a>
+      <a href="landscaping-pricing-calculator.html">Landscaping quote &amp; MRR calculator</a>
+      <a href="mobile-detailing-pricing-calculator.html">Mobile detailing pricing calculator</a>
+      <a href="auto-detailing-pricing-calculator.html">Auto detailing &amp; ceramic coating pricing calculator</a>
+      <a href="painting-estimate-calculator.html">Painting estimate calculator</a>
+      <a href="painting-bid-calculator.html">Painting bid &amp; gallon cost calculator</a>
+      <a href="wedding-planner-pricing-calculator.html">Wedding planner fee calculator</a>
+      <a href="photographer-pricing-calculator.html">Photographer pricing calculator</a>
+      <a href="bakery-pricing-calculator.html">Bakery pricing calculator</a>
+      <a href="fitness-coach-pricing-calculator.html">Personal trainer pricing calculator</a>
+      <a href="quarterly-tax-calculator.html">Quarterly tax set-aside calculator</a>
+      <a href="realtor-commission-tax-calculator.html">Real estate commission &amp; tax calculator</a>
+      <a href="invoice-estimate-generator.html">Invoice &amp; estimate generator</a>
+      <a href="hvac-pricing-calculator.html">HVAC job costing calculator</a>
+      <a href="roofing-bid-calculator.html">Roofing bid calculator</a>
+      <a href="plumbing-pricing-calculator.html">Plumbing job costing calculator</a>
+      <a href="electrical-bid-calculator.html">Electrical bid calculator</a>
+      <a href="./">All calculators</a>
+    </div>
+  </section>
+</main>
+<footer class="site">
+  <div class="fwrap">
+    <p><b>Small Biz Pricing Tools</b> by <a href="https://ledgerkitdesign.gumroad.com" target="_blank" rel="noopener">LedgerKitDesign</a> · Free calculators for planning only — estimates, not tax, legal or accounting advice.</p>
+    <p>© 2026 LedgerKitDesign.</p>
+  </div>
+</footer>
+<script>
+(function(){
+  var $ = function(id){ return document.getElementById(id); };
+  var usd = function(n){ return (n < 0 ? '−$' : '$') + Math.round(Math.abs(n)).toLocaleString('en-US'); };
+  var usd2 = function(n){ return (n < 0 ? '−$' : '$') + Math.abs(n).toLocaleString('en-US', {minimumFractionDigits:2, maximumFractionDigits:2}); };
+  var pctStr = function(x, d){ return (x * 100).toFixed(d === undefined ? 1 : d).replace('-', '−') + '%'; };
+  var trimNum = function(n){ return (Math.round(n * 100) / 100).toLocaleString('en-US'); };
+
+  /* ==CALC-START== */
+  var PS_SERVICES = {
+    'Drop-in Visit (30 min)': { code: 'S-01', type: 'Drop-in', hours: 0.50, basePrice: 22.00, extraPetFee: 6.00, holidayPct: 25 },
+    'Dog Walk - 30 min': { code: 'S-02', type: 'Walk', hours: 0.50, basePrice: 20.00, extraPetFee: 5.00, holidayPct: 20 },
+    'Dog Walk - 60 min': { code: 'S-03', type: 'Walk', hours: 1.00, basePrice: 32.00, extraPetFee: 8.00, holidayPct: 20 },
+    'Overnight Sitting (12 h)': { code: 'S-04', type: 'Overnight', hours: 12.00, basePrice: 85.00, extraPetFee: 15.00, holidayPct: 30 },
+    'Boarding - Per Night': { code: 'S-05', type: 'Boarding', hours: 24.00, basePrice: 55.00, extraPetFee: 12.00, holidayPct: 30 },
+    'Cat Sitting Drop-in (30 min)': { code: 'S-06', type: 'Drop-in', hours: 0.50, basePrice: 20.00, extraPetFee: 4.00, holidayPct: 25 },
+    'Pet Taxi / Vet Visit': { code: 'S-07', type: 'Transport', hours: 1.00, basePrice: 35.00, extraPetFee: 5.00, holidayPct: 25 },
+    'Puppy / Medication Visit (30 min)': { code: 'S-08', type: 'Drop-in', hours: 0.50, basePrice: 26.00, extraPetFee: 6.00, holidayPct: 25 }
+  };
+  var PS_RATES = { mileageRate: 0.70, sitterSharePct: 60, suppliesPct: 3.0 };
+
+  function round2(n){ return Math.round((n + Number.EPSILON) * 100) / 100; }
+
+  function psDefaultsFor(serviceName) {
+    var s = PS_SERVICES[serviceName] || PS_SERVICES['Dog Walk - 30 min'];
+    return { basePrice: s.basePrice, extraPetFee: s.extraPetFee, holidayPct: s.holidayPct, hours: s.hours };
+  }
+
+  function calcPetSitting(p) {
+    p = p || {};
+    var serviceName = p.service || 'Dog Walk - 30 min';
+    var svc = PS_SERVICES[serviceName] || PS_SERVICES['Dog Walk - 30 min'];
+    var basePrice = Math.max(0, Number(p.basePrice) || 0);
+    var extraPetFee = Math.max(0, Number(p.extraPetFee) || 0);
+    var pets = Math.max(1, Math.floor(Number(p.pets) || 1));
+    var holiday = (p.holiday === 'N' || p.holiday === 'n' || p.holiday === false) ? 'N' : 'Y';
+    var holidayPct = Math.min(200, Math.max(0, Number(p.holidayPct) || 0));
+    var miles = Math.max(0, Number(p.miles) || 0);
+    var mileageRate = Math.min(10, Math.max(0, p.mileageRate === undefined ? PS_RATES.mileageRate : Number(p.mileageRate) || 0));
+    var sitter = p.sitter === 'contract' ? 'contract' : 'me';
+    var sitterSharePct = Math.min(100, Math.max(0, p.sitterSharePct === undefined ? PS_RATES.sitterSharePct : Number(p.sitterSharePct) || 0));
+    var suppliesPct = Math.min(100, Math.max(0, p.suppliesPct === undefined ? PS_RATES.suppliesPct : Number(p.suppliesPct) || 0));
+    var hours = Math.max(0, p.hours === undefined ? svc.hours : Number(p.hours) || 0);
+
+    var extraPets = Math.max(0, pets - 1);
+    var extraPetFeeTotal = round2(extraPetFee * extraPets);
+    var holidaySurcharge = holiday === 'Y' ? round2((basePrice + extraPetFeeTotal) * holidayPct / 100) : 0;
+    var serviceFee = round2(basePrice + extraPetFeeTotal + holidaySurcharge);
+
+    var sitterPay = sitter === 'contract' ? round2(serviceFee * sitterSharePct / 100) : 0;
+    var supplies = round2(serviceFee * suppliesPct / 100);
+    var mileage = round2(miles * mileageRate);
+    var totalCost = round2(sitterPay + supplies + mileage);
+    var netProfit = round2(serviceFee - totalCost);
+    var margin = serviceFee > 0 ? netProfit / serviceFee : 0;
+    var profitPerHour = hours > 0 ? round2(netProfit / hours) : 0;
+
+    var contractSitterPay = round2(serviceFee * sitterSharePct / 100);
+    var contractTotalCost = round2(contractSitterPay + supplies + mileage);
+    var contractNetProfit = round2(serviceFee - contractTotalCost);
+    var contractMargin = serviceFee > 0 ? contractNetProfit / serviceFee : 0;
+    var belowCost = serviceFee > 0 && netProfit < 0;
+    var thinMargin = !belowCost && serviceFee > 0 && sitter === 'contract' && margin < 0.20;
+
+    return {
+      service: serviceName, serviceCode: svc.code, serviceType: svc.type, hours: hours,
+      basePrice: basePrice, extraPetFee: extraPetFee, pets: pets, extraPets: extraPets,
+      extraPetFeeTotal: extraPetFeeTotal, holiday: holiday, holidayPct: holidayPct,
+      holidaySurcharge: holidaySurcharge, serviceFee: serviceFee,
+      sitter: sitter, sitterSharePct: sitterSharePct, sitterPay: sitterPay,
+      suppliesPct: suppliesPct, supplies: supplies, miles: miles, mileageRate: mileageRate,
+      mileage: mileage, totalCost: totalCost, netProfit: netProfit, margin: margin,
+      profitPerHour: profitPerHour, contractSitterPay: contractSitterPay,
+      contractTotalCost: contractTotalCost, contractNetProfit: contractNetProfit,
+      contractMargin: contractMargin, belowCost: belowCost, thinMargin: thinMargin
+    };
+  }
+  /* ==CALC-END== */
+
+  function read() {
+    return {
+      service: $('service').value, pets: $('pets').value, holiday: $('holiday').value,
+      holidayPct: $('holidayPct').value, basePrice: $('basePrice').value, extraPetFee: $('extraPetFee').value,
+      miles: $('miles').value, mileageRate: $('mileageRate').value, suppliesPct: $('suppliesPct').value,
+      hours: $('hours').value, sitter: $('sitter').value, sitterSharePct: $('sitterSharePct').value
+    };
+  }
+
+  function fillService() {
+    var d = psDefaultsFor($('service').value);
+    $('basePrice').value = d.basePrice;
+    $('extraPetFee').value = d.extraPetFee;
+    $('holidayPct').value = d.holidayPct;
+    $('hours').value = d.hours;
+  }
+
+  function render() {
+    var p = read();
+    var r = calcPetSitting(p);
+
+    $('serviceFee').textContent = usd2(r.serviceFee);
+    $('feeNote').textContent = usd2(r.basePrice) + ' base + ' + usd2(r.extraPetFeeTotal) + ' extra' + (r.extraPets === 1 ? ' pet' : ' pets') + (r.holiday === 'Y' ? ' + ' + usd2(r.holidaySurcharge) + ' holiday surcharge (' + trimNum(r.holidayPct) + '% of ' + usd2(r.basePrice + r.extraPetFeeTotal) + ')' : ' — no holiday surcharge') + ' — ' + r.pets + ' pet' + (r.pets > 1 ? 's' : '') + ', Holiday ' + r.holiday + '.';
+    $('netPill').textContent = r.serviceFee > 0 ? usd2(r.netProfit) + ' net · ' + pctStr(r.margin, 1) : '— net';
+
+    $('dService').textContent = r.serviceCode + ' · ' + r.service;
+    $('rHours').textContent = r.hours.toFixed(1) + ' h';
+    $('rBase').textContent = usd2(r.basePrice);
+    $('dExtra').textContent = r.extraPets + ' extra' + (r.extraPets === 1 ? '' : ' pets') + ' × ' + usd2(r.extraPetFee);
+    $('rExtra').textContent = usd2(r.extraPetFeeTotal);
+    $('dHoliday').textContent = r.holiday === 'Y' ? trimNum(r.holidayPct) + '% of ' + usd2(r.basePrice + r.extraPetFeeTotal) : 'Holiday N — $0';
+    $('rHoliday').textContent = usd2(r.holidaySurcharge);
+    $('rFee').textContent = usd2(r.serviceFee);
+    $('feeFormulaNote').textContent = 'Service fee = ' + usd2(r.basePrice) + ' base + ' + usd2(r.extraPetFeeTotal) + ' extra pets + ' + usd2(r.holidaySurcharge) + ' holiday = ' + usd2(r.serviceFee) + '. Holiday surcharge = (' + usd2(r.basePrice) + ' + ' + usd2(r.extraPetFeeTotal) + ') × ' + trimNum(r.holidayPct) + '% when Holiday = Y.';
+
+    $('dSitter').textContent = r.sitter === 'contract' ? 'Contract sitter — ' + trimNum(r.sitterSharePct) + '% share' : 'Me — 0% share';
+    $('rSitterPay').textContent = usd2(r.sitterPay);
+    $('dSupplies').textContent = trimNum(r.suppliesPct) + '% of ' + usd2(r.serviceFee);
+    $('rSupplies').textContent = usd2(r.supplies);
+    $('dMileage').textContent = trimNum(r.miles) + ' mi × ' + usd2(r.mileageRate);
+    $('rMileage').textContent = usd2(r.mileage);
+    $('rTotalCost').textContent = usd2(r.totalCost);
+    $('rNetProfit').textContent = usd2(r.netProfit);
+    $('rNetProfit').className = r.netProfit >= 0 ? 'pos' : 'neg';
+    $('rMargin').textContent = pctStr(r.margin, 1);
+    $('dPerHour').textContent = r.hours.toFixed(1) + ' h booking';
+    $('rPerHour').textContent = r.hours > 0 ? usd2(r.profitPerHour) : '—';
+    $('dContract').textContent = trimNum(r.sitterSharePct) + '% share = ' + usd2(r.contractSitterPay);
+    $('rContractNet').textContent = usd2(r.contractNetProfit) + ' (' + pctStr(r.contractMargin, 1) + ')';
+
+    var v = $('verdict');
+    if (r.serviceFee <= 0) {
+      v.className = 'verdict neutral';
+      v.textContent = 'Enter a base price for the first pet to see the service fee, costs and net profit.';
+    } else if (r.belowCost) {
+      v.className = 'verdict bad';
+      v.textContent = 'This booking loses money at ' + usd2(r.serviceFee) + ' — costs ' + usd2(r.totalCost) + ', ' + usd2(Math.abs(r.netProfit)) + ' short per visit.';
+    } else if (r.sitter === 'contract' && r.thinMargin) {
+      v.className = 'verdict warn';
+      v.textContent = 'Contract sitter at ' + trimNum(r.sitterSharePct) + '% leaves ' + usd2(r.netProfit) + ' (' + pctStr(r.margin, 1) + ') — under a 20% margin. Raise the price or do the visit yourself: as Me this booking nets ' + usd2(r.serviceFee - r.supplies - r.mileage) + '.';
+    } else if (r.sitter === 'contract') {
+      v.className = 'verdict ok';
+      v.textContent = 'Contract sitter at ' + trimNum(r.sitterSharePct) + '%: ' + usd2(r.sitterPay) + ' sitter pay, ' + usd2(r.supplies) + ' supplies, ' + usd2(r.mileage) + ' mileage → you keep ' + usd2(r.netProfit) + ' (' + pctStr(r.margin, 1) + '). Done yourself (Me) it nets ' + usd2(r.serviceFee - r.supplies - r.mileage) + '.';
+    } else {
+      v.className = 'verdict ok';
+      v.textContent = 'Nets ' + usd2(r.netProfit) + ' (' + pctStr(r.margin, 1) + ') — ' + usd2(r.serviceFee) + ' service fee less ' + usd2(r.supplies) + ' supplies and ' + usd2(r.mileage) + ' mileage' + (r.hours > 0 ? ' (' + usd2(r.profitPerHour) + ' per hour)' : '') + '. A contract sitter at ' + trimNum(r.sitterSharePct) + '% leaves ' + usd2(r.contractNetProfit) + ' (' + pctStr(r.contractMargin, 1) + ').';
+    }
+  }
+
+  $('service').addEventListener('change', function(){ fillService(); render(); });
+  ['pets','holiday','holidayPct','basePrice','extraPetFee','miles','mileageRate','suppliesPct','hours','sitter','sitterSharePct'].forEach(function(id){
+    $(id).addEventListener('input', render);
+    $(id).addEventListener('change', render);
+  });
+  render();
+})();
+</script>
+</body>
+</html>
