@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Painting Contractor Bid &amp; Gallon Cost Calculator (Free)</title>
+<meta name="description" content="Free painting bid calculator: area, coats, paint coverage and price per gallon, primer, supplies, crew hours, sprayer, drive and overhead give gallons, break-even, suggested bid and margin.">
+<link rel="canonical" href="https://dotorymook-studio.github.io/small-biz-pricing-tools/painting-bid-calculator.html">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#1B3A5C">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Small Biz Pricing Tools">
+<meta property="og:title" content="Painting Contractor Bid &amp; Gallon Cost Calculator (Free)">
+<meta property="og:description" content="Turn painted area, coats, paint coverage and price per gallon, primer, supplies, painter and helper hours, sprayer, drive miles and overhead into gallons, direct cost, break-even bid, a suggested bid and margin.">
+<meta property="og:url" content="https://dotorymook-studio.github.io/small-biz-pricing-tools/painting-bid-calculator.html">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://dotorymook-studio.github.io/small-biz-pricing-tools/og_image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Painting Contractor Bid &amp; Gallon Cost Calculator (Free)">
+<meta name="twitter:description" content="How many gallons of paint, what it costs and what to bid: paint and primer gallons by coverage, painter and helper hours, sprayer, drive, overhead, break-even bid, a suggested bid rounded up to $25, profit per crew hour and $/sq ft. Free, no sign-up.">
+<meta name="twitter:image" content="https://dotorymook-studio.github.io/small-biz-pricing-tools/og_image.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231B3A5C'/%3E%3Ctext x='32' y='45' font-size='38' font-family='Arial,sans-serif' font-weight='700' text-anchor='middle' fill='%23fff'%3E%24%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareApplication", "@id": "https://dotorymook-studio.github.io/small-biz-pricing-tools/painting-bid-calculator.html#app", "name": "Painting Contractor Bid & Gallon Cost Calculator", "url": "https://dotorymook-studio.github.io/small-biz-pricing-tools/painting-bid-calculator.html", "description": "Free painting contractor bid calculator. Enter painted area, coats, paint coverage and cost per gallon (10-product paint and primer catalog), primer coats, supplies, painter and helper hours, equipment and sprayer per crew hour, drive miles, overhead, target margin and your bid to get gallons of paint and primer, paint and primer cost, labor, equipment, drive, direct job cost, overhead, break-even bid, suggested bid, profit, margin, profit per crew hour and price per sq ft.", "applicationCategory": "BusinessApplication", "applicationSubCategory": "Bid Calculator", "operatingSystem": "Web browser (desktop and mobile)", "browserRequirements": "Requires JavaScript", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "featureList": ["Gallons = ROUNDUP(area × coats ÷ coverage) for paint and primer", "10-product paint, primer, stain and specialty catalog with coverage and cost per gallon", "Painter labor, helper / prep labor and equipment & sprayer per crew hour", "Drive cost, supplies and consumables → direct job cost", "Overhead % → break-even bid → suggested bid at target margin, rounded up to $25", "Profit, margin, profit per crew hour, price per sq ft and gap vs suggested bid"], "inLanguage": "en-US", "publisher": {"@type": "Organization", "name": "LedgerKitDesign", "url": "https://ledgerkitdesign.gumroad.com"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How many gallons of paint do I need for a paint job?", "acceptedAnswer": {"@type": "Answer", "text": "Gallons of paint = painted area (sq ft) × coats ÷ paint coverage (sq ft per gallon), rounded UP to whole gallons. On the default 3,200 sq ft interior repaint with 2 coats of P-01 (350 sq ft per gallon): 3,200 × 2 ÷ 350 = 18.29, so you need 19 gallons. At $48.00 a gallon that is $912.00 of paint. Primer is worked out the same way: 3,200 sq ft × 1 coat ÷ 400 sq ft per gallon (PR-01) = 8 gallons, or $304.00 at $38.00 a gallon."}}, {"@type": "Question", "name": "How do I calculate a painting bid?", "acceptedAnswer": {"@type": "Answer", "text": "Add up the direct job cost, add overhead, and divide by (1 − target margin). On the default job: paint $912.00 + primer $304.00 + supplies $85.00 + painter labor $2,208.00 (48 h × $46.00) + helper labor $512.00 (16 h × $32.00) + equipment and sprayer $256.00 (64 crew h × $4.00) + drive $16.80 (24 mi × $0.70) = $4,293.80 direct. 15% overhead adds $644.07, so the break-even bid is $4,937.87. At a 30% target margin: $4,937.87 ÷ 0.70 = $7,054.10, rounded up to the next $25 = a suggested bid of $7,075."}}, {"@type": "Question", "name": "Why is my painting margin lower than my target margin?", "acceptedAnswer": {"@type": "Answer", "text": "Because the bid sits below the suggested price. On the default job a $6,900 bid is above the $4,937.87 break-even, so the job makes $1,962.13 — but that is a 28.4% margin, not the 30% target, and $175.00 short of the $7,075 suggested bid. The calculator flags this as Below target margin; use the suggested bid or cut hours, paint cost or overhead until the margin reaches your target."}}, {"@type": "Question", "name": "How much should I charge per square foot for painting?", "acceptedAnswer": {"@type": "Answer", "text": "Price per sq ft at your bid = your bid ÷ painted area. On the default 3,200 sq ft job a $6,900 bid is $2.16 per sq ft ($7,075 suggested = $2.21 per sq ft). Read it against your own numbers rather than a market average: the same square footage is a very different cost in a two-coat interior repaint versus a two-coat elastomeric stucco job, because coverage (sq ft per gallon) and crew hours change the direct cost."}}, {"@type": "Question", "name": "What is profit per crew hour on a paint job?", "acceptedAnswer": {"@type": "Answer", "text": "Profit per crew hour = profit on your bid ÷ (painter hours + helper hours). On the default job the $6,900 bid makes $1,962.13 on 64 crew hours (48 painter + 16 helper) = $30.66 per crew hour. At the $7,075 suggested bid the profit is $2,137.13 on the same 64 crew hours = $33.39 per crew hour. Track it against your own payroll cost per hour to see whether the crew is paying for itself."}}, {"@type": "Question", "name": "How does paint coverage change the price?", "acceptedAnswer": {"@type": "Answer", "text": "Lower coverage means more gallons. Hold the default 3,200 sq ft, 2 coats and $48.00 a gallon and change only the coverage: 400 sq ft per gallon takes 16 gallons ($768.00), 350 takes 19 gallons ($912.00), 300 takes 22 gallons ($1,056.00) and 250 takes 26 gallons ($1,248.00). Each extra gallon adds $48.00 to the direct cost and about $56.50 to the break-even bid after 15% overhead — and the suggested bid moves up with it."}}, {"@type": "Question", "name": "Is this painting bid calculator free, and is my data private?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, it is free and there is no sign-up. Everything runs in your browser; nothing you type is sent anywhere or stored on a server."}}]}]}
+</script>
+</head>
+<body>
+<header class="site">
+  <div class="hwrap">
+    <a class="brand" href="./">Small Biz Pricing Tools</a>
+    <span class="byline">by LedgerKitDesign</span>
+    <nav aria-label="Calculators">
+      <a href="./">All calculators</a>
+      <a href="cleaning-pricing-calculator.html">Cleaning</a>
+      <a href="commercial-cleaning-contract-calculator.html">Commercial cleaning</a>
+      <a href="pet-grooming-pricing-calculator.html">Pet grooming</a>
+      <a href="mobile-beauty-pricing-calculator.html">Mobile beauty</a>
+      <a href="handyman-estimate-calculator.html">Handyman</a>
+      <a href="airbnb-profit-calculator.html">Airbnb</a>
+      <a href="airbnb-str-profit-calculator.html">STR payout</a>
+      <a href="lawn-care-pricing-calculator.html">Lawn care</a>
+      <a href="landscaping-pricing-calculator.html">Landscaping</a>
+      <a href="mobile-detailing-pricing-calculator.html">Detailing</a>
+      <a href="painting-estimate-calculator.html">Painting</a>
+      <a href="painting-bid-calculator.html" aria-current="page">Painting bid</a>
+      <a href="wedding-planner-pricing-calculator.html">Wedding</a>
+      <a href="photographer-pricing-calculator.html">Photography</a>
+      <a href="bakery-pricing-calculator.html">Bakery</a>
+      <a href="fitness-coach-pricing-calculator.html">Fitness</a>
+      <a href="quarterly-tax-calculator.html">Quarterly tax</a>
+      <a href="invoice-estimate-generator.html">Invoice</a>
+      <a href="hvac-pricing-calculator.html">HVAC</a>
+      <a href="roofing-bid-calculator.html">Roofing</a>
+      <a href="plumbing-pricing-calculator.html">Plumbing</a>
+      <a href="electrical-bid-calculator.html">Electrical</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <p class="crumb"><a href="./">← All free calculators</a></p>
+  <div class="kicker">Painting contractor · Free bid &amp; gallon cost calculator</div>
+  <h1>Painting Contractor Bid &amp; Gallon Cost Calculator</h1>
+  <p class="lead">Build a paint bid from the paint itself: painted area × coats ÷ coverage = gallons you need (rounded up), the same for primer, cost per gallon from your own paint catalog, then supplies, painter and helper hours, equipment and sprayer by crew hour and drive miles. See the direct job cost, overhead, break-even bid, a suggested bid at your target margin in $25 steps, profit, margin, profit per crew hour and price per sq ft. No sign-up; everything runs in your browser.</p>
+
+  <div class="calc-grid">
+    <section class="card" aria-labelledby="inputs-h">
+      <h2 id="inputs-h">This paint job</h2>
+      <fieldset>
+        <legend>Area, coats &amp; paint</legend>
+        <div class="grid2">
+          <div class="field">
+            <label for="area">Painted area (sq ft)</label>
+            <input id="area" type="number" inputmode="decimal" value="3200" min="0" step="50">
+            <div class="hint">Wall, ceiling or siding area to be coated — one side of the surface.</div>
+          </div>
+          <div class="field">
+            <label for="coats">Coats</label>
+            <input id="coats" type="number" inputmode="decimal" value="2" min="0" step="1">
+            <div class="hint">Paint coats. Gallons = ROUNDUP(area × coats ÷ coverage).</div>
+          </div>
+          <div class="field">
+            <label for="paintCode">Paint product</label>
+            <select id="paintCode">
+              <option value="P-01" selected>P-01 · Pro Interior Matte Latex — 350 sq ft/gal · $48.00/gal</option>
+              <option value="P-02">P-02 · Ceiling Flat White — 400 sq ft/gal · $34.00/gal</option>
+              <option value="P-03">P-03 · Interior Semi-Gloss Enamel — 375 sq ft/gal · $54.00/gal</option>
+              <option value="P-04">P-04 · Exterior Satin Acrylic — 300 sq ft/gal · $58.00/gal</option>
+              <option value="P-05">P-05 · Exterior Elastomeric — 250 sq ft/gal · $72.00/gal</option>
+              <option value="ST-01">ST-01 · Exterior Solid Stain — 275 sq ft/gal · $46.00/gal</option>
+              <option value="PR-01">PR-01 · Interior Primer-Sealer — 400 sq ft/gal · $38.00/gal</option>
+              <option value="PR-02">PR-02 · Exterior Bonding Primer — 350 sq ft/gal · $44.00/gal</option>
+              <option value="SP-01">SP-01 · Garage Floor Epoxy — 200 sq ft/gal · $96.00/gal</option>
+              <option value="SP-02">SP-02 · Cabinet Alkyd Enamel — 400 sq ft/gal · $68.00/gal</option>
+            </select>
+            <div class="hint">Picking a product fills in its coverage and cost per gallon — both stay editable.</div>
+          </div>
+          <div class="field">
+            <label for="coverage">Paint coverage (sq ft per gallon)</label>
+            <input id="coverage" type="number" inputmode="decimal" value="350" min="1" step="10">
+            <div class="hint">Coverage from the MATERIALS tab. P-01 Pro Interior Matte Latex is 350 sq ft/gallon.</div>
+          </div>
+          <div class="field">
+            <label for="paintPrice">Paint cost per gallon ($)</label>
+            <input id="paintPrice" type="number" inputmode="decimal" value="48" min="0" step="1">
+            <div class="hint">Cost per gallon of the paint you are using.</div>
+          </div>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Primer</legend>
+        <div class="grid2">
+          <div class="field">
+            <label for="primerCode">Primer product</label>
+            <select id="primerCode">
+              <option value="P-01">P-01 · Pro Interior Matte Latex — 350 sq ft/gal · $48.00/gal</option>
+              <option value="P-02">P-02 · Ceiling Flat White — 400 sq ft/gal · $34.00/gal</option>
+              <option value="P-03">P-03 · Interior Semi-Gloss Enamel — 375 sq ft/gal · $54.00/gal</option>
+              <option value="P-04">P-04 · Exterior Satin Acrylic — 300 sq ft/gal · $58.00/gal</option>
+              <option value="P-05">P-05 · Exterior Elastomeric — 250 sq ft/gal · $72.00/gal</option>
+              <option value="ST-01">ST-01 · Exterior Solid Stain — 275 sq ft/gal · $46.00/gal</option>
+              <option value="PR-01" selected>PR-01 · Interior Primer-Sealer — 400 sq ft/gal · $38.00/gal</option>
+              <option value="PR-02">PR-02 · Exterior Bonding Primer — 350 sq ft/gal · $44.00/gal</option>
+              <option value="SP-01">SP-01 · Garage Floor Epoxy — 200 sq ft/gal · $96.00/gal</option>
+              <option value="SP-02">SP-02 · Cabinet Alkyd Enamel — 400 sq ft/gal · $68.00/gal</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="primerCoats">Primer coats (0 = no primer)</label>
+            <input id="primerCoats" type="number" inputmode="decimal" value="1" min="0" step="1">
+            <div class="hint">Primer gallons = ROUNDUP(area × primer coats ÷ primer coverage).</div>
+          </div>
+          <div class="field">
+            <label for="primerCoverage">Primer coverage (sq ft per gallon)</label>
+            <input id="primerCoverage" type="number" inputmode="decimal" value="400" min="1" step="10">
+          </div>
+          <div class="field">
+            <label for="primerPrice">Primer cost per gallon ($)</label>
+            <input id="primerPrice" type="number" inputmode="decimal" value="38" min="0" step="1">
+            <div class="hint">PR-01 Interior Primer-Sealer is 400 sq ft/gallon at $38.00.</div>
+          </div>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Labor, supplies &amp; drive</legend>
+        <div class="grid2">
+          <div class="field">
+            <label for="supplies">Supplies &amp; consumables ($)</label>
+            <input id="supplies" type="number" inputmode="decimal" value="85" min="0" step="5">
+            <div class="hint">Tape, plastic, sandpaper, caulk, roller covers, sprayer tips.</div>
+          </div>
+          <div class="field">
+            <label for="painterHours">Painter hours</label>
+            <input id="painterHours" type="number" inputmode="decimal" value="48" min="0" step="1">
+            <div class="hint">On-the-wall painting hours for the lead painter.</div>
+          </div>
+          <div class="field">
+            <label for="painterRate">Painter cost per hour ($ / hour)</label>
+            <input id="painterRate" type="number" inputmode="decimal" value="46" min="0" step="1">
+            <div class="hint">What a painter hour really costs you: wages + payroll taxes + workers' comp. The Finance OS default is $46.</div>
+          </div>
+          <div class="field">
+            <label for="helperHours">Helper / prep hours</label>
+            <input id="helperHours" type="number" inputmode="decimal" value="16" min="0" step="1">
+            <div class="hint">Masking, patching, sanding and cleanup hours.</div>
+          </div>
+          <div class="field">
+            <label for="helperRate">Helper / prep cost per hour ($ / hour)</label>
+            <input id="helperRate" type="number" inputmode="decimal" value="32" min="0" step="1">
+            <div class="hint">What a helper or prep crew hour costs you. The Finance OS default is $32.</div>
+          </div>
+          <div class="field">
+            <label for="equipRate">Equipment &amp; sprayer ($ per crew hour)</label>
+            <input id="equipRate" type="number" inputmode="decimal" value="4" min="0" step="1">
+            <div class="hint">Sprayer, ladders, drop cloths and pump wear — charged on painter + helper hours. The Finance OS default is $4.</div>
+          </div>
+          <div class="field">
+            <label for="miles">Drive miles (round trip)</label>
+            <input id="miles" type="number" inputmode="decimal" value="24" min="0" step="1">
+          </div>
+          <div class="field">
+            <label for="mileageRate">Mileage rate ($ / mile)</label>
+            <input id="mileageRate" type="number" inputmode="decimal" value="0.70" min="0" step="0.01">
+            <div class="hint">$0.70 matches the Painting Contractor Bid &amp; Job Costing OS SETUP tab. The 2026 IRS business rate is 76¢/mile from July 1 to December 31, 2026 (72.5¢/mile January 1 to June 30, 2026).</div>
+          </div>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Overhead, target &amp; your bid</legend>
+        <div class="grid2">
+          <div class="field">
+            <label for="overheadPct">Overhead % of job cost</label>
+            <input id="overheadPct" type="number" inputmode="decimal" value="15" min="0" max="90" step="1">
+            <div class="hint">Insurance, shop rent, truck, tools, marketing — spread over job cost. The Finance OS default is 15%.</div>
+          </div>
+          <div class="field">
+            <label for="marginPct">Target net margin %</label>
+            <input id="marginPct" type="number" inputmode="decimal" value="30" min="0" max="90" step="1">
+            <div class="hint">The margin you want to keep. Suggested bid = break-even ÷ (1 − target), rounded UP to the next $25.</div>
+          </div>
+          <div class="field">
+            <label for="bid">Your bid ($)</label>
+            <input id="bid" type="number" inputmode="decimal" value="6900" min="0" step="25">
+            <div class="hint">The price you are about to send.</div>
+          </div>
+          <div class="field">
+            <label for="useSuggested">&nbsp;</label>
+            <button class="btn ghost" id="useSuggested" type="button">Use suggested bid</button>
+            <div class="hint">Copies the suggested bid into your bid box.</div>
+          </div>
+        </div>
+      </fieldset>
+    </section>
+
+    <section class="card result" aria-labelledby="result-h">
+      <div class="result-head">
+        <div>
+          <div class="kicker" id="result-h">Suggested bid</div>
+          <div class="big" id="suggested" aria-live="polite">$7,075</div>
+          <p class="sub" id="suggestedNote">Covers $4,293.80 direct job cost at 15% overhead and a 30% target margin — $4,937.87 break-even.</p>
+        </div>
+        <span class="pill" id="crewPill">$30.66 / crew h</span>
+      </div>
+      <table class="breakdown">
+        <caption>Gallon &amp; job cost breakdown</caption>
+        <tbody>
+          <tr><td>Paint needed <span class="det" id="dPaintGal">3,200 sq ft × 2 coats ÷ 350 sq ft/gal</span></td><td id="rPaintGal">19 gal</td></tr>
+          <tr><td>Paint cost <span class="det" id="dPaintCost">19 gal × $48.00</span></td><td id="rPaintCost">$912.00</td></tr>
+          <tr><td>Primer needed <span class="det" id="dPrimerGal">3,200 sq ft × 1 coat ÷ 400 sq ft/gal</span></td><td id="rPrimerGal">8 gal</td></tr>
+          <tr><td>Primer cost <span class="det" id="dPrimerCost">8 gal × $38.00</span></td><td id="rPrimerCost">$304.00</td></tr>
+          <tr><td>Supplies &amp; consumables</td><td id="rSupplies">$85.00</td></tr>
+          <tr><td>Painter labor <span class="det" id="dPainter">48 h × $46.00/h</span></td><td id="rPainter">$2,208.00</td></tr>
+          <tr><td>Helper / prep labor <span class="det" id="dHelper">16 h × $32.00/h</span></td><td id="rHelper">$512.00</td></tr>
+          <tr><td>Equipment &amp; sprayer <span class="det" id="dEquip">64 crew h × $4.00/h</span></td><td id="rEquip">$256.00</td></tr>
+          <tr><td>Drive cost <span class="det" id="dDrive">24 mi × $0.70/mi</span></td><td id="rDrive">$16.80</td></tr>
+          <tr class="sum"><td>Direct job cost</td><td id="rDirect">$4,293.80</td></tr>
+          <tr><td>Overhead <span class="det" id="dOverhead">15% of job cost</span></td><td id="rOverhead">$644.07</td></tr>
+          <tr class="floor"><td>Break-even bid</td><td id="rBreakEven">$4,937.87</td></tr>
+          <tr><td>Suggested bid <span class="det" id="dSuggested">target 30% margin · $25 steps</span></td><td id="rSuggested">$7,075</td></tr>
+        </tbody>
+      </table>
+      <p class="note" id="bidFormulaNote">Gallons = ROUNDUP(area × coats ÷ coverage). Direct cost = paint + primer + supplies + painter + helper + equipment + drive. Break-even = direct cost + overhead. Suggested bid = break-even ÷ (1 − target margin), rounded up to the next $25.</p>
+      <div class="check">
+        <div class="kicker" id="yourbid-h">Your bid</div>
+        <table class="breakdown">
+          <caption>Profit on your bid</caption>
+          <tbody>
+            <tr><td>Your bid</td><td id="rBid">$6,900.00</td></tr>
+            <tr><td>Break-even bid</td><td id="rBBreakEven">$4,937.87</td></tr>
+            <tr class="sum"><td>Profit on your bid</td><td id="rProfit">$1,962.13</td></tr>
+            <tr><td>Profit margin on your bid</td><td id="rMargin">28.4%</td></tr>
+            <tr class="minor"><td>Profit per crew hour</td><td id="rProfitCrewHour">$30.66</td></tr>
+            <tr class="minor"><td>Price per sq ft at your bid</td><td id="rPerSqft">$2.16</td></tr>
+            <tr class="minor"><td>Crew hours (painter + helper)</td><td id="rCrewHours">64.00 h</td></tr>
+            <tr class="minor"><td>Gap: your bid vs suggested bid</td><td id="rGap">−$175.00</td></tr>
+          </tbody>
+        </table>
+        <div class="verdict warn" id="verdict" aria-live="polite">Above break-even, but under your 30.0% target — at $6,900.00 this job keeps $1,962.13 (28.4% margin, $30.66 per crew hour). The suggested bid is $7,075 — $175.00 more.</div>
+      </div>
+    </section>
+  </div>
+
+  <aside class="cta" aria-labelledby="cta-h">
+    <div class="kicker">Full spreadsheet · Google Sheets &amp; Excel</div>
+    <h2 id="cta-h">Want the full 10-tab Google Sheets &amp; Excel OS (Client Tracker, Invoices &amp; Annual Tax Summary)?</h2>
+    <p>This calculator bids one job. The <b>Painting Contractor Bid &amp; Job Costing OS</b> keeps your clients, every job, paint and primer usage, crew hours, expenses, invoices and months in one file — with the same 10-product MATERIALS catalog, gallon-by-coverage formula, overhead, $25-step suggested bid and profit per crew hour built in.</p>
+    <ul class="ticks">
+      <li>10 linked tabs: START HERE, DASHBOARD, SETUP, CLIENTS, QUOTE, JOBS, EXPENSES, INVOICES, ANNUAL, MATERIALS</li>
+      <li>Works in Google Sheets and Microsoft Excel — no macros, no subscription</li>
+      <li>Instant download: .xlsx + plain-English PDF guide, with example rows filled in</li>
+    </ul>
+    <div class="btnrow">
+      <a class="btn primary" id="cta-gumroad" href="https://ledgerkitdesign.gumroad.com/l/painting-contractor-bid-job-costing-os/LAUNCH30" target="_blank" rel="noopener">Get it on Gumroad — $12.60</a>
+    </div>
+    <p class="fine"><s>$18</s> <b>$12.60</b> with 30% off code <code>LAUNCH30</code> on Gumroad · Instant digital download.</p>
+  </aside>
+
+  <p class="upsell" id="upsell-bundle"><b>Want the whole library?</b> Get all 12 profession editions in the <a href="https://ledgerkitdesign.gumroad.com/l/complete-small-business-finance-bundle/LAUNCH30" target="_blank" rel="noopener">Complete Small Business Mega Bundle (12 spreadsheets)</a> — <s>$79</s> <b>$55.30</b> with code <code>LAUNCH30</code> (save 63% vs $216 separately).</p>
+
+  <section class="section" aria-labelledby="how-h">
+    <h2 id="how-h">How the painting bid and gallon cost calculator works</h2>
+    <div class="explain">
+      <div><b>1 · How many gallons</b><span>Paint needed = ROUNDUP(painted area × coats ÷ paint coverage). Primer needed = ROUNDUP(area × primer coats ÷ primer coverage), or 0 when primer coats is 0. Paint cost = gallons × cost per gallon; primer cost = primer gallons × primer cost per gallon.</span></div>
+      <div><b>2 · What the job costs you</b><span>Direct job cost = paint + primer + supplies + painter labor (hours × rate) + helper labor (hours × rate) + equipment &amp; sprayer (crew hours × $/crew hour) + drive cost (miles × mileage rate). Overhead = % of job cost. Break-even bid = direct cost + overhead.</span></div>
+      <div><b>3 · What to bid and what it makes</b><span>Suggested bid = break-even ÷ (1 − target net margin %), rounded UP to the next $25. Profit on your bid = your bid − break-even. Profit margin = profit ÷ your bid. Profit per crew hour = profit ÷ (painter hours + helper hours). Price per sq ft = your bid ÷ painted area.</span></div>
+    </div>
+    <pre class="formula">Paint needed (gallons)   = ROUNDUP(painted area × coats ÷ paint coverage)
+Paint cost               = paint gallons × paint cost per gallon
+Primer needed (gallons)  = ROUNDUP(painted area × primer coats ÷ primer coverage)
+Primer cost              = primer gallons × primer cost per gallon
+Painter labor            = painter hours × painter cost per hour
+Helper / prep labor      = helper hours × helper cost per hour
+Equipment &amp; sprayer      = (painter hours + helper hours) × equipment $ per crew hour
+Drive cost               = round-trip miles × mileage rate
+Direct job cost          = paint + primer + supplies + painter + helper + equipment + drive
+Overhead                 = direct job cost × overhead %
+Break-even bid           = direct job cost + overhead
+Suggested bid            = break-even bid ÷ (1 − target net margin %), rounded UP to the next $25
+Profit on your bid       = your bid − break-even bid
+Profit margin            = profit ÷ your bid
+Profit per crew hour     = profit ÷ (painter hours + helper hours)
+Price per sq ft          = your bid ÷ painted area</pre>
+    <p class="note">Estimates only. Coverage, paint prices, crew hours and local wage rules vary — use your own numbers. The 10-product catalog is the MATERIALS tab of the Painting Contractor Bid &amp; Job Costing OS (P-01 to P-05, ST-01, PR-01 / PR-02, SP-01 / SP-02); coverage and cost per gallon are editable for any product. The mileage rate is editable: $0.70 matches the OS SETUP tab, and the 2026 IRS business rate is 76¢/mile from July 1 to December 31, 2026 (72.5¢/mile January 1 to June 30, 2026).</p>
+  </section>
+
+  <section class="section" aria-labelledby="faq-h">
+    <h2 id="faq-h">Painting bid and gallon cost FAQ</h2>
+    <details>
+      <summary>How many gallons of paint do I need for a paint job?</summary>
+      <p>Gallons of paint = painted area (sq ft) × coats ÷ paint coverage (sq ft per gallon), rounded UP to whole gallons. On the default 3,200 sq ft interior repaint with 2 coats of P-01 (350 sq ft per gallon): 3,200 × 2 ÷ 350 = 18.29, so you need 19 gallons. At $48.00 a gallon that is $912.00 of paint. Primer is worked out the same way: 3,200 sq ft × 1 coat ÷ 400 sq ft per gallon (PR-01) = 8 gallons, or $304.00 at $38.00 a gallon.</p>
+    </details>
+    <details>
+      <summary>How do I calculate a painting bid?</summary>
+      <p>Add up the direct job cost, add overhead, and divide by (1 − target margin). On the default job: paint $912.00 + primer $304.00 + supplies $85.00 + painter labor $2,208.00 (48 h × $46.00) + helper labor $512.00 (16 h × $32.00) + equipment and sprayer $256.00 (64 crew h × $4.00) + drive $16.80 (24 mi × $0.70) = $4,293.80 direct. 15% overhead adds $644.07, so the break-even bid is $4,937.87. At a 30% target margin: $4,937.87 ÷ 0.70 = $7,054.10, rounded up to the next $25 = a suggested bid of $7,075.</p>
+    </details>
+    <details>
+      <summary>Why is my painting margin lower than my target margin?</summary>
+      <p>Because the bid sits below the suggested price. On the default job a $6,900 bid is above the $4,937.87 break-even, so the job makes $1,962.13 — but that is a 28.4% margin, not the 30% target, and $175.00 short of the $7,075 suggested bid. The calculator flags this as Below target margin; use the suggested bid or cut hours, paint cost or overhead until the margin reaches your target.</p>
+    </details>
+    <details>
+      <summary>How much should I charge per square foot for painting?</summary>
+      <p>Price per sq ft at your bid = your bid ÷ painted area. On the default 3,200 sq ft job a $6,900 bid is $2.16 per sq ft ($7,075 suggested = $2.21 per sq ft). Read it against your own numbers rather than a market average: the same square footage is a very different cost in a two-coat interior repaint versus a two-coat elastomeric stucco job, because coverage (sq ft per gallon) and crew hours change the direct cost.</p>
+    </details>
+    <details>
+      <summary>What is profit per crew hour on a paint job?</summary>
+      <p>Profit per crew hour = profit on your bid ÷ (painter hours + helper hours). On the default job the $6,900 bid makes $1,962.13 on 64 crew hours (48 painter + 16 helper) = $30.66 per crew hour. At the $7,075 suggested bid the profit is $2,137.13 on the same 64 crew hours = $33.39 per crew hour. Track it against your own payroll cost per hour to see whether the crew is paying for itself.</p>
+    </details>
+    <details>
+      <summary>How does paint coverage change the price?</summary>
+      <p>Lower coverage means more gallons. Hold the default 3,200 sq ft, 2 coats and $48.00 a gallon and change only the coverage: 400 sq ft per gallon takes 16 gallons ($768.00), 350 takes 19 gallons ($912.00), 300 takes 22 gallons ($1,056.00) and 250 takes 26 gallons ($1,248.00). Each extra gallon adds $48.00 to the direct cost and about $56.50 to the break-even bid after 15% overhead — and the suggested bid moves up with it.</p>
+    </details>
+    <details>
+      <summary>Is this painting bid calculator free, and is my data private?</summary>
+      <p>Yes, it is free and there is no sign-up. Everything runs in your browser; nothing you type is sent anywhere or stored on a server.</p>
+    </details>
+  </section>
+
+  <section class="section" aria-labelledby="rel-h">
+    <h2 id="rel-h">More free calculators</h2>
+    <div class="related">
+      <a href="cleaning-pricing-calculator.html">Cleaning quote calculator</a>
+      <a href="commercial-cleaning-contract-calculator.html">Commercial cleaning contract &amp; MRR calculator</a>
+      <a href="pet-grooming-pricing-calculator.html">Pet grooming pricing calculator</a>
+      <a href="mobile-beauty-pricing-calculator.html">Mobile beauty pricing calculator</a>
+      <a href="handyman-estimate-calculator.html">Handyman estimate calculator</a>
+      <a href="airbnb-profit-calculator.html">Airbnb profit calculator</a>
+      <a href="airbnb-str-profit-calculator.html">Airbnb STR payout &amp; NOI calculator</a>
+      <a href="lawn-care-pricing-calculator.html">Lawn care quote calculator</a>
+      <a href="landscaping-pricing-calculator.html">Landscaping quote &amp; MRR calculator</a>
+      <a href="mobile-detailing-pricing-calculator.html">Mobile detailing pricing calculator</a>
+      <a href="painting-estimate-calculator.html">Painting estimate calculator</a>
+      <a href="wedding-planner-pricing-calculator.html">Wedding planner fee calculator</a>
+      <a href="photographer-pricing-calculator.html">Photographer pricing calculator</a>
+      <a href="bakery-pricing-calculator.html">Bakery pricing calculator</a>
+      <a href="fitness-coach-pricing-calculator.html">Personal trainer pricing calculator</a>
+      <a href="quarterly-tax-calculator.html">Quarterly tax set-aside calculator</a>
+      <a href="invoice-estimate-generator.html">Invoice &amp; estimate generator</a>
+      <a href="hvac-pricing-calculator.html">HVAC job costing calculator</a>
+      <a href="roofing-bid-calculator.html">Roofing bid calculator</a>
+      <a href="plumbing-pricing-calculator.html">Plumbing job costing calculator</a>
+      <a href="electrical-bid-calculator.html">Electrical bid calculator</a>
+      <a href="./">All calculators</a>
+    </div>
+  </section>
+</main>
+<footer class="site">
+  <div class="fwrap">
+    <p><b>Small Biz Pricing Tools</b> by <a href="https://ledgerkitdesign.gumroad.com" target="_blank" rel="noopener">LedgerKitDesign</a> · Free calculators for planning only — estimates, not tax, legal or accounting advice.</p>
+    <p>© 2026 LedgerKitDesign.</p>
+  </div>
+</footer>
+<script>
+(function(){
+  var $ = function(id){ return document.getElementById(id); };
+  var usd = function(n){ return (n < 0 ? '−$' : '$') + Math.round(Math.abs(n)).toLocaleString('en-US'); };
+  var usd2 = function(n){ return (n < 0 ? '−$' : '$') + Math.abs(n).toLocaleString('en-US', {minimumFractionDigits:2, maximumFractionDigits:2}); };
+  var pctStr = function(x, d){ return (x * 100).toFixed(d === undefined ? 1 : d).replace('-', '−') + '%'; };
+  var signedUsd2 = function(n){ return (n >= 0 ? '+$' : '−$') + Math.abs(n).toLocaleString('en-US', {minimumFractionDigits:2, maximumFractionDigits:2}); };
+  var trimNum = function(n){ return (Math.round(n * 100) / 100).toLocaleString('en-US'); };
+
+  /* ==CALC-START== */
+  var PB_MATERIALS = {
+    'P-01': { name: 'Pro Interior Matte Latex', coverage: 350, price: 48.00 },
+    'P-02': { name: 'Ceiling Flat White', coverage: 400, price: 34.00 },
+    'P-03': { name: 'Interior Semi-Gloss Enamel', coverage: 375, price: 54.00 },
+    'P-04': { name: 'Exterior Satin Acrylic', coverage: 300, price: 58.00 },
+    'P-05': { name: 'Exterior Elastomeric', coverage: 250, price: 72.00 },
+    'ST-01': { name: 'Exterior Solid Stain', coverage: 275, price: 46.00 },
+    'PR-01': { name: 'Interior Primer-Sealer', coverage: 400, price: 38.00 },
+    'PR-02': { name: 'Exterior Bonding Primer', coverage: 350, price: 44.00 },
+    'SP-01': { name: 'Garage Floor Epoxy', coverage: 200, price: 96.00 },
+    'SP-02': { name: 'Cabinet Alkyd Enamel', coverage: 400, price: 68.00 }
+  };
+
+  function round2(n){ return Math.round((n + Number.EPSILON) * 100) / 100; }
+
+  function calcPaintingBid(p) {
+    p = p || {};
+    var area = Math.max(0, Number(p.area) || 0);
+    var coats = Math.max(0, Number(p.coats) || 0);
+    var coverage = Math.max(1, Number(p.coverage) || 1);
+    var paintPrice = Math.max(0, Number(p.paintPrice) || 0);
+    var primerCoats = Math.max(0, Number(p.primerCoats) || 0);
+    var primerCoverage = Math.max(1, Number(p.primerCoverage) || 1);
+    var primerPrice = Math.max(0, Number(p.primerPrice) || 0);
+    var supplies = Math.max(0, Number(p.supplies) || 0);
+    var painterHours = Math.max(0, Number(p.painterHours) || 0);
+    var painterRate = Math.max(0, Number(p.painterRate) || 0);
+    var helperHours = Math.max(0, Number(p.helperHours) || 0);
+    var helperRate = Math.max(0, Number(p.helperRate) || 0);
+    var equipRate = Math.max(0, Number(p.equipRate) || 0);
+    var miles = Math.max(0, Number(p.miles) || 0);
+    var mileageRate = Math.max(0, Number(p.mileageRate === undefined ? 0.70 : p.mileageRate) || 0);
+    var overheadPct = Math.min(90, Math.max(0, Number(p.overheadPct) || 0));
+    var marginPct = Math.min(90, Math.max(0, Number(p.marginPct) || 0));
+    var bid = Math.max(0, Number(p.bid) || 0);
+
+    var paintGallons = (area * coats > 0) ? Math.ceil(area * coats / coverage - 1e-9) : 0;
+    var paintCost = round2(paintGallons * paintPrice);
+    var primerGallons = (primerCoats > 0 && area > 0) ? Math.ceil(area * primerCoats / primerCoverage - 1e-9) : 0;
+    var primerCost = round2(primerGallons * primerPrice);
+    var painterLabor = round2(painterHours * painterRate);
+    var helperLabor = round2(helperHours * helperRate);
+    var crewHours = painterHours + helperHours;
+    var equipment = round2(crewHours * equipRate);
+    var driveCost = round2(miles * mileageRate);
+    var directCost = round2(paintCost + primerCost + supplies + painterLabor + helperLabor + equipment + driveCost);
+    var overhead = round2(directCost * overheadPct / 100);
+    var breakEven = round2(directCost + overhead);
+    var suggestedRaw = breakEven / (1 - marginPct / 100);
+    var suggested = Math.ceil(suggestedRaw / 25 - 1e-9) * 25;
+    var profit = round2(bid - breakEven);
+    var profitMargin = bid > 0 ? profit / bid : 0;
+    var profitPerCrewHour = crewHours > 0 ? round2(profit / crewHours) : 0;
+    var pricePerSqft = area > 0 ? round2(bid / area) : 0;
+    var suggestedPerSqft = area > 0 ? round2(suggested / area) : 0;
+    var gap = round2(bid - suggested);
+    var belowBreakEven = bid > 0 && bid < breakEven;
+    var belowTarget = !belowBreakEven && bid > 0 && profitMargin < (marginPct / 100) - 1e-9;
+    var suggestedProfit = round2(suggested - breakEven);
+
+    return {
+      area: area, coats: coats, coverage: coverage, paintPrice: paintPrice,
+      primerCoats: primerCoats, primerCoverage: primerCoverage, primerPrice: primerPrice,
+      supplies: supplies, painterHours: painterHours, painterRate: painterRate,
+      helperHours: helperHours, helperRate: helperRate, equipRate: equipRate,
+      miles: miles, mileageRate: mileageRate, overheadPct: overheadPct, marginPct: marginPct, bid: bid,
+      paintGallons: paintGallons, paintCost: paintCost, primerGallons: primerGallons, primerCost: primerCost,
+      painterLabor: painterLabor, helperLabor: helperLabor, crewHours: crewHours, equipment: equipment,
+      driveCost: driveCost, directCost: directCost, overhead: overhead, breakEven: breakEven,
+      suggestedRaw: suggestedRaw, suggested: suggested, suggestedProfit: suggestedProfit,
+      suggestedPerSqft: suggestedPerSqft,
+      profit: profit, profitMargin: profitMargin, profitPerCrewHour: profitPerCrewHour,
+      pricePerSqft: pricePerSqft, gap: gap, belowBreakEven: belowBreakEven, belowTarget: belowTarget,
+      paintCostPerSqft: area > 0 ? round2(paintCost / area) : 0
+    };
+  }
+  /* ==CALC-END== */
+
+  function read() {
+    return {
+      area: $('area').value, coats: $('coats').value,
+      coverage: $('coverage').value, paintPrice: $('paintPrice').value,
+      primerCoats: $('primerCoats').value, primerCoverage: $('primerCoverage').value, primerPrice: $('primerPrice').value,
+      supplies: $('supplies').value,
+      painterHours: $('painterHours').value, painterRate: $('painterRate').value,
+      helperHours: $('helperHours').value, helperRate: $('helperRate').value,
+      equipRate: $('equipRate').value, miles: $('miles').value, mileageRate: $('mileageRate').value,
+      overheadPct: $('overheadPct').value, marginPct: $('marginPct').value, bid: $('bid').value
+    };
+  }
+
+  function render() {
+    var p = read();
+    var r = calcPaintingBid(p);
+
+    $('suggested').textContent = usd(r.suggested);
+    $('suggestedNote').textContent = 'Covers ' + usd2(r.directCost) + ' direct job cost at ' + trimNum(r.overheadPct) + '% overhead and a ' + trimNum(r.marginPct) + '% target margin — ' + usd2(r.breakEven) + ' break-even.';
+    $('crewPill').textContent = r.crewHours > 0 ? usd2(r.profitPerCrewHour) + ' / crew h' : '— / crew h';
+
+    $('dPaintGal').textContent = trimNum(r.area) + ' sq ft × ' + trimNum(r.coats) + ' coats ÷ ' + trimNum(r.coverage) + ' sq ft/gal';
+    $('rPaintGal').textContent = r.paintGallons + ' gal';
+    $('dPaintCost').textContent = r.paintGallons + ' gal × ' + usd2(r.paintPrice);
+    $('rPaintCost').textContent = usd2(r.paintCost);
+    $('dPrimerGal').textContent = r.primerCoats > 0 ? trimNum(r.area) + ' sq ft × ' + trimNum(r.primerCoats) + ' coat' + (r.primerCoats === 1 ? '' : 's') + ' ÷ ' + trimNum(r.primerCoverage) + ' sq ft/gal' : 'primer coats = 0';
+    $('rPrimerGal').textContent = r.primerGallons + ' gal';
+    $('dPrimerCost').textContent = r.primerGallons + ' gal × ' + usd2(r.primerPrice);
+    $('rPrimerCost').textContent = usd2(r.primerCost);
+    $('rSupplies').textContent = usd2(r.supplies);
+    $('dPainter').textContent = trimNum(r.painterHours) + ' h × ' + usd2(r.painterRate) + '/h';
+    $('rPainter').textContent = usd2(r.painterLabor);
+    $('dHelper').textContent = trimNum(r.helperHours) + ' h × ' + usd2(r.helperRate) + '/h';
+    $('rHelper').textContent = usd2(r.helperLabor);
+    $('dEquip').textContent = r.crewHours.toFixed(2) + ' crew h × ' + usd2(r.equipRate) + '/h';
+    $('rEquip').textContent = usd2(r.equipment);
+    $('dDrive').textContent = trimNum(r.miles) + ' mi × $' + r.mileageRate.toFixed(2) + '/mi';
+    $('rDrive').textContent = usd2(r.driveCost);
+    $('rDirect').textContent = usd2(r.directCost);
+    $('dOverhead').textContent = trimNum(r.overheadPct) + '% of job cost';
+    $('rOverhead').textContent = usd2(r.overhead);
+    $('rBreakEven').textContent = usd2(r.breakEven);
+    $('dSuggested').textContent = 'target ' + trimNum(r.marginPct) + '% margin · $25 steps';
+    $('rSuggested').textContent = usd(r.suggested);
+    $('bidFormulaNote').textContent = 'Paint = ' + trimNum(r.area) + ' sq ft × ' + trimNum(r.coats) + ' coats ÷ ' + trimNum(r.coverage) + ' sq ft/gal → ' + r.paintGallons + ' gal (' + usd2(r.paintCost) + '); primer ' + r.primerGallons + ' gal (' + usd2(r.primerCost) + '). Direct cost ' + usd2(r.directCost) + ' + ' + usd2(r.overhead) + ' overhead = ' + usd2(r.breakEven) + ' break-even. Suggested bid = ' + usd2(r.breakEven) + ' ÷ (1 − ' + trimNum(r.marginPct) + '%) = ' + usd2(r.suggestedRaw) + ', rounded up to the next $25 → ' + usd(r.suggested) + '.';
+
+    $('rBid').textContent = usd2(r.bid);
+    $('rBBreakEven').textContent = usd2(r.breakEven);
+    $('rProfit').textContent = usd2(r.profit);
+    $('rProfit').className = r.profit >= 0 ? 'pos' : 'neg';
+    $('rMargin').textContent = pctStr(r.profitMargin, 1);
+    $('rProfitCrewHour').textContent = r.crewHours > 0 ? usd2(r.profitPerCrewHour) + '/h' : '—';
+    $('rPerSqft').textContent = usd2(r.pricePerSqft);
+    $('rCrewHours').textContent = r.crewHours.toFixed(2) + ' h';
+    $('rGap').textContent = signedUsd2(r.gap);
+    $('crewPill').textContent = r.crewHours > 0 ? usd2(r.profitPerCrewHour) + ' / crew h' : '— / crew h';
+
+    var v = $('verdict');
+    if (r.bid <= 0) {
+      v.className = 'verdict neutral';
+      v.textContent = 'Enter your bid to see profit, margin, price per sq ft and profit per crew hour.';
+    } else if (r.belowBreakEven) {
+      v.className = 'verdict bad';
+      v.textContent = 'Below your break-even bid of ' + usd2(r.breakEven) + ' — at ' + usd2(r.bid) + ' this job ' + (r.profit < 0 ? 'loses ' + usd2(Math.abs(r.profit)) : 'keeps only ' + usd2(r.profit)) + ' after overhead.';
+    } else if (r.belowTarget) {
+      v.className = 'verdict warn';
+      v.textContent = 'Above break-even, but under your ' + pctStr(r.marginPct / 100, 1) + ' target — at ' + usd2(r.bid) + ' this job keeps ' + usd2(r.profit) + ' (' + pctStr(r.profitMargin, 1) + ' margin, ' + usd2(r.profitPerCrewHour) + ' per crew hour). The suggested bid is ' + usd(r.suggested) + ' — ' + usd2(Math.abs(r.gap)) + ' more.';
+    } else {
+      v.className = 'verdict ok';
+      v.textContent = 'Meets your ' + pctStr(r.marginPct / 100, 1) + ' target — at ' + usd2(r.bid) + ' this job keeps ' + usd2(r.profit) + ' (' + pctStr(r.profitMargin, 1) + ' margin, ' + usd2(r.profitPerCrewHour) + ' per crew hour) and sits ' + usd2(Math.abs(r.gap)) + ' ' + (r.gap >= 0 ? 'above' : 'below') + ' the suggested bid of ' + usd(r.suggested) + '.';
+    }
+  }
+
+  $('paintCode').addEventListener('change', function(){
+    var m = PB_MATERIALS[$('paintCode').value];
+    if (m) { $('coverage').value = m.coverage; $('paintPrice').value = m.price; }
+    render();
+  });
+  $('primerCode').addEventListener('change', function(){
+    var m = PB_MATERIALS[$('primerCode').value];
+    if (m) { $('primerCoverage').value = m.coverage; $('primerPrice').value = m.price; }
+    render();
+  });
+  $('useSuggested').addEventListener('click', function(){
+    var r = calcPaintingBid(read());
+    $('bid').value = r.suggested;
+    render();
+  });
+  ['area','coats','coverage','paintPrice','primerCoats','primerCoverage','primerPrice','supplies','painterHours','painterRate','helperHours','helperRate','equipRate','miles','mileageRate','overheadPct','marginPct','bid'].forEach(function(id){
+    $(id).addEventListener('input', render);
+    $(id).addEventListener('change', render);
+  });
+  render();
+})();
+</script>
+</body>
+</html>
