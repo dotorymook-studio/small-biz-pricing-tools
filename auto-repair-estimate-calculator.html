@@ -1,0 +1,705 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Auto Repair Flat-Rate Labor &amp; Parts Markup Calculator (Free)</title>
+<meta name="description" content="Free auto repair estimate calculator: flat-rate labor, 6-tier parts markup matrix, shop supplies, technician clock-hour cost, break-even, profit per billed hour and technician efficiency.">
+<link rel="canonical" href="https://dotorymook-studio.github.io/small-biz-pricing-tools/auto-repair-estimate-calculator.html">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#1B3A5C">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Small Biz Pricing Tools">
+<meta property="og:title" content="Auto Repair Flat-Rate Labor &amp; Parts Markup Calculator (Free)">
+<meta property="og:description" content="Flat-rate hours × shop labor rate + 6-tier parts markup matrix + shop supplies → list price, technician clock-hour cost, break-even, recommended quote, profit per billed hour, technician efficiency and a parts margin alert.">
+<meta property="og:url" content="https://dotorymook-studio.github.io/small-biz-pricing-tools/auto-repair-estimate-calculator.html">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://dotorymook-studio.github.io/small-biz-pricing-tools/og_image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Auto Repair Flat-Rate Labor &amp; Parts Markup Calculator (Free)">
+<meta name="twitter:description" content="Brake pads &amp; rotors - front: 2.0 flat-rate h × $125 = $250 labor + $185 parts × 1.70 = $314.50 + 6% supplies $15 = list $579.50; clock 2.3 h × $32 = $73.60 → break-even $274.17; recommended $460; profit $324.83 ($162.42/billed hr, 54.2%); efficiency 87.0%; parts margin 41.2%. Free, no sign-up.">
+<meta name="twitter:image" content="https://dotorymook-studio.github.io/small-biz-pricing-tools/og_image.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231B3A5C'/%3E%3Ctext x='32' y='45' font-size='38' font-family='Arial,sans-serif' font-weight='700' text-anchor='middle' fill='%23fff'%3E%24%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareApplication", "@id": "https://dotorymook-studio.github.io/small-biz-pricing-tools/auto-repair-estimate-calculator.html#app", "name": "Auto Repair Flat-Rate Labor & Parts Markup Calculator", "url": "https://dotorymook-studio.github.io/small-biz-pricing-tools/auto-repair-estimate-calculator.html", "description": "Free auto repair estimate calculator. Enter a job from the 20-job labor matrix, technician clock hours, parts cost and your quote with the shop labor rate, technician cost, 6-tier parts markup matrix, shop supplies %, card fee %, parts margin alert, target margin, minimum efficiency, deposit and tax set-aside to get labor charge, parts price, list price, break-even, recommended quote, profit per billed hour, technician efficiency, parts margin and a verdict.", "applicationCategory": "BusinessApplication", "applicationSubCategory": "Auto Repair Estimate Calculator", "operatingSystem": "Web browser (desktop and mobile)", "browserRequirements": "Requires JavaScript", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "featureList": ["20-job flat-rate labor matrix and 6-tier parts markup matrix (×2.50 up to $25 ... ×1.45 over $400)", "Labor charge, parts price from the matrix, 6% shop supplies and LIST PRICE", "Technician clock-hour cost, parts cost and card fees = BREAK-EVEN COST", "Recommended quote at the target margin (rounded up to $5), profit and profit per billed hour", "Technician efficiency (flat-rate ÷ clock) with a Low efficiency verdict and parts margin alert", "Deposit, balance, tax set-aside and after-tax profit"], "inLanguage": "en-US", "publisher": {"@type": "Organization", "name": "LedgerKitDesign", "url": "https://ledgerkitdesign.gumroad.com"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I price an auto repair job from flat-rate hours and parts?", "acceptedAnswer": {"@type": "Answer", "text": "Pick the job from the 20-job labor matrix to get its flat-rate (book) hours and multiply by your shop labor rate: Brake pads & rotors - front is 2.0 flat-rate hours × $125 = $250.00 of labor. Price the part from the 6-tier markup matrix: $185 of parts costs falls in the $100.01-$200 band at ×1.70, so $314.50. Shop supplies are 6% of the labor line ($15.00). LIST PRICE = $250.00 + $314.50 + $15.00 = $579.50. The default $599 quote is $19.50 above the list price."}}, {"@type": "Question", "name": "How does the 6-tier parts markup matrix work?", "acceptedAnswer": {"@type": "Answer", "text": "Parts cost decides the multiplier: up to $25 ×2.50, $25.01-$50 ×2.20, $50.01-$100 ×1.90, $100.01-$200 ×1.70, $200.01-$400 ×1.55 and over $400 ×1.45. Small parts carry the highest markup. In gross margin terms that is 60.0%, 54.5%, 47.4%, 41.2%, 35.5% and 31.0%. A $38 oil filter and oil sells at ×2.20 = $83.60; a $520 catalytic converter at ×1.45 = $754.00; the default $185 brake job at ×1.70 = $314.50 (a 41.2% margin)."}}, {"@type": "Question", "name": "What is technician efficiency and what does Low efficiency mean?", "acceptedAnswer": {"@type": "Answer", "text": "Technician efficiency = flat-rate (book) hours ÷ clock hours — 100% means the job took exactly book time. On the default job 2.0 flat-rate hours ÷ 2.3 clock hours = 87.0%, above the 85% minimum. When efficiency falls under the minimum the estimate verdict reads Low efficiency: at 2.6 clock hours it is 76.9%, at 3.0 hours 66.7%. The clock hours are what you pay the tech for ($32/hr × 2.3 h = $73.60); the flat-rate hours are what the customer is billed."}}, {"@type": "Question", "name": "What is a Parts margin alert?", "acceptedAnswer": {"@type": "Answer", "text": "Parts margin = (parts price − parts cost) ÷ parts price. When it drops under the SETUP alert line (30% by default) the estimate or repair order is flagged Parts margin alert — usually a price match or a fleet deal. The default job is at 41.2% (($314.50 − $185.00) ÷ $314.50), safely above. A $62 pad set sold for $70 is a 11.4% margin and reads Parts margin alert — the labor line has to carry that job. Raise the parts price or accept it knowing the margin."}}, {"@type": "Question", "name": "How are break-even, the recommended quote and profit per billed hour calculated?", "acceptedAnswer": {"@type": "Answer", "text": "BREAK-EVEN COST = technician labor (clock hours × tech cost: 2.3 × $32 = $73.60) + parts cost ($185.00) + card fees (your quote × 2.6%: $599 × 2.6% = $15.57) = $274.17. RECOMMENDED QUOTE = break-even ÷ (1 − target margin), rounded up to the next $5: $274.17 ÷ 0.60 = $456.95 → $460. PROFIT = $599 − $274.17 = $324.83. PROFIT PER BILLED HOUR = $324.83 ÷ 2.0 flat-rate hours = $162.42. Margin = 54.2%. The 30% deposit is $179.70 and the balance $419.30; a 25% tax set-aside is $81.21, leaving $243.62 after tax."}}, {"@type": "Question", "name": "What is the shop supplies charge?", "acceptedAnswer": {"@type": "Answer", "text": "Shop supplies are a percentage of the labor line — 6% by default — covering rags, cleaners, brake cleaner and shop hardware. On $250.00 of labor it is $15.00. Change the SETUP percentage and both the list price and the supplies line move with it: at 8% the same job carries $20.00 of supplies and a $584.50 list price."}}, {"@type": "Question", "name": "Is this auto repair estimate calculator free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, it is free and there is no sign-up. Everything runs in your browser; nothing you type is sent anywhere or stored on a server. It is a planning estimate — check your own labor rate, parts pricing, warranty rules and local tax before you hand the customer a quote."}}]}]}
+</script>
+</head>
+<body>
+<header class="site">
+  <div class="hwrap">
+    <a class="brand" href="./">Small Biz Pricing Tools</a>
+    <span class="byline">by LedgerKitDesign</span>
+    <nav aria-label="Calculators">
+      <a href="./">All calculators</a>
+      <a href="cleaning-pricing-calculator.html">Cleaning</a>
+      <a href="commercial-cleaning-contract-calculator.html">Commercial cleaning</a>
+      <a href="pet-grooming-pricing-calculator.html">Pet grooming</a>
+      <a href="mobile-beauty-pricing-calculator.html">Mobile beauty</a>
+      <a href="handyman-estimate-calculator.html">Handyman</a>
+      <a href="airbnb-profit-calculator.html">Airbnb</a>
+      <a href="airbnb-str-profit-calculator.html">STR payout</a>
+      <a href="lawn-care-pricing-calculator.html">Lawn care</a>
+      <a href="landscaping-pricing-calculator.html">Landscaping</a>
+      <a href="mobile-detailing-pricing-calculator.html">Detailing</a>
+      <a href="auto-detailing-pricing-calculator.html">Auto detailing</a>
+      <a href="painting-estimate-calculator.html">Painting</a>
+      <a href="painting-bid-calculator.html">Painting bid</a>
+      <a href="wedding-planner-pricing-calculator.html">Wedding</a>
+      <a href="photographer-pricing-calculator.html">Photography</a>
+      <a href="bakery-pricing-calculator.html">Bakery</a>
+      <a href="fitness-coach-pricing-calculator.html">Fitness</a>
+      <a href="quarterly-tax-calculator.html">Quarterly tax</a>
+      <a href="realtor-commission-tax-calculator.html">Realtor commission</a>
+      <a href="invoice-estimate-generator.html">Invoice</a>
+      <a href="hvac-pricing-calculator.html">HVAC</a>
+      <a href="roofing-bid-calculator.html">Roofing</a>
+      <a href="plumbing-pricing-calculator.html">Plumbing</a>
+      <a href="electrical-bid-calculator.html">Electrical</a>
+      <a href="food-truck-pricing-calculator.html">Food truck</a>
+      <a href="pet-sitting-pricing-calculator.html">Pet sitting</a>
+      <a href="mobile-dj-pricing-calculator.html">Mobile DJ</a>
+      <a href="pool-service-route-calculator.html">Pool service</a>
+      <a href="house-flipping-deal-calculator.html">House flipping</a>
+      <a href="wedding-budget-calculator.html">Wedding budget</a>
+      <a href="junk-removal-pricing-calculator.html">Junk removal</a>
+      <a href="tree-service-cost-calculator.html">Tree service</a>
+      <a href="auto-repair-estimate-calculator.html" aria-current="page">Auto repair</a>
+      <a href="moving-cost-estimate-calculator.html">Moving</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <p class="crumb"><a href="./">← All free calculators</a></p>
+  <div class="kicker">Auto repair &amp; mechanic shop · Free flat-rate labor &amp; parts markup calculator</div>
+  <h1>Auto Repair Flat-Rate Labor &amp; Parts Markup Calculator</h1>
+  <p class="lead">Price a repair order the way a shop really does: pick the job from the 20-job labor matrix for its flat-rate (book) hours, multiply by your shop labor rate, price the parts through the 6-tier markup matrix and add 6% shop supplies to get the list price. Then type the technician's clock hours, parts cost and your quote to see technician labor cost, card fees, break-even cost, the recommended quote at your target margin, profit, profit per billed hour, technician efficiency, parts margin and a verdict. No sign-up; everything runs in your browser.</p>
+
+  <div class="calc-grid">
+    <section class="card" aria-labelledby="inputs-h">
+      <h2 id="inputs-h">This repair order</h2>
+      <fieldset>
+        <legend>Job — flat-rate labor &amp; parts matrix</legend>
+        <div class="grid2">
+          <div class="field">
+            <label for="job">Job / service (LABOR_MATRIX)</label>
+            <select id="job">
+              <option value="Oil & filter change">Oil & filter change — 0.4 h · parts $38</option>
+              <option value="Tire rotation & balance">Tire rotation & balance — 0.5 h · parts $12</option>
+              <option value="Brake pads & rotors - front" selected>Brake pads & rotors - front — 2.0 h · parts $185</option>
+              <option value="Brake pads & rotors - rear">Brake pads & rotors - rear — 1.8 h · parts $160</option>
+              <option value="Brake fluid flush">Brake fluid flush — 0.6 h · parts $22</option>
+              <option value="Battery replacement">Battery replacement — 0.5 h · parts $175</option>
+              <option value="Alternator replacement">Alternator replacement — 2.2 h · parts $240</option>
+              <option value="Starter replacement">Starter replacement — 2.0 h · parts $210</option>
+              <option value="Spark plugs & ignition coil">Spark plugs & ignition coil — 1.5 h · parts $145</option>
+              <option value="Timing belt & water pump">Timing belt & water pump — 5.5 h · parts $420</option>
+              <option value="Head gasket replacement">Head gasket replacement — 14.0 h · parts $650</option>
+              <option value="Water pump replacement">Water pump replacement — 3.2 h · parts $140</option>
+              <option value="Radiator replacement">Radiator replacement — 2.6 h · parts $280</option>
+              <option value="A/C recharge & leak check">A/C recharge & leak check — 1.3 h · parts $95</option>
+              <option value="Transmission fluid service">Transmission fluid service — 1.2 h · parts $120</option>
+              <option value="Clutch replacement">Clutch replacement — 7.0 h · parts $620</option>
+              <option value="Strut & shock pair">Strut & shock pair — 3.0 h · parts $340</option>
+              <option value="Wheel alignment (4-wheel)">Wheel alignment (4-wheel) — 0.8 h · parts $0</option>
+              <option value="Check-engine diagnostic">Check-engine diagnostic — 1.0 h · parts $0</option>
+              <option value="Catalytic converter replacement">Catalytic converter replacement — 1.9 h · parts $520</option>
+            </select>
+            <div class="hint">Picking a job fills its flat-rate hours, typical parts cost and book-time clock hours — edit them freely.</div>
+          </div>
+          <div class="field">
+            <label for="clockHours">Clock hours (what the tech will really take)</label>
+            <input id="clockHours" type="number" inputmode="decimal" value="2.3" min="0" max="24" step="0.1">
+            <div class="hint">What you pay the technician for — default 2.3 h. Flat-rate hours are what the customer is billed.</div>
+          </div>
+          <div class="field">
+            <label for="partsCost">Parts cost ($)</label>
+            <input id="partsCost" type="number" inputmode="decimal" value="185" min="0" max="100000" step="1">
+            <div class="hint">Your cost for the parts on this job — the markup matrix prices them from this number. Default $185.</div>
+          </div>
+          <div class="field">
+            <label for="quote">Your quote ($)</label>
+            <input id="quote" type="number" inputmode="decimal" value="599" min="0" max="100000" step="5">
+            <div class="hint">What you plan to charge the customer — default $599.</div>
+          </div>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Costs &amp; targets (SETUP)</legend>
+        <div class="grid2">
+          <div class="field">
+            <label for="shopRate">Shop labor rate ($/hr)</label>
+            <input id="shopRate" type="number" inputmode="decimal" value="125" min="0" max="1000" step="5">
+            <div class="hint">What you charge per flat-rate (book) hour — SETUP default $125.</div>
+          </div>
+          <div class="field">
+            <label for="techCost">Technician labor cost per hour ($/hr)</label>
+            <input id="techCost" type="number" inputmode="decimal" value="32" min="0" max="500" step="1">
+            <div class="hint">Wages + payroll taxes for one clock hour — SETUP default $32.</div>
+          </div>
+          <div class="field">
+            <label for="partsAlertPct">Parts margin alert % (minimum parts gross margin)</label>
+            <input id="partsAlertPct" type="number" inputmode="decimal" value="30" min="0" max="100" step="1">
+            <div class="hint">Parts gross margin under this line is flagged Parts margin alert — SETUP default 30%.</div>
+          </div>
+          <div class="field">
+            <label for="targetMarginPct">Target profit margin % (pricing)</label>
+            <input id="targetMarginPct" type="number" inputmode="decimal" value="40" min="0" max="90" step="1">
+            <div class="hint">Profit you want to keep as a share of the quote — SETUP default 40%.</div>
+          </div>
+          <div class="field">
+            <label for="suppliesPct">Shop supplies % of labor</label>
+            <input id="suppliesPct" type="number" inputmode="decimal" value="6" min="0" max="50" step="0.5">
+            <div class="hint">Rags, cleaners and hardware charged as a % of the labor line — SETUP default 6%.</div>
+          </div>
+          <div class="field">
+            <label for="cardPct">Card processing fee % of sales</label>
+            <input id="cardPct" type="number" inputmode="decimal" value="2.6" min="0" max="20" step="0.1">
+            <div class="hint">Square / Stripe-style rate charged on card payments — SETUP default 2.6%.</div>
+          </div>
+          <div class="field">
+            <label for="depositPct">Deposit % of estimate</label>
+            <input id="depositPct" type="number" inputmode="decimal" value="30" min="0" max="100" step="5">
+            <div class="hint">The deposit you ask for when the car is booked — SETUP default 30%.</div>
+          </div>
+          <div class="field">
+            <label for="taxPct">Tax set-aside % of profit</label>
+            <input id="taxPct" type="number" inputmode="decimal" value="25" min="0" max="60" step="1">
+            <div class="hint">Share of net profit to move aside for income tax — SETUP default 25%.</div>
+          </div>
+          <div class="field">
+            <label for="minEffPct">Minimum technician efficiency % (flat-rate / clock)</label>
+            <input id="minEffPct" type="number" inputmode="decimal" value="85" min="0" max="200" step="1">
+            <div class="hint">Flat-rate hours ÷ clock hours under this is flagged Low efficiency — SETUP default 85%.</div>
+          </div>
+        </div>
+      </fieldset>
+    </section>
+
+    <section class="card result" aria-labelledby="result-h">
+      <div class="result-head">
+        <div>
+          <div class="kicker" id="result-h">Profit per billed hour</div>
+          <div class="big" id="pph" aria-live="polite">$162.42</div>
+          <p class="sub" id="pphNote">$324.83 profit ÷ 2 flat-rate hours — 54.2% margin on your $599.00 quote.</p>
+        </div>
+        <span class="pill" id="statusPill">At or above target</span>
+      </div>
+      <table class="breakdown">
+        <caption>From the labor matrix and parts matrix to profit per billed hour</caption>
+        <tbody>
+          <tr class="minor"><td>Flat-rate hours (LABOR_MATRIX) <span class="det" id="dFlat">J-03 · Brake pads & rotors - front</span></td><td id="rFlat">2.0 h</td></tr>
+          <tr class="minor"><td>Shop labor rate ($/hr) <span class="det" id="dShopRate">per flat-rate hour</span></td><td id="rShopRate">$125.00</td></tr>
+          <tr><td>Labor charge (flat-rate h × shop rate) <span class="det" id="dLabor">2 h × $125.00</span></td><td id="rLabor">$250.00</td></tr>
+          <tr class="minor"><td>Parts cost <span class="det" id="dPartsCost">Brake pads & rotors - front</span></td><td id="rPartsCost">$185.00</td></tr>
+          <tr class="minor"><td>Parts markup x (matrix) <span class="det" id="dMarkup">parts cost band → matrix</span></td><td id="rMarkup">1.70x</td></tr>
+          <tr><td>Parts price (matrix) <span class="det" id="dPartsPrice">$185.00 × 1.70x</span></td><td id="rPartsPrice">$314.50</td></tr>
+          <tr class="minor"><td>Shop supplies (SETUP % of labor) <span class="det" id="dSupplies">$250.00 × 6%</span></td><td id="rSupplies">$15.00</td></tr>
+          <tr class="sum"><td>LIST PRICE (labor + parts + supplies)</td><td id="rList">$579.50</td></tr>
+          <tr class="minor"><td>Technician clock hours <span class="det" id="dClock">Brake pads & rotors - front booked at 2 flat-rate h</span></td><td id="rClock">2.3 h</td></tr>
+          <tr class="minor"><td>Technician labor cost (clock h × SETUP) <span class="det" id="dTech">2.3 h × $32.00/hr</span></td><td id="rTech">$73.60</td></tr>
+          <tr class="minor"><td>Card fees (your quote × SETUP %) <span class="det" id="dCardFees">$599.00 × 2.6%</span></td><td id="rCardFees">$15.57</td></tr>
+          <tr class="floor"><td>BREAK-EVEN COST (profit = $0)</td><td id="rBreakEven">$274.17</td></tr>
+          <tr><td>RECOMMENDED QUOTE (target margin, rounded up to $5) <span class="det" id="dRec">break-even ÷ (1 − 40%), rounded up to $5</span></td><td id="rRec">$460.00</td></tr>
+          <tr class="sum"><td>PROFIT ON YOUR QUOTE</td><td id="rProfit">$324.83</td></tr>
+          <tr><td>PROFIT PER BILLED HOUR <span class="det" id="dPph">$324.83 ÷ 2 flat-rate h</span></td><td id="rPph">$162.42</td></tr>
+          <tr class="minor"><td>Profit margin on your quote</td><td id="rMargin">54.2%</td></tr>
+          <tr><td>TECHNICIAN EFFICIENCY (flat-rate ÷ clock) <span class="det" id="dEff">2 flat-rate h ÷ 2.3 clock h</span></td><td id="rEff">87.0%</td></tr>
+          <tr><td>PARTS MARGIN % (matrix) <span class="det" id="dPartsMargin">($314.50 − $185.00) ÷ $314.50</span></td><td id="rPartsMargin">41.2%</td></tr>
+          <tr class="minor"><td>Quote vs recommended (gap)</td><td id="rGap">+$139.00</td></tr>
+          <tr class="minor"><td>Quote vs list price (gap)</td><td id="rGapList">+$19.50</td></tr>
+          <tr class="minor"><td>DEPOSIT DUE NOW (SETUP %) <span class="det" id="dDeposit">30% of the quote</span></td><td id="rDeposit">$179.70</td></tr>
+          <tr class="minor"><td>Balance due at job completion</td><td id="rBalance">$419.30</td></tr>
+          <tr class="minor"><td>Tax set-aside (SETUP % of profit) <span class="det" id="dTax">25% of profit</span></td><td id="rTax">$81.21</td></tr>
+          <tr class="minor"><td>Profit after tax set-aside <span class="det" id="dMinEff">efficiency above your 85% minimum</span></td><td id="rAfterTax">$243.62</td></tr>
+        </tbody>
+      </table>
+      <div class="check">
+        <div class="verdict warn" id="verdict" aria-live="polite">At or above target — Break-even $274.17, profit $324.83 (54.2%, $162.42 a billed hour). Efficiency 87.0% (min 85%). Parts margin 41.2% (alert under 30%). Recommended quote $460.00 (+$139.00 vs your quote). List price $579.50 (+$19.50).</div>
+      </div>
+    </section>
+  </div>
+
+  <aside class="cta" aria-labelledby="cta-h">
+    <div class="kicker">Full spreadsheet · Google Sheets &amp; Excel</div>
+    <h2 id="cta-h">Want the full 10-tab Google Sheets &amp; Excel OS (Labor Matrix, Estimate, Repair Orders, Parts Log &amp; Annual)?</h2>
+    <p>This calculator prices one repair order. The <b>Auto Repair &amp; Mechanic Shop Profit OS</b> runs the whole shop: a 20-job flat-rate labor matrix, a 6-tier parts markup matrix, a repair-order log with technician clock hours and efficiency, a parts log with real invoice cost vs billed, expenses, invoices with overdue alerts and an annual profit and tax set-aside summary.</p>
+    <ul class="ticks">
+      <li>10 linked tabs: START HERE, DASHBOARD, SETUP, LABOR_MATRIX, ESTIMATE, REPAIR_ORDERS, PARTS_LOG, EXPENSES, INVOICES, ANNUAL</li>
+      <li>Works in Google Sheets and Microsoft Excel — no macros, no subscription</li>
+      <li>Instant download: .xlsx + plain-English PDF guide, with Ironwood Auto Repair's July sample month filled in</li>
+    </ul>
+    <div class="btnrow">
+      <a class="btn primary" id="cta-gumroad" href="https://ledgerkitdesign.gumroad.com/l/auto-repair-mechanic-shop-profit-os/LAUNCH30" target="_blank" rel="noopener">Get it on Gumroad — $12.60</a>
+    </div>
+    <p class="fine"><s>$18</s> <b>$12.60</b> with 30% off code <code>LAUNCH30</code> on Gumroad · Instant digital download.</p>
+  </aside>
+
+  <p class="upsell" id="upsell-bundle"><b>Want the whole spreadsheet library?</b> The <a href="https://ledgerkitdesign.gumroad.com/l/complete-28-spreadsheet-all-access-vault/LAUNCH30" target="_blank" rel="noopener">Complete 28-Spreadsheet All-Access Vault (28 spreadsheets)</a> covers every LedgerKit edition from cleaning to wedding budgets (A1–A28) — <s>$129</s> <b>$90.30</b> with code <code>LAUNCH30</code> (save 82% vs $504 separately). This auto-repair spreadsheet is sold separately and is not part of that vault.</p>
+
+  <section class="section" aria-labelledby="how-h">
+    <h2 id="how-h">How the auto repair estimate calculator works</h2>
+    <div class="explain">
+      <div><b>1 · Flat-rate labor and the parts matrix</b><span>Pick the job from the labor matrix for its flat-rate (book) hours: Brake pads &amp; rotors - front is 2.0 h. Labor charge = flat-rate hours × shop labor rate (2.0 × $125 = $250.00). Parts price comes from the 6-tier markup matrix by parts cost band: $185 falls in the $100.01–$200 band at ×1.70, so $185.00 × 1.70 = $314.50 (a 41.2% gross margin).</span></div>
+      <div><b>2 · Shop supplies and the list price</b><span>Shop supplies = labor charge × 6% = $15.00. LIST PRICE = labor + parts price + shop supplies = $250.00 + $314.50 + $15.00 = $579.50. That is what the rate card and markup matrix say the job is worth — your quote of $599 sits $19.50 above it.</span></div>
+      <div><b>3 · True costs, break-even and the verdict</b><span>Technician labor = clock hours × tech cost ($32/hr × 2.3 h = $73.60), parts cost $185.00 and card fees = quote × 2.6% ($15.57) → BREAK-EVEN COST $274.17. RECOMMENDED QUOTE = break-even ÷ (1 − 40% target), rounded up to $5 = $460. PROFIT = quote − break-even = $324.83; profit per billed hour = $324.83 ÷ 2.0 flat-rate hours = $162.42. Technician efficiency = flat-rate hours ÷ clock hours (2.0 ÷ 2.3 = 87.0%); parts margin = (parts price − parts cost) ÷ parts price (41.2%).</span></div>
+    </div>
+    <pre class="formula">Labor charge               = ROUND(flat-rate hours × shop labor rate, 2)
+Parts markup x             = MATRIX LOOKUP(parts cost band: up to $25 ×2.50 ... over $400 ×1.45)
+Parts price (matrix)       = ROUND(parts cost × parts markup x, 2)
+Shop supplies              = ROUND(labor charge × SETUP supplies %, 2)
+LIST PRICE                 = labor charge + parts price + shop supplies
+Technician labor cost      = ROUND(clock hours × SETUP technician $/hr, 2)
+Card fees                  = ROUND(your quote × SETUP card %, 2)
+BREAK-EVEN COST            = technician labor + parts cost + card fees
+RECOMMENDED QUOTE          = ROUNDUP(BREAK-EVEN COST ÷ (1 − target margin) ÷ 5, 0) × 5
+PROFIT                     = your quote − BREAK-EVEN COST
+Profit per billed hour     = PROFIT ÷ flat-rate hours
+Profit margin              = PROFIT ÷ your quote
+TECHNICIAN EFFICIENCY      = flat-rate hours ÷ clock hours
+PARTS MARGIN               = (parts price − parts cost) ÷ parts price
+Verdict                    = Below break-even if profit ≤ 0 · Parts margin alert if parts margin &lt; alert % · Low efficiency if efficiency &lt; minimum · Below target margin if margin &lt; target · otherwise At or above target</pre>
+    <p class="note">Estimates only. Labor rates, parts pricing, warranty rules and local tax vary — use your own numbers. The defaults reproduce the ESTIMATE, LABOR_MATRIX and SETUP tabs of the Auto Repair &amp; Mechanic Shop Profit OS (Ironwood Auto Repair): Brake pads &amp; rotors - front, 2.3 clock hours, $185 parts cost, a $599 quote, $125/hr shop labor rate, $32/hr technician cost, a 30% parts margin alert, a 40% target margin, 6% shop supplies, 2.6% card fees, a 30% deposit, a 25% tax set-aside and an 85% minimum technician efficiency.</p>
+  </section>
+
+  <section class="section" aria-labelledby="example-h">
+    <h2 id="example-h">Worked example: front brake pads &amp; rotors at $599</h2>
+    <p>Take the calculator's default job: Brake pads &amp; rotors - front from the labor matrix (J-03) at 2.0 flat-rate hours, 2.3 clock hours, $185 of parts and a $599 quote.</p>
+    <table class="breakdown">
+      <caption>Ironwood Auto Repair — the ESTIMATE tab, line by line</caption>
+      <tbody>
+        <tr><td><b>Line</b></td><td><b>Math</b></td><td><b>Amount</b></td></tr>
+        <tr><td>Flat-rate hours (LABOR_MATRIX)</td><td>J-03 Brake pads &amp; rotors - front</td><td>2.0 h</td></tr>
+        <tr><td>Labor charge</td><td>2.0 × $125.00</td><td>$250.00</td></tr>
+        <tr><td>Parts cost</td><td>input</td><td>$185.00</td></tr>
+        <tr><td>Parts markup x (matrix)</td><td>$100.01–$200 band</td><td>1.70x</td></tr>
+        <tr><td>Parts price (matrix)</td><td>$185.00 × 1.70</td><td>$314.50</td></tr>
+        <tr><td>Shop supplies</td><td>$250.00 × 6%</td><td>$15.00</td></tr>
+        <tr class="sum"><td><b>LIST PRICE (labor + parts + supplies)</b></td><td>$250.00 + $314.50 + $15.00</td><td><b>$579.50</b></td></tr>
+        <tr><td>Technician clock hours</td><td>input</td><td>2.3 h</td></tr>
+        <tr><td>Technician labor cost</td><td>2.3 × $32.00</td><td>$73.60</td></tr>
+        <tr><td>Card fees</td><td>$599.00 × 2.6%</td><td>$15.57</td></tr>
+        <tr class="floor"><td><b>BREAK-EVEN COST</b></td><td>$73.60 + $185.00 + $15.57</td><td><b>$274.17</b></td></tr>
+        <tr><td>Recommended quote (40% target)</td><td>$274.17 ÷ 0.60 = $456.95 → $460</td><td>$460</td></tr>
+        <tr class="sum"><td><b>PROFIT ON YOUR QUOTE</b></td><td>$599.00 − $274.17</td><td><b>$324.83</b></td></tr>
+        <tr><td>Profit per billed hour</td><td>$324.83 ÷ 2.0 h</td><td>$162.42</td></tr>
+        <tr><td>Profit margin</td><td>$324.83 ÷ $599.00</td><td>54.2%</td></tr>
+        <tr><td>Technician efficiency</td><td>2.0 ÷ 2.3</td><td>87.0%</td></tr>
+        <tr><td>Parts margin</td><td>($314.50 − $185.00) ÷ $314.50</td><td>41.2%</td></tr>
+        <tr><td>Quote vs recommended (gap)</td><td>$599.00 − $460.00</td><td>+$139.00</td></tr>
+        <tr><td>Quote vs list price (gap)</td><td>$599.00 − $579.50</td><td>+$19.50</td></tr>
+        <tr><td>Deposit due now (30%)</td><td>$599.00 × 30%</td><td>$179.70</td></tr>
+        <tr><td>Balance due at completion</td><td>$599.00 − $179.70</td><td>$419.30</td></tr>
+        <tr><td>Tax set-aside (25%)</td><td>$324.83 × 25%</td><td>$81.21</td></tr>
+        <tr><td>Profit after tax set-aside</td><td>$324.83 − $81.21</td><td>$243.62</td></tr>
+        <tr class="sum"><td><b>Quote verdict</b></td><td>efficiency 87.0% ≥ 85% · parts margin 41.2% ≥ 30% · margin 54.2% ≥ 40%</td><td><b>At or above target</b></td></tr>
+      </tbody>
+    </table>
+    <p>The $599 quote clears the 40% target comfortably (54.2%), sits $139 above the $460 recommended quote and $19.50 above the $579.50 list price. The tech beat book time slightly — 2.3 clock hours against 2.0 flat-rate hours is 87.0% efficiency, above the 85% minimum — and the part carries a 41.2% margin, well over the 30% alert line. If clock hours ran to 2.6 the job would still make $315.23, but efficiency would drop to 76.9% and the verdict would flip to Low efficiency.</p>
+  </section>
+
+  <section class="section" aria-labelledby="matrix-h">
+    <h2 id="matrix-h">The 20-job labor matrix — flat-rate hours and parts at a $125 shop rate</h2>
+    <table class="breakdown">
+      <caption>LABOR_MATRIX (A31) — flat-rate (book) hours, typical parts cost, labor charge, matrix parts price and typical job total</caption>
+      <tbody>
+        <tr><td><b>Code</b></td><td><b>Job / service</b></td><td><b>Category</b></td><td><b>Flat-rate h</b></td><td><b>Typical parts cost</b></td><td><b>Labor charge</b></td><td><b>Parts price (matrix)</b></td><td><b>Typical job total</b></td></tr>
+          <tr><td>J-01</td><td>Oil & filter change</td><td>Maintenance</td><td>0.4 h</td><td>$38.00</td><td>$50.00</td><td>$83.60</td><td>$133.60</td></tr>
+          <tr><td>J-02</td><td>Tire rotation & balance</td><td>Tires</td><td>0.5 h</td><td>$12.00</td><td>$62.50</td><td>$30.00</td><td>$92.50</td></tr>
+          <tr><td>J-03</td><td>Brake pads & rotors - front</td><td>Brakes</td><td>2.0 h</td><td>$185.00</td><td>$250.00</td><td>$314.50</td><td>$564.50</td></tr>
+          <tr><td>J-04</td><td>Brake pads & rotors - rear</td><td>Brakes</td><td>1.8 h</td><td>$160.00</td><td>$225.00</td><td>$272.00</td><td>$497.00</td></tr>
+          <tr><td>J-05</td><td>Brake fluid flush</td><td>Brakes</td><td>0.6 h</td><td>$22.00</td><td>$75.00</td><td>$55.00</td><td>$130.00</td></tr>
+          <tr><td>J-06</td><td>Battery replacement</td><td>Electrical</td><td>0.5 h</td><td>$175.00</td><td>$62.50</td><td>$297.50</td><td>$360.00</td></tr>
+          <tr><td>J-07</td><td>Alternator replacement</td><td>Electrical</td><td>2.2 h</td><td>$240.00</td><td>$275.00</td><td>$372.00</td><td>$647.00</td></tr>
+          <tr><td>J-08</td><td>Starter replacement</td><td>Electrical</td><td>2.0 h</td><td>$210.00</td><td>$250.00</td><td>$325.50</td><td>$575.50</td></tr>
+          <tr><td>J-09</td><td>Spark plugs & ignition coil</td><td>Engine</td><td>1.5 h</td><td>$145.00</td><td>$187.50</td><td>$246.50</td><td>$434.00</td></tr>
+          <tr><td>J-10</td><td>Timing belt & water pump</td><td>Engine</td><td>5.5 h</td><td>$420.00</td><td>$687.50</td><td>$609.00</td><td>$1,296.50</td></tr>
+          <tr><td>J-11</td><td>Head gasket replacement</td><td>Engine</td><td>14.0 h</td><td>$650.00</td><td>$1,750.00</td><td>$942.50</td><td>$2,692.50</td></tr>
+          <tr><td>J-12</td><td>Water pump replacement</td><td>Cooling</td><td>3.2 h</td><td>$140.00</td><td>$400.00</td><td>$238.00</td><td>$638.00</td></tr>
+          <tr><td>J-13</td><td>Radiator replacement</td><td>Cooling</td><td>2.6 h</td><td>$280.00</td><td>$325.00</td><td>$434.00</td><td>$759.00</td></tr>
+          <tr><td>J-14</td><td>A/C recharge & leak check</td><td>Cooling</td><td>1.3 h</td><td>$95.00</td><td>$162.50</td><td>$180.50</td><td>$343.00</td></tr>
+          <tr><td>J-15</td><td>Transmission fluid service</td><td>Transmission</td><td>1.2 h</td><td>$120.00</td><td>$150.00</td><td>$204.00</td><td>$354.00</td></tr>
+          <tr><td>J-16</td><td>Clutch replacement</td><td>Transmission</td><td>7.0 h</td><td>$620.00</td><td>$875.00</td><td>$899.00</td><td>$1,774.00</td></tr>
+          <tr><td>J-17</td><td>Strut & shock pair</td><td>Suspension</td><td>3.0 h</td><td>$340.00</td><td>$375.00</td><td>$527.00</td><td>$902.00</td></tr>
+          <tr><td>J-18</td><td>Wheel alignment (4-wheel)</td><td>Tires</td><td>0.8 h</td><td>$0.00</td><td>$100.00</td><td>$0.00</td><td>$100.00</td></tr>
+          <tr><td>J-19</td><td>Check-engine diagnostic</td><td>Diagnostics</td><td>1.0 h</td><td>$0.00</td><td>$125.00</td><td>$0.00</td><td>$125.00</td></tr>
+          <tr><td>J-20</td><td>Catalytic converter replacement</td><td>Exhaust</td><td>1.9 h</td><td>$520.00</td><td>$237.50</td><td>$754.00</td><td>$991.50</td></tr>
+      </tbody>
+    </table>
+    <p>Every labor charge is flat-rate hours × $125: an oil &amp; filter change bills 0.4 h = $50.00, a timing belt &amp; water pump 5.5 h = $687.50 and a head gasket 14.0 h = $1,750.00. The typical job total is labor + matrix parts price before shop supplies and card fees.</p>
+    <h3>The 6-tier parts markup matrix</h3>
+    <table class="breakdown">
+      <caption>LABOR_MATRIX — parts cost band → markup multiplier and the gross margin it implies</caption>
+      <tbody>
+        <tr><td><b>Code</b></td><td><b>Parts cost band</b></td><td><b>Up to $</b></td><td><b>Markup x</b></td><td><b>Gross margin %</b></td><td><b>Note</b></td></tr>
+          <tr><td>P-01</td><td>Up to $25</td><td>$25</td><td>2.50x</td><td>60.0%</td><td>Small parts, filters, fluids - highest markup</td></tr>
+          <tr><td>P-02</td><td>$25.01 - $50</td><td>$50</td><td>2.20x</td><td>54.5%</td><td>Sensors, belts, small kits</td></tr>
+          <tr><td>P-03</td><td>$50.01 - $100</td><td>$100</td><td>1.90x</td><td>47.4%</td><td>Pumps, pads, small assemblies</td></tr>
+          <tr><td>P-04</td><td>$100.01 - $200</td><td>$200</td><td>1.70x</td><td>41.2%</td><td>Batteries, alternators, most repair parts</td></tr>
+          <tr><td>P-05</td><td>$200.01 - $400</td><td>$400</td><td>1.55x</td><td>35.5%</td><td>Radiators, struts, larger assemblies</td></tr>
+          <tr><td>P-06</td><td>Over $400</td><td>No cap</td><td>1.45x</td><td>31.0%</td><td>Clutches, engines, transmissions, big-ticket parts</td></tr>
+      </tbody>
+    </table>
+    <p>Small parts carry the highest multiplier and big-ticket parts the lowest: a $38 oil filter and oil sells at ×2.20 = $83.60 (54.5% margin) while a $620 clutch kit sells at ×1.45 = $899.00 (31.0%). The default $185 brake job sits in the middle band at ×1.70 = $314.50. Every tier stays above the 30% parts margin alert when the matrix price is billed — the alert fires when someone price-matches the part down.</p>
+    <table class="breakdown">
+      <caption>When a part sells under the matrix — cost, matrix price, sold price, parts profit and the Parts margin alert</caption>
+      <tbody>
+        <tr><td><b>Part</b></td><td><b>Cost</b></td><td><b>Markup x</b></td><td><b>Matrix price</b></td><td><b>Sold price</b></td><td><b>Parts profit</b></td><td><b>Margin</b></td><td><b>Alert</b></td></tr>
+          <tr><td>Oil filter + 5 qt synthetic</td><td>$38.00</td><td>2.20x</td><td>$83.60</td><td>$83.60</td><td>$45.60</td><td>54.5%</td><td>OK</td></tr>
+          <tr><td>Ceramic brake pads - front</td><td>$78.00</td><td>1.90x</td><td>$148.20</td><td>$148.20</td><td>$70.20</td><td>47.4%</td><td>OK</td></tr>
+          <tr><td>AGM battery - Group 35</td><td>$175.00</td><td>1.70x</td><td>$297.50</td><td>$297.50</td><td>$122.50</td><td>41.2%</td><td>OK</td></tr>
+          <tr><td>Alternator 160A (reman)</td><td>$240.00</td><td>1.55x</td><td>$372.00</td><td>$372.00</td><td>$132.00</td><td>35.5%</td><td>OK</td></tr>
+          <tr><td>Radiator</td><td>$280.00</td><td>1.55x</td><td>$434.00</td><td>$434.00</td><td>$154.00</td><td>35.5%</td><td>OK</td></tr>
+          <tr><td>Catalytic converter (direct-fit)</td><td>$520.00</td><td>1.45x</td><td>$754.00</td><td>$640.00</td><td>$120.00</td><td>18.8%</td><td>Parts margin alert</td></tr>
+          <tr><td>Clutch kit + flywheel bolts</td><td>$620.00</td><td>1.45x</td><td>$899.00</td><td>$899.00</td><td>$279.00</td><td>31.0%</td><td>OK</td></tr>
+          <tr><td>Brake pads - rear (price-matched)</td><td>$62.00</td><td>1.90x</td><td>$117.80</td><td>$70.00</td><td>$8.00</td><td>11.4%</td><td>Parts margin alert</td></tr>
+      </tbody>
+    </table>
+    <p class="note">A fleet price match or a competitor beat drops the parts margin under 30% — the $62 rear pad set sold at $70 is an 11.4% margin and reads Parts margin alert. Either the labor line carries that job or the part goes back to matrix price.</p>
+  </section>
+
+  <section class="section" aria-labelledby="alljobs-h">
+    <h2 id="alljobs-h">Every job priced at matrix — list price, break-even and profit per billed hour</h2>
+    <p>Each row puts that job on the estimate at its book time (100% efficiency), its typical parts cost, its matrix parts price, 6% supplies, $32/hr technician cost, 2.6% card fees and a quote equal to its list price:</p>
+    <table class="breakdown">
+      <caption>All 20 jobs — labor, matrix parts price, supplies, list price, break-even, profit at list price, margin and profit per billed hour</caption>
+      <tbody>
+        <tr><td><b>Code</b></td><td><b>Job / service</b></td><td><b>Category</b></td><td><b>Flat-rate h</b></td><td><b>Labor</b></td><td><b>Markup</b></td><td><b>Parts price</b></td><td><b>Supplies</b></td><td><b>List price</b></td><td><b>Break-even</b></td><td><b>Profit at list</b></td><td><b>Margin</b></td><td><b>Profit / billed h</b></td><td><b>Verdict</b></td></tr>
+          <tr><td>J-01</td><td>Oil & filter change</td><td>Maintenance</td><td>0.4 h</td><td>$50.00</td><td>2.20x</td><td>$83.60</td><td>$3.00</td><td>$136.60</td><td>$54.35</td><td>$82.25</td><td>60.2%</td><td>$205.63</td><td>At or above target</td></tr>
+          <tr><td>J-02</td><td>Tire rotation & balance</td><td>Tires</td><td>0.5 h</td><td>$62.50</td><td>2.50x</td><td>$30.00</td><td>$3.75</td><td>$96.25</td><td>$30.50</td><td>$65.75</td><td>68.3%</td><td>$131.50</td><td>At or above target</td></tr>
+          <tr><td>J-03</td><td>Brake pads & rotors - front</td><td>Brakes</td><td>2.0 h</td><td>$250.00</td><td>1.70x</td><td>$314.50</td><td>$15.00</td><td>$579.50</td><td>$264.07</td><td>$315.43</td><td>54.4%</td><td>$157.72</td><td>At or above target</td></tr>
+          <tr><td>J-04</td><td>Brake pads & rotors - rear</td><td>Brakes</td><td>1.8 h</td><td>$225.00</td><td>1.70x</td><td>$272.00</td><td>$13.50</td><td>$510.50</td><td>$230.87</td><td>$279.63</td><td>54.8%</td><td>$155.35</td><td>At or above target</td></tr>
+          <tr><td>J-05</td><td>Brake fluid flush</td><td>Brakes</td><td>0.6 h</td><td>$75.00</td><td>2.50x</td><td>$55.00</td><td>$4.50</td><td>$134.50</td><td>$44.70</td><td>$89.80</td><td>66.8%</td><td>$149.67</td><td>At or above target</td></tr>
+          <tr><td>J-06</td><td>Battery replacement</td><td>Electrical</td><td>0.5 h</td><td>$62.50</td><td>1.70x</td><td>$297.50</td><td>$3.75</td><td>$363.75</td><td>$200.46</td><td>$163.29</td><td>44.9%</td><td>$326.58</td><td>At or above target</td></tr>
+          <tr><td>J-07</td><td>Alternator replacement</td><td>Electrical</td><td>2.2 h</td><td>$275.00</td><td>1.55x</td><td>$372.00</td><td>$16.50</td><td>$663.50</td><td>$327.65</td><td>$335.85</td><td>50.6%</td><td>$152.66</td><td>At or above target</td></tr>
+          <tr><td>J-08</td><td>Starter replacement</td><td>Electrical</td><td>2.0 h</td><td>$250.00</td><td>1.55x</td><td>$325.50</td><td>$15.00</td><td>$590.50</td><td>$289.35</td><td>$301.15</td><td>51.0%</td><td>$150.58</td><td>At or above target</td></tr>
+          <tr><td>J-09</td><td>Spark plugs & ignition coil</td><td>Engine</td><td>1.5 h</td><td>$187.50</td><td>1.70x</td><td>$246.50</td><td>$11.25</td><td>$445.25</td><td>$204.58</td><td>$240.67</td><td>54.1%</td><td>$160.45</td><td>At or above target</td></tr>
+          <tr><td>J-10</td><td>Timing belt & water pump</td><td>Engine</td><td>5.5 h</td><td>$687.50</td><td>1.45x</td><td>$609.00</td><td>$41.25</td><td>$1,337.75</td><td>$630.78</td><td>$706.97</td><td>52.8%</td><td>$128.54</td><td>At or above target</td></tr>
+          <tr><td>J-11</td><td>Head gasket replacement</td><td>Engine</td><td>14.0 h</td><td>$1,750.00</td><td>1.45x</td><td>$942.50</td><td>$105.00</td><td>$2,797.50</td><td>$1,170.74</td><td>$1,626.76</td><td>58.2%</td><td>$116.20</td><td>At or above target</td></tr>
+          <tr><td>J-12</td><td>Water pump replacement</td><td>Cooling</td><td>3.2 h</td><td>$400.00</td><td>1.70x</td><td>$238.00</td><td>$24.00</td><td>$662.00</td><td>$259.61</td><td>$402.39</td><td>60.8%</td><td>$125.75</td><td>At or above target</td></tr>
+          <tr><td>J-13</td><td>Radiator replacement</td><td>Cooling</td><td>2.6 h</td><td>$325.00</td><td>1.55x</td><td>$434.00</td><td>$19.50</td><td>$778.50</td><td>$383.44</td><td>$395.06</td><td>50.7%</td><td>$151.95</td><td>At or above target</td></tr>
+          <tr><td>J-14</td><td>A/C recharge & leak check</td><td>Cooling</td><td>1.3 h</td><td>$162.50</td><td>1.90x</td><td>$180.50</td><td>$9.75</td><td>$352.75</td><td>$145.77</td><td>$206.98</td><td>58.7%</td><td>$159.22</td><td>At or above target</td></tr>
+          <tr><td>J-15</td><td>Transmission fluid service</td><td>Transmission</td><td>1.2 h</td><td>$150.00</td><td>1.70x</td><td>$204.00</td><td>$9.00</td><td>$363.00</td><td>$167.84</td><td>$195.16</td><td>53.8%</td><td>$162.63</td><td>At or above target</td></tr>
+          <tr><td>J-16</td><td>Clutch replacement</td><td>Transmission</td><td>7.0 h</td><td>$875.00</td><td>1.45x</td><td>$899.00</td><td>$52.50</td><td>$1,826.50</td><td>$891.49</td><td>$935.01</td><td>51.2%</td><td>$133.57</td><td>At or above target</td></tr>
+          <tr><td>J-17</td><td>Strut & shock pair</td><td>Suspension</td><td>3.0 h</td><td>$375.00</td><td>1.55x</td><td>$527.00</td><td>$22.50</td><td>$924.50</td><td>$460.04</td><td>$464.46</td><td>50.2%</td><td>$154.82</td><td>At or above target</td></tr>
+          <tr><td>J-18</td><td>Wheel alignment (4-wheel)</td><td>Tires</td><td>0.8 h</td><td>$100.00</td><td>2.50x</td><td>$0.00</td><td>$6.00</td><td>$106.00</td><td>$28.36</td><td>$77.64</td><td>73.2%</td><td>$97.05</td><td>At or above target</td></tr>
+          <tr><td>J-19</td><td>Check-engine diagnostic</td><td>Diagnostics</td><td>1.0 h</td><td>$125.00</td><td>2.50x</td><td>$0.00</td><td>$7.50</td><td>$132.50</td><td>$35.45</td><td>$97.05</td><td>73.2%</td><td>$97.05</td><td>At or above target</td></tr>
+          <tr><td>J-20</td><td>Catalytic converter replacement</td><td>Exhaust</td><td>1.9 h</td><td>$237.50</td><td>1.45x</td><td>$754.00</td><td>$14.25</td><td>$1,005.75</td><td>$606.95</td><td>$398.80</td><td>39.7%</td><td>$209.89</td><td>Below target margin</td></tr>
+      </tbody>
+    </table>
+    <p>The battery replacement earns the most per billed hour ($326.58): a high-markup part on 0.5 flat-rate hours. The head gasket at 14.0 h earns the most profit dollars at list price ($1,626.76). One job lands Below target margin at its matrix list price — the $520 catalytic converter at ×1.45 sells for $754.00, lists at $1,005.75 and earns 39.7% at book time; the $1,015 recommended quote clears the 40% target. Parts price matches are the other way a job slips — sell that converter at $640 and its parts margin falls to 18.8%, a Parts margin alert.</p>
+  </section>
+
+  <section class="section" aria-labelledby="sens-h">
+    <h2 id="sens-h">Quote sensitivity, clock hours and target margin</h2>
+    <p>Hold the costs at the default and change only your quote. Card fees are 2.6% of the quote, so the break-even moves slightly with the price:</p>
+    <table class="breakdown">
+      <caption>Your quote vs card fees, break-even, profit, margin, profit per billed hour and verdict</caption>
+      <tbody>
+        <tr><td><b>Your quote</b></td><td><b>Card fees</b></td><td><b>Break-even cost</b></td><td><b>Profit</b></td><td><b>Margin</b></td><td><b>Profit / billed h</b></td><td><b>Verdict</b></td></tr>
+          <tr><td>$250.00</td><td>$6.50</td><td>$265.10</td><td>−$15.10</td><td>−6.0%</td><td>−$7.55</td><td>Below break-even</td></tr>
+          <tr><td>$400.00</td><td>$10.40</td><td>$269.00</td><td>$131.00</td><td>32.8%</td><td>$65.50</td><td>Below target margin</td></tr>
+          <tr><td>$460.00</td><td>$11.96</td><td>$270.56</td><td>$189.44</td><td>41.2%</td><td>$94.72</td><td>At or above target</td></tr>
+          <tr><td>$579.50</td><td>$15.07</td><td>$273.67</td><td>$305.83</td><td>52.8%</td><td>$152.92</td><td>At or above target</td></tr>
+          <tr><td>$599.00</td><td>$15.57</td><td>$274.17</td><td>$324.83</td><td>54.2%</td><td>$162.42</td><td>At or above target</td></tr>
+          <tr><td>$650.00</td><td>$16.90</td><td>$275.50</td><td>$374.50</td><td>57.6%</td><td>$187.25</td><td>At or above target</td></tr>
+          <tr><td>$700.00</td><td>$18.20</td><td>$276.80</td><td>$423.20</td><td>60.5%</td><td>$211.60</td><td>At or above target</td></tr>
+      </tbody>
+    </table>
+    <p>A $250 quote is below the $265.10 break-even (Below break-even); $400 makes $131.00 but only a 32.8% margin (Below target margin). From the $460 recommended quote up, the estimate reads At or above target — the $579.50 list price earns $305.83 (52.8%) and the $599 quote $324.83 (54.2%).</p>
+    <p>Now change only the technician's clock hours — they drive the labor cost and the efficiency verdict:</p>
+    <table class="breakdown">
+      <caption>Clock hours vs technician labor cost, break-even, profit, margin, technician efficiency, profit per billed hour and verdict ($599 quote, 2.0 flat-rate h)</caption>
+      <tbody>
+        <tr><td><b>Clock hours</b></td><td><b>Technician labor</b></td><td><b>Break-even cost</b></td><td><b>Profit</b></td><td><b>Margin</b></td><td><b>Efficiency</b></td><td><b>Profit / billed h</b></td><td><b>Verdict</b></td></tr>
+          <tr><td>1.5 h</td><td>$48.00</td><td>$248.57</td><td>$350.43</td><td>58.5%</td><td>133.3%</td><td>$175.22</td><td>At or above target</td></tr>
+          <tr><td>2.0 h</td><td>$64.00</td><td>$264.57</td><td>$334.43</td><td>55.8%</td><td>100.0%</td><td>$167.22</td><td>At or above target</td></tr>
+          <tr><td>2.3 h</td><td>$73.60</td><td>$274.17</td><td>$324.83</td><td>54.2%</td><td>87.0%</td><td>$162.42</td><td>At or above target</td></tr>
+          <tr><td>2.6 h</td><td>$83.20</td><td>$283.77</td><td>$315.23</td><td>52.6%</td><td>76.9%</td><td>$157.62</td><td>Low efficiency</td></tr>
+          <tr><td>3.0 h</td><td>$96.00</td><td>$296.57</td><td>$302.43</td><td>50.5%</td><td>66.7%</td><td>$151.22</td><td>Low efficiency</td></tr>
+          <tr><td>3.5 h</td><td>$112.00</td><td>$312.57</td><td>$286.43</td><td>47.8%</td><td>57.1%</td><td>$143.22</td><td>Low efficiency</td></tr>
+      </tbody>
+    </table>
+    <p>At 1.5 clock hours (133.3% efficiency) the $599 quote earns $175.22 a billed hour; at 2.6 hours efficiency drops to 76.9% and the verdict flips to Low efficiency. A seized bolt that adds 0.3 clock hours costs $9.60 of technician time but the bigger warning is the efficiency flag — flat-rate hours are what the customer is billed.</p>
+    <p>And change only the target profit margin:</p>
+    <table class="breakdown">
+      <caption>Target margin vs recommended quote, gap to your $599 quote, margin at $599, profit per billed hour and verdict</caption>
+      <tbody>
+        <tr><td><b>Target margin</b></td><td><b>Recommended quote</b></td><td><b>Gap vs $599 quote</b></td><td><b>Margin at $599</b></td><td><b>Profit / billed h</b></td><td><b>Verdict at $599</b></td></tr>
+          <tr><td>25%</td><td>$370</td><td>+$229.00</td><td>54.2%</td><td>$162.42</td><td>At or above target</td></tr>
+          <tr><td>30%</td><td>$395</td><td>+$204.00</td><td>54.2%</td><td>$162.42</td><td>At or above target</td></tr>
+          <tr><td>35%</td><td>$425</td><td>+$174.00</td><td>54.2%</td><td>$162.42</td><td>At or above target</td></tr>
+          <tr><td>40%</td><td>$460</td><td>+$139.00</td><td>54.2%</td><td>$162.42</td><td>At or above target</td></tr>
+          <tr><td>45%</td><td>$500</td><td>+$99.00</td><td>54.2%</td><td>$162.42</td><td>At or above target</td></tr>
+          <tr><td>50%</td><td>$550</td><td>+$49.00</td><td>54.2%</td><td>$162.42</td><td>At or above target</td></tr>
+      </tbody>
+    </table>
+    <p class="note">The recommended quote uses the break-even at the quote shown; the margin and verdict columns hold your $599 quote. At a 25% target the floor is $370; at 50% it is $550 — still under the $599 quote and a 54.2% margin.</p>
+  </section>
+
+  <section class="section" aria-labelledby="faq-h">
+    <h2 id="faq-h">Auto repair estimate, parts markup and technician efficiency FAQ</h2>
+    <details>
+      <summary>How do I price an auto repair job from flat-rate hours and parts?</summary>
+      <p>Pick the job from the 20-job labor matrix to get its flat-rate (book) hours and multiply by your shop labor rate: Brake pads & rotors - front is 2.0 flat-rate hours × $125 = $250.00 of labor. Price the part from the 6-tier markup matrix: $185 of parts costs falls in the $100.01-$200 band at ×1.70, so $314.50. Shop supplies are 6% of the labor line ($15.00). LIST PRICE = $250.00 + $314.50 + $15.00 = $579.50. The default $599 quote is $19.50 above the list price.</p>
+    </details>
+    <details>
+      <summary>How does the 6-tier parts markup matrix work?</summary>
+      <p>Parts cost decides the multiplier: up to $25 ×2.50, $25.01-$50 ×2.20, $50.01-$100 ×1.90, $100.01-$200 ×1.70, $200.01-$400 ×1.55 and over $400 ×1.45. Small parts carry the highest markup. In gross margin terms that is 60.0%, 54.5%, 47.4%, 41.2%, 35.5% and 31.0%. A $38 oil filter and oil sells at ×2.20 = $83.60; a $520 catalytic converter at ×1.45 = $754.00; the default $185 brake job at ×1.70 = $314.50 (a 41.2% margin).</p>
+    </details>
+    <details>
+      <summary>What is technician efficiency and what does Low efficiency mean?</summary>
+      <p>Technician efficiency = flat-rate (book) hours ÷ clock hours — 100% means the job took exactly book time. On the default job 2.0 flat-rate hours ÷ 2.3 clock hours = 87.0%, above the 85% minimum. When efficiency falls under the minimum the estimate verdict reads Low efficiency: at 2.6 clock hours it is 76.9%, at 3.0 hours 66.7%. The clock hours are what you pay the tech for ($32/hr × 2.3 h = $73.60); the flat-rate hours are what the customer is billed.</p>
+    </details>
+    <details>
+      <summary>What is a Parts margin alert?</summary>
+      <p>Parts margin = (parts price − parts cost) ÷ parts price. When it drops under the SETUP alert line (30% by default) the estimate or repair order is flagged Parts margin alert — usually a price match or a fleet deal. The default job is at 41.2% (($314.50 − $185.00) ÷ $314.50), safely above. A $62 pad set sold for $70 is a 11.4% margin and reads Parts margin alert — the labor line has to carry that job. Raise the parts price or accept it knowing the margin.</p>
+    </details>
+    <details>
+      <summary>How are break-even, the recommended quote and profit per billed hour calculated?</summary>
+      <p>BREAK-EVEN COST = technician labor (clock hours × tech cost: 2.3 × $32 = $73.60) + parts cost ($185.00) + card fees (your quote × 2.6%: $599 × 2.6% = $15.57) = $274.17. RECOMMENDED QUOTE = break-even ÷ (1 − target margin), rounded up to the next $5: $274.17 ÷ 0.60 = $456.95 → $460. PROFIT = $599 − $274.17 = $324.83. PROFIT PER BILLED HOUR = $324.83 ÷ 2.0 flat-rate hours = $162.42. Margin = 54.2%. The 30% deposit is $179.70 and the balance $419.30; a 25% tax set-aside is $81.21, leaving $243.62 after tax.</p>
+    </details>
+    <details>
+      <summary>What is the shop supplies charge?</summary>
+      <p>Shop supplies are a percentage of the labor line — 6% by default — covering rags, cleaners, brake cleaner and shop hardware. On $250.00 of labor it is $15.00. Change the SETUP percentage and both the list price and the supplies line move with it: at 8% the same job carries $20.00 of supplies and a $584.50 list price.</p>
+    </details>
+    <details>
+      <summary>Is this auto repair estimate calculator free?</summary>
+      <p>Yes, it is free and there is no sign-up. Everything runs in your browser; nothing you type is sent anywhere or stored on a server. It is a planning estimate — check your own labor rate, parts pricing, warranty rules and local tax before you hand the customer a quote.</p>
+    </details>
+  </section>
+
+  <section class="section" aria-labelledby="rel-h">
+    <h2 id="rel-h">More free calculators</h2>
+    <div class="related">
+      <a href="moving-cost-estimate-calculator.html">Moving company local &amp; long-distance estimate calculator</a>
+      <a href="tree-service-cost-calculator.html">Tree service job costing &amp; equipment rate calculator</a>
+      <a href="junk-removal-pricing-calculator.html">Junk removal load size &amp; dump fee pricing calculator</a>
+      <a href="house-flipping-deal-calculator.html">House flipping deal analyzer &amp; 70% rule MAO calculator</a>
+      <a href="wedding-budget-calculator.html">Wedding budget &amp; catering cost per guest calculator</a>
+      <a href="mobile-dj-pricing-calculator.html">Mobile DJ &amp; event quote calculator</a>
+      <a href="pool-service-route-calculator.html">Pool service route &amp; monthly profit calculator</a>
+      <a href="food-truck-pricing-calculator.html">Food truck menu plate cost &amp; event profit calculator</a>
+      <a href="pet-sitting-pricing-calculator.html">Pet sitting &amp; dog walking pricing calculator</a>
+      <a href="cleaning-pricing-calculator.html">Cleaning quote calculator</a>
+      <a href="commercial-cleaning-contract-calculator.html">Commercial cleaning contract &amp; MRR calculator</a>
+      <a href="pet-grooming-pricing-calculator.html">Pet grooming pricing calculator</a>
+      <a href="mobile-beauty-pricing-calculator.html">Mobile beauty pricing calculator</a>
+      <a href="handyman-estimate-calculator.html">Handyman estimate calculator</a>
+      <a href="airbnb-profit-calculator.html">Airbnb profit calculator</a>
+      <a href="airbnb-str-profit-calculator.html">Airbnb STR payout &amp; NOI calculator</a>
+      <a href="lawn-care-pricing-calculator.html">Lawn care quote calculator</a>
+      <a href="landscaping-pricing-calculator.html">Landscaping quote &amp; MRR calculator</a>
+      <a href="mobile-detailing-pricing-calculator.html">Mobile detailing pricing calculator</a>
+      <a href="auto-detailing-pricing-calculator.html">Auto detailing &amp; ceramic coating pricing calculator</a>
+      <a href="painting-estimate-calculator.html">Painting estimate calculator</a>
+      <a href="painting-bid-calculator.html">Painting bid &amp; gallon cost calculator</a>
+      <a href="wedding-planner-pricing-calculator.html">Wedding planner fee calculator</a>
+      <a href="photographer-pricing-calculator.html">Photographer pricing calculator</a>
+      <a href="bakery-pricing-calculator.html">Bakery pricing calculator</a>
+      <a href="fitness-coach-pricing-calculator.html">Personal trainer pricing calculator</a>
+      <a href="quarterly-tax-calculator.html">Quarterly tax set-aside calculator</a>
+      <a href="realtor-commission-tax-calculator.html">Real estate commission &amp; tax calculator</a>
+      <a href="invoice-estimate-generator.html">Invoice &amp; estimate generator</a>
+      <a href="hvac-pricing-calculator.html">HVAC job costing calculator</a>
+      <a href="roofing-bid-calculator.html">Roofing bid calculator</a>
+      <a href="plumbing-pricing-calculator.html">Plumbing job costing calculator</a>
+      <a href="electrical-bid-calculator.html">Electrical bid calculator</a>
+      <a href="./">All calculators</a>
+    </div>
+  </section>
+</main>
+<footer class="site">
+  <div class="fwrap">
+    <p><b>Small Biz Pricing Tools</b> by <a href="https://ledgerkitdesign.gumroad.com" target="_blank" rel="noopener">LedgerKitDesign</a> · Free calculators for planning only — estimates, not tax, legal or accounting advice.</p>
+    <p>© 2026 LedgerKitDesign.</p>
+  </div>
+</footer>
+<script>
+(function(){
+  var $ = function(id){ return document.getElementById(id); };
+  var usd2 = function(n){ var v = Math.round((Math.abs(n) + 1e-9) * 100) / 100; return (n < 0 ? '−$' : '$') + v.toLocaleString('en-US', {minimumFractionDigits:2, maximumFractionDigits:2}); };
+  var pctStr = function(x, d){ return (x * 100).toFixed(d === undefined ? 1 : d).replace('-', '−') + '%'; };
+  var trimNum = function(n){ return (Math.round(n * 100) / 100).toLocaleString('en-US'); };
+  var signed = function(n){ return (n < 0 ? '−$' : '+$') + Math.abs(n).toLocaleString('en-US', {minimumFractionDigits:2, maximumFractionDigits:2}); };
+
+  /* ==CALC-START== */
+  var AR_JOBS = {"Oil & filter change": {"hours": 0.4, "parts": 38, "cat": "Maintenance", "code": "J-01"}, "Tire rotation & balance": {"hours": 0.5, "parts": 12, "cat": "Tires", "code": "J-02"}, "Brake pads & rotors - front": {"hours": 2.0, "parts": 185, "cat": "Brakes", "code": "J-03"}, "Brake pads & rotors - rear": {"hours": 1.8, "parts": 160, "cat": "Brakes", "code": "J-04"}, "Brake fluid flush": {"hours": 0.6, "parts": 22, "cat": "Brakes", "code": "J-05"}, "Battery replacement": {"hours": 0.5, "parts": 175, "cat": "Electrical", "code": "J-06"}, "Alternator replacement": {"hours": 2.2, "parts": 240, "cat": "Electrical", "code": "J-07"}, "Starter replacement": {"hours": 2.0, "parts": 210, "cat": "Electrical", "code": "J-08"}, "Spark plugs & ignition coil": {"hours": 1.5, "parts": 145, "cat": "Engine", "code": "J-09"}, "Timing belt & water pump": {"hours": 5.5, "parts": 420, "cat": "Engine", "code": "J-10"}, "Head gasket replacement": {"hours": 14.0, "parts": 650, "cat": "Engine", "code": "J-11"}, "Water pump replacement": {"hours": 3.2, "parts": 140, "cat": "Cooling", "code": "J-12"}, "Radiator replacement": {"hours": 2.6, "parts": 280, "cat": "Cooling", "code": "J-13"}, "A/C recharge & leak check": {"hours": 1.3, "parts": 95, "cat": "Cooling", "code": "J-14"}, "Transmission fluid service": {"hours": 1.2, "parts": 120, "cat": "Transmission", "code": "J-15"}, "Clutch replacement": {"hours": 7.0, "parts": 620, "cat": "Transmission", "code": "J-16"}, "Strut & shock pair": {"hours": 3.0, "parts": 340, "cat": "Suspension", "code": "J-17"}, "Wheel alignment (4-wheel)": {"hours": 0.8, "parts": 0, "cat": "Tires", "code": "J-18"}, "Check-engine diagnostic": {"hours": 1.0, "parts": 0, "cat": "Diagnostics", "code": "J-19"}, "Catalytic converter replacement": {"hours": 1.9, "parts": 520, "cat": "Exhaust", "code": "J-20"}};
+  var AR_MARKUPS = [{"up": 25, "x": 2.5}, {"up": 50, "x": 2.2}, {"up": 100, "x": 1.9}, {"up": 200, "x": 1.7}, {"up": 400, "x": 1.55}, {"up": 999999, "x": 1.45}];
+  var AR_DEFAULTS = { job: 'Brake pads & rotors - front', clockHours: 2.3, partsCost: 185, quote: 599, shopRate: 125, techCost: 32, partsAlertPct: 30, targetMarginPct: 40, suppliesPct: 6, cardPct: 2.6, depositPct: 30, taxPct: 25, minEffPct: 85 };
+
+  function round2(n){ return Math.round((n + Number.EPSILON) * 100) / 100; }
+  function clampNum(v, lo, hi){ v = Number(v); if (!isFinite(v)) { v = 0; } return Math.min(hi, Math.max(lo, v)); }
+
+  function arMarkupFor(cost) {
+    for (var i = 0; i < AR_MARKUPS.length; i++) {
+      if (cost <= AR_MARKUPS[i].up) { return AR_MARKUPS[i].x; }
+    }
+    return AR_MARKUPS[AR_MARKUPS.length - 1].x;
+  }
+
+  function calcAutoRepair(p) {
+    p = p || {};
+    var jobName = (p.job === undefined) ? AR_DEFAULTS.job : String(p.job);
+    if (!AR_JOBS[jobName]) { jobName = AR_DEFAULTS.job; }
+    var job = AR_JOBS[jobName];
+    var flatRateHours = job.hours;
+
+    var clockHours = clampNum(p.clockHours === undefined ? AR_DEFAULTS.clockHours : p.clockHours, 0, 24);
+    var partsCost = clampNum(p.partsCost === undefined ? AR_DEFAULTS.partsCost : p.partsCost, 0, 100000);
+    var quote = clampNum(p.quote === undefined ? AR_DEFAULTS.quote : p.quote, 0, 100000);
+    var shopRate = clampNum(p.shopRate === undefined ? AR_DEFAULTS.shopRate : p.shopRate, 0, 1000);
+    var techCost = clampNum(p.techCost === undefined ? AR_DEFAULTS.techCost : p.techCost, 0, 500);
+    var partsAlertPct = clampNum(p.partsAlertPct === undefined ? AR_DEFAULTS.partsAlertPct : p.partsAlertPct, 0, 100);
+    var targetMarginPct = clampNum(p.targetMarginPct === undefined ? AR_DEFAULTS.targetMarginPct : p.targetMarginPct, 0, 90);
+    var suppliesPct = clampNum(p.suppliesPct === undefined ? AR_DEFAULTS.suppliesPct : p.suppliesPct, 0, 50);
+    var cardPct = clampNum(p.cardPct === undefined ? AR_DEFAULTS.cardPct : p.cardPct, 0, 20);
+    var depositPct = clampNum(p.depositPct === undefined ? AR_DEFAULTS.depositPct : p.depositPct, 0, 100);
+    var taxPct = clampNum(p.taxPct === undefined ? AR_DEFAULTS.taxPct : p.taxPct, 0, 60);
+    var minEffPct = clampNum(p.minEffPct === undefined ? AR_DEFAULTS.minEffPct : p.minEffPct, 0, 200);
+
+    var laborCharge = round2(flatRateHours * shopRate);
+    var partsMarkup = arMarkupFor(partsCost);
+    var partsPrice = round2(partsCost * partsMarkup);
+    var supplies = round2(laborCharge * suppliesPct / 100);
+    var listPrice = round2(laborCharge + partsPrice + supplies);
+    var techLaborCost = round2(clockHours * techCost);
+    var cardFees = round2(quote * cardPct / 100);
+    var breakEven = round2(techLaborCost + partsCost + cardFees);
+    var denom = 1 - targetMarginPct / 100;
+    var recommendedQuote = denom > 0 ? Math.ceil(breakEven / denom / 5 - 1e-9) * 5 : 0;
+    var profit = round2(quote - breakEven);
+    var profitPerBilledHour = flatRateHours > 0 ? profit / flatRateHours : 0;
+    var margin = quote > 0 ? profit / quote : 0;
+    var efficiency = clockHours > 0 ? flatRateHours / clockHours : 0;
+    var partsMargin = partsPrice > 0 ? (partsPrice - partsCost) / partsPrice : 0;
+    var gap = round2(quote - recommendedQuote);
+    var deposit = round2(quote * depositPct / 100);
+    var balance = round2(quote - deposit);
+    var taxSetAside = round2(Math.max(0, profit) * taxPct / 100);
+    var afterTax = round2(profit - taxSetAside);
+    var partsOnJob = partsPrice > 0;
+    var partsAlert = partsOnJob && (partsMargin * 100) < partsAlertPct;
+    var lowEfficiency = flatRateHours > 0 && (efficiency * 100) < minEffPct;
+    var verdict = profit <= 0 ? 'Below break-even' : (partsAlert ? 'Parts margin alert' : (lowEfficiency ? 'Low efficiency' : (margin * 100 < targetMarginPct ? 'Below target margin' : 'At or above target')));
+
+    return {
+      job: jobName, category: job.cat, jobCode: job.code, flatRateHours: flatRateHours, clockHours: clockHours,
+      partsCost: partsCost, quote: quote, shopRate: shopRate, techCost: techCost, partsAlertPct: partsAlertPct,
+      targetMarginPct: targetMarginPct, suppliesPct: suppliesPct, cardPct: cardPct, depositPct: depositPct,
+      taxPct: taxPct, minEffPct: minEffPct, laborCharge: laborCharge, partsMarkup: partsMarkup,
+      partsPrice: partsPrice, supplies: supplies, listPrice: listPrice, techLaborCost: techLaborCost,
+      cardFees: cardFees, breakEven: breakEven, recommendedQuote: recommendedQuote, profit: profit,
+      profitPerBilledHour: profitPerBilledHour, margin: margin, efficiency: efficiency, partsMargin: partsMargin,
+      gap: gap, deposit: deposit, balance: balance, taxSetAside: taxSetAside, afterTax: afterTax,
+      partsOnJob: partsOnJob, partsAlert: partsAlert, lowEfficiency: lowEfficiency, verdict: verdict,
+      gapVsList: round2(quote - listPrice)
+    };
+  }
+  /* ==CALC-END== */
+
+  function read() {
+    return {
+      job: $('job').value, clockHours: $('clockHours').value, partsCost: $('partsCost').value, quote: $('quote').value,
+      shopRate: $('shopRate').value, techCost: $('techCost').value, partsAlertPct: $('partsAlertPct').value,
+      targetMarginPct: $('targetMarginPct').value, suppliesPct: $('suppliesPct').value, cardPct: $('cardPct').value,
+      depositPct: $('depositPct').value, taxPct: $('taxPct').value, minEffPct: $('minEffPct').value
+    };
+  }
+
+  function render() {
+    var p = read();
+    var r = calcAutoRepair(p);
+
+    $('pph').textContent = usd2(r.profitPerBilledHour);
+    $('pphNote').textContent = usd2(r.profit) + ' profit ÷ ' + trimNum(r.flatRateHours) + ' flat-rate hours — ' + pctStr(r.margin, 1) + ' margin on your ' + usd2(r.quote) + ' quote.';
+    $('statusPill').textContent = r.verdict;
+
+    $('dFlat').textContent = r.jobCode + ' · ' + r.job;
+    $('rFlat').textContent = r.flatRateHours.toFixed(1) + ' h';
+    $('dShopRate').textContent = 'per flat-rate hour';
+    $('rShopRate').textContent = usd2(r.shopRate);
+    $('dLabor').textContent = trimNum(r.flatRateHours) + ' h × ' + usd2(r.shopRate);
+    $('rLabor').textContent = usd2(r.laborCharge);
+    $('dPartsCost').textContent = r.job;
+    $('rPartsCost').textContent = usd2(r.partsCost);
+    $('dMarkup').textContent = r.partsCost > 0 ? ('parts cost band → matrix') : 'no parts on this job';
+    $('rMarkup').textContent = r.partsMarkup.toFixed(2) + 'x';
+    $('dPartsPrice').textContent = usd2(r.partsCost) + ' × ' + r.partsMarkup.toFixed(2) + 'x';
+    $('rPartsPrice').textContent = usd2(r.partsPrice);
+    $('dSupplies').textContent = usd2(r.laborCharge) + ' × ' + trimNum(r.suppliesPct) + '%';
+    $('rSupplies').textContent = usd2(r.supplies);
+    $('rList').textContent = usd2(r.listPrice);
+    $('dClock').textContent = r.job + ' booked at ' + trimNum(r.flatRateHours) + ' flat-rate h';
+    $('rClock').textContent = trimNum(r.clockHours) + ' h';
+    $('dTech').textContent = trimNum(r.clockHours) + ' h × ' + usd2(r.techCost) + '/hr';
+    $('rTech').textContent = usd2(r.techLaborCost);
+    $('dCardFees').textContent = usd2(r.quote) + ' × ' + trimNum(r.cardPct) + '%';
+    $('rCardFees').textContent = usd2(r.cardFees);
+    $('rBreakEven').textContent = usd2(r.breakEven);
+    $('dRec').textContent = 'break-even ÷ (1 − ' + trimNum(r.targetMarginPct) + '%), rounded up to $5';
+    $('rRec').textContent = usd2(r.recommendedQuote);
+    $('rProfit').textContent = usd2(r.profit);
+    $('rProfit').className = r.profit >= 0 ? 'pos' : 'neg';
+    $('dPph').textContent = usd2(r.profit) + ' ÷ ' + trimNum(r.flatRateHours) + ' flat-rate h';
+    $('rPph').textContent = usd2(r.profitPerBilledHour);
+    $('rPph').className = r.profitPerBilledHour >= 0 ? 'pos' : 'neg';
+    $('rMargin').textContent = r.quote > 0 ? pctStr(r.margin, 1) : '—';
+    $('dEff').textContent = trimNum(r.flatRateHours) + ' flat-rate h ÷ ' + trimNum(r.clockHours) + ' clock h';
+    $('rEff').textContent = pctStr(r.efficiency, 1);
+    $('rEff').className = r.lowEfficiency ? 'neg' : 'pos';
+    $('dPartsMargin').textContent = '(' + usd2(r.partsPrice) + ' − ' + usd2(r.partsCost) + ') ÷ ' + usd2(r.partsPrice);
+    $('rPartsMargin').textContent = pctStr(r.partsMargin, 1);
+    $('rPartsMargin').className = r.partsAlert ? 'neg' : 'pos';
+    $('rGap').textContent = signed(r.gap);
+    $('rGap').className = r.gap >= 0 ? 'pos' : 'neg';
+    $('rGapList').textContent = signed(r.gapVsList);
+    $('rGapList').className = r.gapVsList >= 0 ? 'pos' : 'neg';
+    $('dDeposit').textContent = trimNum(r.depositPct) + '% of the quote';
+    $('rDeposit').textContent = usd2(r.deposit);
+    $('rBalance').textContent = usd2(r.balance);
+    $('dTax').textContent = trimNum(r.taxPct) + '% of profit';
+    $('rTax').textContent = usd2(r.taxSetAside);
+    $('dMinEff').textContent = r.lowEfficiency ? 'efficiency under your ' + trimNum(r.minEffPct) + '% minimum' : 'efficiency above your ' + trimNum(r.minEffPct) + '% minimum';
+    $('rAfterTax').textContent = usd2(r.afterTax);
+
+    var v = $('verdict');
+    var detail = 'Break-even ' + usd2(r.breakEven) + ', profit ' + usd2(r.profit) + ' (' + pctStr(r.margin, 1) + ', ' + usd2(r.profitPerBilledHour) + ' a billed hour). Efficiency ' + pctStr(r.efficiency, 1) + ' (min ' + trimNum(r.minEffPct) + '%). Parts margin ' + pctStr(r.partsMargin, 1) + ' (alert under ' + trimNum(r.partsAlertPct) + '%). Recommended quote ' + usd2(r.recommendedQuote) + ' (' + signed(r.gap) + ' vs your quote). List price ' + usd2(r.listPrice) + ' (' + signed(r.gapVsList) + ').';
+    if (r.verdict === 'Below break-even') {
+      v.className = 'verdict bad';
+      v.textContent = 'Below break-even — ' + detail;
+    } else if (r.verdict === 'Parts margin alert') {
+      v.className = 'verdict bad';
+      v.textContent = 'Parts margin alert — parts margin ' + pctStr(r.partsMargin, 1) + ' is under your ' + trimNum(r.partsAlertPct) + '% alert (parts price ' + usd2(r.partsPrice) + ' vs cost ' + usd2(r.partsCost) + '). Raise the parts price or let the labor line carry the job. ' + detail;
+    } else if (r.verdict === 'Low efficiency') {
+      v.className = 'verdict warn';
+      v.textContent = 'Low efficiency — ' + trimNum(r.flatRateHours) + ' flat-rate h ÷ ' + trimNum(r.clockHours) + ' clock h = ' + pctStr(r.efficiency, 1) + ', under your ' + trimNum(r.minEffPct) + '% minimum. ' + detail;
+    } else if (r.verdict === 'Below target margin') {
+      v.className = 'verdict warn';
+      v.textContent = 'Below target margin — margin ' + pctStr(r.margin, 1) + ' is under your ' + trimNum(r.targetMarginPct) + '% target. ' + detail;
+    } else {
+      v.className = 'verdict ok';
+      v.textContent = 'At or above target — ' + detail;
+    }
+  }
+
+  var AR_JOB_FILL = {"Oil & filter change": {"hours": 0.4, "parts": 38}, "Tire rotation & balance": {"hours": 0.5, "parts": 12}, "Brake pads & rotors - front": {"hours": 2.0, "parts": 185}, "Brake pads & rotors - rear": {"hours": 1.8, "parts": 160}, "Brake fluid flush": {"hours": 0.6, "parts": 22}, "Battery replacement": {"hours": 0.5, "parts": 175}, "Alternator replacement": {"hours": 2.2, "parts": 240}, "Starter replacement": {"hours": 2.0, "parts": 210}, "Spark plugs & ignition coil": {"hours": 1.5, "parts": 145}, "Timing belt & water pump": {"hours": 5.5, "parts": 420}, "Head gasket replacement": {"hours": 14.0, "parts": 650}, "Water pump replacement": {"hours": 3.2, "parts": 140}, "Radiator replacement": {"hours": 2.6, "parts": 280}, "A/C recharge & leak check": {"hours": 1.3, "parts": 95}, "Transmission fluid service": {"hours": 1.2, "parts": 120}, "Clutch replacement": {"hours": 7.0, "parts": 620}, "Strut & shock pair": {"hours": 3.0, "parts": 340}, "Wheel alignment (4-wheel)": {"hours": 0.8, "parts": 0}, "Check-engine diagnostic": {"hours": 1.0, "parts": 0}, "Catalytic converter replacement": {"hours": 1.9, "parts": 520}};
+  function fillFromJob() {
+    var j = AR_JOB_FILL[$('job').value];
+    if (!j) { return; }
+    $('clockHours').value = j.hours;
+    $('partsCost').value = j.parts;
+  }
+
+  ['clockHours','partsCost','quote','shopRate','techCost','partsAlertPct','targetMarginPct','suppliesPct','cardPct','depositPct','taxPct','minEffPct'].forEach(function(id){
+    $(id).addEventListener('input', render);
+    $(id).addEventListener('change', render);
+  });
+  $('job').addEventListener('change', function(){ fillFromJob(); render(); });
+  render();
+})();
+</script>
+</body>
+</html>
