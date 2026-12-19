@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Real Estate Agent Commission Split &amp; Tax Calculator (Free)</title>
+<meta name="description" content="Free real estate agent commission calculator: sale price, commission %, brokerage split, referral fee, SE tax and income tax give GCI, net commission and after-tax take-home.">
+<link rel="canonical" href="https://dotorymook-studio.github.io/small-biz-pricing-tools/realtor-commission-tax-calculator.html">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#1B3A5C">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Small Biz Pricing Tools">
+<meta property="og:title" content="Real Estate Agent Commission Split &amp; Tax Calculator (Free)">
+<meta property="og:description" content="Sale price × commission % → GCI, brokerage split, referral fee, net commission and net % of price — then SE tax, income tax, total tax set-aside and after-tax take-home.">
+<meta property="og:url" content="https://dotorymook-studio.github.io/small-biz-pricing-tools/realtor-commission-tax-calculator.html">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://dotorymook-studio.github.io/small-biz-pricing-tools/og_image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Real Estate Agent Commission Split &amp; Tax Calculator (Free)">
+<meta name="twitter:description" content="Enter sale price, commission %, brokerage split %, referral or franchise fee, SE tax % and income tax %: GCI, split, net commission, SE tax, income tax, tax set-aside and after-tax take-home. Free, no sign-up.">
+<meta name="twitter:image" content="https://dotorymook-studio.github.io/small-biz-pricing-tools/og_image.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231B3A5C'/%3E%3Ctext x='32' y='45' font-size='38' font-family='Arial,sans-serif' font-weight='700' text-anchor='middle' fill='%23fff'%3E%24%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareApplication", "@id": "https://dotorymook-studio.github.io/small-biz-pricing-tools/realtor-commission-tax-calculator.html#app", "name": "Real Estate Agent Commission Split & Tax Calculator", "url": "https://dotorymook-studio.github.io/small-biz-pricing-tools/realtor-commission-tax-calculator.html", "description": "Free real estate agent commission calculator. Enter sale price, commission %, brokerage split %, referral or franchise fee (% or flat $), self-employment tax % and effective income tax % to get gross commission (GCI), brokerage split, referral fee, net commission and net % of price, SE tax, income tax, total estimated tax to set aside, effective tax rate and after-tax take-home.", "applicationCategory": "BusinessApplication", "applicationSubCategory": "Commission & Tax Calculator", "operatingSystem": "Web browser (desktop and mobile)", "browserRequirements": "Requires JavaScript", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "featureList": ["GCI = sale price × commission %", "Brokerage split = GCI × split %; referral or franchise fee as % of GCI or a flat $", "Net commission = GCI − brokerage split − referral / franchise fee, with net % of sale price", "SE tax = net commission × SE tax % (15.3% = 12.4% Social Security + 2.9% Medicare)", "Income tax = (net commission − half of SE tax) × effective income tax %", "Total estimated tax set-aside, effective tax rate and after-tax take-home", "Split scenarios at 20%, 25%, 30% and 35% for the same deal"], "inLanguage": "en-US", "publisher": {"@type": "Organization", "name": "LedgerKitDesign", "url": "https://ledgerkitdesign.gumroad.com"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I calculate my real estate commission on a sale?", "acceptedAnswer": {"@type": "Answer", "text": "Gross commission (GCI) = sale price × your commission %. On the default deal — a $389,500 dual agency sale at 5.0% — GCI is $19,475.00. Then subtract the brokerage split (25% = $4,868.75) and any referral or franchise fee ($0.00 here): net commission is $14,606.25, which is 3.75% of the sale price. In the Finance OS DEALS tab the same row gives GCI $19,475.00, brokerage split $4,868.75 and net commission $14,606.25."}}, {"@type": "Question", "name": "What is a brokerage split and how does it change my net commission?", "acceptedAnswer": {"@type": "Answer", "text": "The brokerage split is the share of GCI paid to your broker. On the same $19,475.00 GCI: a 20% split is $3,895.00 and leaves $15,580.00 net; 25% is $4,868.75 and leaves $14,606.25; 30% is $5,842.50 and leaves $13,632.50; 35% is $6,816.25 and leaves $12,658.75. Every point of split moves $194.75 of this deal. Leave the split blank on a DEALS row in the tracker and it uses the SETUP default."}}, {"@type": "Question", "name": "How much should a real estate agent set aside for taxes from a closing?", "acceptedAnswer": {"@type": "Answer", "text": "From the net commission, set aside self-employment tax plus income tax. On the default $14,606.25 net commission: SE tax at 15.3% = $2,234.76; half of SE tax ($1,117.38) is deductible, so income tax at 22% = ($14,606.25 − $1,117.38) × 22% = $2,967.55. Total estimated tax = $5,202.31 (35.6% of net commission), leaving $9,403.94 after tax. That is $1,300.58 a quarter if you spread the set-aside over four payments."}}, {"@type": "Question", "name": "What is self-employment tax for a realtor?", "acceptedAnswer": {"@type": "Answer", "text": "Self-employment tax is 15.3% of net self-employment income — 12.4% Social Security plus 2.9% Medicare. The calculator applies your SE tax % to the net commission from the closing (before business expenses), then deducts half of that SE tax before working out income tax, as Schedule SE allows. On $14,606.25 of net commission the SE tax is $2,234.76. Actual Social Security tax stops at the annual wage base, so treat this as a flat planning estimate."}}, {"@type": "Question", "name": "How do referral and franchise fees work?", "acceptedAnswer": {"@type": "Answer", "text": "A referral or franchise fee is usually a percent of GCI, or sometimes a flat fee per closing. On the same $19,475.00 GCI a 25% referral fee is $4,868.75 and takes net commission to $9,737.50 with the 25% split. On the tracker sample row 210 Birch St ($256,000 buyer side at 2.5%): GCI $6,400.00, split 30% $1,920.00, referral 25% $1,600.00, net commission $2,880.00. Set the referral fee to 0 if you do not pay one."}}, {"@type": "Question", "name": "What is the difference between GCI and net commission?", "acceptedAnswer": {"@type": "Answer", "text": "GCI (gross commission) is sale price × commission % before any split or fee. Net commission is what is left after the brokerage split and referral or franchise fee: net = GCI − split − referral fee. On the default deal GCI is $19,475.00 (5.0% of $389,500) and net commission is $14,606.25 (3.75% of the sale price). Taxes are estimated on the net commission, and business expenses lower that taxable net income further in the tracker TAX tab."}}, {"@type": "Question", "name": "Is this real estate commission and tax calculator free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, it is free and there is no sign-up. Everything runs in your browser; nothing you type is sent anywhere or stored on a server. It is a planning estimate, not tax or legal advice — check your own rates and ask a tax professional before you file."}}]}]}
+</script>
+</head>
+<body>
+<header class="site">
+  <div class="hwrap">
+    <a class="brand" href="./">Small Biz Pricing Tools</a>
+    <span class="byline">by LedgerKitDesign</span>
+    <nav aria-label="Calculators">
+      <a href="./">All calculators</a>
+      <a href="cleaning-pricing-calculator.html">Cleaning</a>
+      <a href="commercial-cleaning-contract-calculator.html">Commercial cleaning</a>
+      <a href="pet-grooming-pricing-calculator.html">Pet grooming</a>
+      <a href="mobile-beauty-pricing-calculator.html">Mobile beauty</a>
+      <a href="handyman-estimate-calculator.html">Handyman</a>
+      <a href="airbnb-profit-calculator.html">Airbnb</a>
+      <a href="airbnb-str-profit-calculator.html">STR payout</a>
+      <a href="lawn-care-pricing-calculator.html">Lawn care</a>
+      <a href="landscaping-pricing-calculator.html">Landscaping</a>
+      <a href="mobile-detailing-pricing-calculator.html">Detailing</a>
+      <a href="auto-detailing-pricing-calculator.html">Auto detailing</a>
+      <a href="painting-estimate-calculator.html">Painting</a>
+      <a href="painting-bid-calculator.html">Painting bid</a>
+      <a href="wedding-planner-pricing-calculator.html">Wedding</a>
+      <a href="photographer-pricing-calculator.html">Photography</a>
+      <a href="bakery-pricing-calculator.html">Bakery</a>
+      <a href="fitness-coach-pricing-calculator.html">Fitness</a>
+      <a href="quarterly-tax-calculator.html">Quarterly tax</a>
+      <a href="realtor-commission-tax-calculator.html" aria-current="page">Realtor commission</a>
+      <a href="invoice-estimate-generator.html">Invoice</a>
+      <a href="hvac-pricing-calculator.html">HVAC</a>
+      <a href="roofing-bid-calculator.html">Roofing</a>
+      <a href="plumbing-pricing-calculator.html">Plumbing</a>
+      <a href="electrical-bid-calculator.html">Electrical</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <p class="crumb"><a href="./">← All free calculators</a></p>
+  <div class="kicker">Real estate agent · Free commission split &amp; tax calculator</div>
+  <h1>Real Estate Agent Commission Split &amp; Tax Calculator</h1>
+  <p class="lead">Take one closing from sale price to what you actually keep: sale price × commission % = gross commission (GCI), less your brokerage split and any referral or franchise fee = net commission and net % of price. Then set aside self-employment tax (15.3%) plus income tax — with half of SE tax deductible — to see the estimated tax to set aside and your after-tax take-home. No sign-up; everything runs in your browser.</p>
+
+  <div class="calc-grid">
+    <section class="card" aria-labelledby="inputs-h">
+      <h2 id="inputs-h">This closing</h2>
+      <fieldset>
+        <legend>Sale price &amp; commission</legend>
+        <div class="grid2">
+          <div class="field">
+            <label for="salePrice">Sale price ($)</label>
+            <input id="salePrice" type="number" inputmode="decimal" value="389500" min="0" step="500">
+            <div class="hint">The contract price of the property.</div>
+          </div>
+          <div class="field">
+            <label for="commissionPct">Commission % (your side)</label>
+            <input id="commissionPct" type="number" inputmode="decimal" value="5.0" min="0" max="100" step="0.1">
+            <div class="hint">Your commission on this deal. A 5.0% dual agency sale is the default A22 DEALS row.</div>
+          </div>
+          <div class="field">
+            <label for="splitPct">Brokerage split % (paid to broker)</label>
+            <input id="splitPct" type="number" inputmode="decimal" value="25" min="0" max="100" step="1">
+            <div class="hint">Share of GCI that goes to your brokerage. 25% is the default deal split.</div>
+          </div>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Referral / franchise fee</legend>
+        <div class="grid2">
+          <div class="field">
+            <label for="referralType">Fee type</label>
+            <select id="referralType">
+              <option value="pct" selected>Percent of GCI (%)</option>
+              <option value="flat">Flat fee ($)</option>
+            </select>
+            <div class="hint">Referral and franchise fees are usually a % of GCI; some are a flat fee per closing.</div>
+          </div>
+          <div class="field">
+            <label for="referralValue">Referral / franchise fee (% or $)</label>
+            <input id="referralValue" type="number" inputmode="decimal" value="0" min="0" step="0.5">
+            <div class="hint">Set to 0 if you do not pay a referral or franchise fee. A 25% referral fee on GCI is the tracker sample row 210 Birch St.</div>
+          </div>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Tax rates</legend>
+        <div class="grid2">
+          <div class="field">
+            <label for="seTaxPct">Self-employment tax %</label>
+            <input id="seTaxPct" type="number" inputmode="decimal" value="15.3" min="0" max="100" step="0.1">
+            <div class="hint">12.4% Social Security + 2.9% Medicare on net self-employment income. The Finance OS default is 15.3%.</div>
+          </div>
+          <div class="field">
+            <label for="incomeTaxPct">Income tax effective rate %</label>
+            <input id="incomeTaxPct" type="number" inputmode="decimal" value="22" min="0" max="100" step="1">
+            <div class="hint">Your effective federal + state income tax rate. Income tax = (net commission − half of SE tax) × this rate.</div>
+          </div>
+        </div>
+      </fieldset>
+    </section>
+
+    <section class="card result" aria-labelledby="result-h">
+      <div class="result-head">
+        <div>
+          <div class="kicker" id="result-h">Net commission</div>
+          <div class="big" id="netCommission" aria-live="polite">$14,606.25</div>
+          <p class="sub" id="netNote">3.75% of the $389,500 sale price — after a $4,868.75 brokerage split and $0.00 referral fee.</p>
+        </div>
+        <span class="pill" id="afterTaxPill">$9,403.94 after tax</span>
+      </div>
+      <table class="breakdown">
+        <caption>Commission split breakdown</caption>
+        <tbody>
+          <tr><td>Sale price</td><td id="rSalePrice">$389,500.00</td></tr>
+          <tr><td>Gross commission (GCI) <span class="det" id="dGci">5.0% × $389,500.00</span></td><td id="rGci">$19,475.00</td></tr>
+          <tr><td>Brokerage split <span class="det" id="dSplit">25% of GCI</span></td><td id="rSplit">−$4,868.75</td></tr>
+          <tr><td>Referral / franchise fee <span class="det" id="dReferral">0% of GCI</span></td><td id="rReferral">−$0.00</td></tr>
+          <tr class="sum"><td>Net commission</td><td id="rNetCommission">$14,606.25</td></tr>
+          <tr><td>Net % of sale price</td><td id="rNetPct">3.75%</td></tr>
+        </tbody>
+      </table>
+      <p class="note" id="taxFormulaNote">GCI = sale price × commission %. Net commission = GCI − brokerage split − referral / franchise fee. SE tax = net commission × SE tax %. Income tax = (net commission − half of SE tax) × income tax %.</p>
+      <div class="check">
+        <div class="kicker" id="tax-h">Estimated tax set-aside (this closing)</div>
+        <table class="breakdown">
+          <caption>Tax estimate on the net commission</caption>
+          <tbody>
+            <tr><td>SE tax <span class="det" id="dSeTax">15.3% × $14,606.25</span></td><td id="rSeTax">$2,234.76</td></tr>
+            <tr class="minor"><td>Half of SE tax (deductible)</td><td id="rHalfSe">$1,117.38</td></tr>
+            <tr><td>Income tax <span class="det" id="dIncomeTax">(net − half SE tax) × 22%</span></td><td id="rIncomeTax">$2,967.55</td></tr>
+            <tr class="sum"><td>Total estimated tax to set aside</td><td id="rTotalTax">$5,202.31</td></tr>
+            <tr class="minor"><td>Effective tax rate on net commission</td><td id="rEffectiveTax">35.6%</td></tr>
+            <tr class="sum"><td>After-tax take-home</td><td id="rAfterTax">$9,403.94</td></tr>
+            <tr class="minor"><td>After-tax % of sale price</td><td id="rAfterTaxPct">2.41%</td></tr>
+            <tr class="minor"><td>Quarterly set-aside (total ÷ 4)</td><td id="rQuarterly">$1,300.58</td></tr>
+          </tbody>
+        </table>
+        <div class="verdict ok" id="verdict" aria-live="polite">Set aside $5,202.31 from the $14,606.25 net commission — $9,403.94 stays after SE tax and income tax.</div>
+      </div>
+    </section>
+  </div>
+
+  <aside class="cta" aria-labelledby="cta-h">
+    <div class="kicker">Full spreadsheet · Google Sheets &amp; Excel</div>
+    <h2 id="cta-h">Want the full 10-tab Google Sheets &amp; Excel OS (Client Tracker, Invoices &amp; Annual Tax Summary)?</h2>
+    <p>This calculator prices one closing. The <b>Real Estate Agent Commission &amp; Tax Tracker OS</b> keeps your pipeline, every deal, expenses, mileage, quarterly tax set-aside, annual summary and goals in one file — with the same GCI → split → referral → net commission chain and SE tax + income tax set-aside formula built in.</p>
+    <ul class="ticks">
+      <li>10 linked tabs: START HERE, DASHBOARD, SETUP, PIPELINE, DEALS, EXPENSES, MILEAGE, TAX, ANNUAL, GOALS</li>
+      <li>Works in Google Sheets and Microsoft Excel — no macros, no subscription</li>
+      <li>Instant download: .xlsx + plain-English PDF guide, with example rows filled in</li>
+    </ul>
+    <div class="btnrow">
+      <a class="btn primary" id="cta-gumroad" href="https://ledgerkitdesign.gumroad.com/l/real-estate-agent-commission-tax-tracker-os/LAUNCH30" target="_blank" rel="noopener">Get it on Gumroad — $12.60</a>
+    </div>
+    <p class="fine"><s>$18</s> <b>$12.60</b> with 30% off code <code>LAUNCH30</code> on Gumroad · Instant digital download.</p>
+  </aside>
+
+  <p class="upsell" id="upsell-bundle"><b>Want the whole library?</b> Get all 12 profession editions in the <a href="https://ledgerkitdesign.gumroad.com/l/complete-small-business-finance-bundle/LAUNCH30" target="_blank" rel="noopener">Complete Small Business Mega Bundle (12 spreadsheets)</a> — <s>$79</s> <b>$55.30</b> with code <code>LAUNCH30</code> (save 63% vs $216 separately).</p>
+
+  <section class="section" aria-labelledby="split-h">
+    <h2 id="split-h">If your brokerage split changes</h2>
+    <p>Same closing, same referral fee — only the brokerage split % changes. Tax is estimated at the SE tax % and income tax % you entered above.</p>
+    <table class="breakdown">
+      <caption>Split scenarios for this deal</caption>
+      <thead>
+        <tr><td><b>Brokerage split</b></td><td><b>Net commission</b></td><td><b>Tax set-aside</b></td><td><b>After-tax</b></td></tr>
+      </thead>
+      <tbody id="splitRows"></tbody>
+    </table>
+    <p class="note">Read the split before you sign a broker agreement: on the default $19,475.00 GCI, each point of brokerage split is $194.75. A 5-point move from 25% to 30% is $973.75 a closing — $11,685.00 over 12 closings like this one.</p>
+  </section>
+
+  <section class="section" aria-labelledby="how-h">
+    <h2 id="how-h">How the real estate commission split and tax calculator works</h2>
+    <div class="explain">
+      <div><b>1 · GCI, split and net commission</b><span>GCI = sale price × your commission %. Brokerage split = GCI × split %. Referral or franchise fee = GCI × fee % (or a flat fee). Net commission = GCI − brokerage split − referral / franchise fee. Net % of sale price = net commission ÷ sale price.</span></div>
+      <div><b>2 · Self-employment tax</b><span>SE tax = net commission × SE tax % (15.3% = 12.4% Social Security + 2.9% Medicare). Half of SE tax is deductible, as Schedule SE allows, so it is taken off before income tax. This is a flat planning estimate on the closing's net commission, before business expenses.</span></div>
+      <div><b>3 · Income tax and take-home</b><span>Income tax = (net commission − half of SE tax) × effective income tax %. Total estimated tax to set aside = SE tax + income tax. After-tax take-home = net commission − total tax. Effective tax rate = total tax ÷ net commission.</span></div>
+    </div>
+    <pre class="formula">Gross commission (GCI)     = sale price × commission %
+Brokerage split            = GCI × brokerage split %
+Referral / franchise fee   = GCI × referral %  (or the flat fee)
+Net commission             = GCI − brokerage split − referral / franchise fee
+Net % of sale price        = net commission ÷ sale price
+SE tax                     = net commission × self-employment tax %
+Half of SE tax             = SE tax × 0.5   (deductible against income tax)
+Income tax                 = (net commission − half of SE tax) × effective income tax %
+Total estimated tax        = SE tax + income tax
+After-tax take-home        = net commission − total estimated tax
+Effective tax rate         = total estimated tax ÷ net commission
+Quarterly set-aside        = total estimated tax ÷ 4</pre>
+    <p class="note">Estimates only — planning estimate, not tax, legal or accounting advice. SE tax is shown as a flat 15.3% of the net commission from this closing, before business expenses; actual Social Security tax stops at the annual wage base and business expenses registered in the tracker TAX tab lower the net income the tax is figured on. Check your own rates and ask a tax professional before you file.</p>
+  </section>
+
+  <section class="section" aria-labelledby="faq-h">
+    <h2 id="faq-h">Real estate commission split and tax FAQ</h2>
+    <details>
+      <summary>How do I calculate my real estate commission on a sale?</summary>
+      <p>Gross commission (GCI) = sale price × your commission %. On the default deal — a $389,500 dual agency sale at 5.0% — GCI is $19,475.00. Then subtract the brokerage split (25% = $4,868.75) and any referral or franchise fee ($0.00 here): net commission is $14,606.25, which is 3.75% of the sale price. In the Finance OS DEALS tab the same row gives GCI $19,475.00, brokerage split $4,868.75 and net commission $14,606.25.</p>
+    </details>
+    <details>
+      <summary>What is a brokerage split and how does it change my net commission?</summary>
+      <p>The brokerage split is the share of GCI paid to your broker. On the same $19,475.00 GCI: a 20% split is $3,895.00 and leaves $15,580.00 net; 25% is $4,868.75 and leaves $14,606.25; 30% is $5,842.50 and leaves $13,632.50; 35% is $6,816.25 and leaves $12,658.75. Every point of split moves $194.75 of this deal. Leave the split blank on a DEALS row in the tracker and it uses the SETUP default.</p>
+    </details>
+    <details>
+      <summary>How much should a real estate agent set aside for taxes from a closing?</summary>
+      <p>From the net commission, set aside self-employment tax plus income tax. On the default $14,606.25 net commission: SE tax at 15.3% = $2,234.76; half of SE tax ($1,117.38) is deductible, so income tax at 22% = ($14,606.25 − $1,117.38) × 22% = $2,967.55. Total estimated tax = $5,202.31 (35.6% of net commission), leaving $9,403.94 after tax. That is $1,300.58 a quarter if you spread the set-aside over four payments.</p>
+    </details>
+    <details>
+      <summary>What is self-employment tax for a realtor?</summary>
+      <p>Self-employment tax is 15.3% of net self-employment income — 12.4% Social Security plus 2.9% Medicare. The calculator applies your SE tax % to the net commission from the closing (before business expenses), then deducts half of that SE tax before working out income tax, as Schedule SE allows. On $14,606.25 of net commission the SE tax is $2,234.76. Actual Social Security tax stops at the annual wage base, so treat this as a flat planning estimate.</p>
+    </details>
+    <details>
+      <summary>How do referral and franchise fees work?</summary>
+      <p>A referral or franchise fee is usually a percent of GCI, or sometimes a flat fee per closing. On the same $19,475.00 GCI a 25% referral fee is $4,868.75 and takes net commission to $9,737.50 with the 25% split. On the tracker sample row 210 Birch St ($256,000 buyer side at 2.5%): GCI $6,400.00, split 30% $1,920.00, referral 25% $1,600.00, net commission $2,880.00. Set the referral fee to 0 if you do not pay one.</p>
+    </details>
+    <details>
+      <summary>What is the difference between GCI and net commission?</summary>
+      <p>GCI (gross commission) is sale price × commission % before any split or fee. Net commission is what is left after the brokerage split and referral or franchise fee: net = GCI − split − referral fee. On the default deal GCI is $19,475.00 (5.0% of $389,500) and net commission is $14,606.25 (3.75% of the sale price). Taxes are estimated on the net commission, and business expenses lower that taxable net income further in the tracker TAX tab.</p>
+    </details>
+    <details>
+      <summary>Is this real estate commission and tax calculator free?</summary>
+      <p>Yes, it is free and there is no sign-up. Everything runs in your browser; nothing you type is sent anywhere or stored on a server. It is a planning estimate, not tax or legal advice — check your own rates and ask a tax professional before you file.</p>
+    </details>
+  </section>
+
+  <section class="section" aria-labelledby="rel-h">
+    <h2 id="rel-h">More free calculators</h2>
+    <div class="related">
+      <a href="cleaning-pricing-calculator.html">Cleaning quote calculator</a>
+      <a href="commercial-cleaning-contract-calculator.html">Commercial cleaning contract &amp; MRR calculator</a>
+      <a href="pet-grooming-pricing-calculator.html">Pet grooming pricing calculator</a>
+      <a href="mobile-beauty-pricing-calculator.html">Mobile beauty pricing calculator</a>
+      <a href="handyman-estimate-calculator.html">Handyman estimate calculator</a>
+      <a href="airbnb-profit-calculator.html">Airbnb profit calculator</a>
+      <a href="airbnb-str-profit-calculator.html">Airbnb STR payout &amp; NOI calculator</a>
+      <a href="lawn-care-pricing-calculator.html">Lawn care quote calculator</a>
+      <a href="landscaping-pricing-calculator.html">Landscaping quote &amp; MRR calculator</a>
+      <a href="mobile-detailing-pricing-calculator.html">Mobile detailing pricing calculator</a>
+      <a href="auto-detailing-pricing-calculator.html">Auto detailing &amp; ceramic coating pricing calculator</a>
+      <a href="painting-estimate-calculator.html">Painting estimate calculator</a>
+      <a href="painting-bid-calculator.html">Painting bid &amp; gallon cost calculator</a>
+      <a href="wedding-planner-pricing-calculator.html">Wedding planner fee calculator</a>
+      <a href="photographer-pricing-calculator.html">Photographer pricing calculator</a>
+      <a href="bakery-pricing-calculator.html">Bakery pricing calculator</a>
+      <a href="fitness-coach-pricing-calculator.html">Personal trainer pricing calculator</a>
+      <a href="quarterly-tax-calculator.html">Quarterly tax set-aside calculator</a>
+      <a href="invoice-estimate-generator.html">Invoice &amp; estimate generator</a>
+      <a href="hvac-pricing-calculator.html">HVAC job costing calculator</a>
+      <a href="roofing-bid-calculator.html">Roofing bid calculator</a>
+      <a href="plumbing-pricing-calculator.html">Plumbing job costing calculator</a>
+      <a href="electrical-bid-calculator.html">Electrical bid calculator</a>
+      <a href="./">All calculators</a>
+    </div>
+  </section>
+</main>
+<footer class="site">
+  <div class="fwrap">
+    <p><b>Small Biz Pricing Tools</b> by <a href="https://ledgerkitdesign.gumroad.com" target="_blank" rel="noopener">LedgerKitDesign</a> · Free calculators for planning only — estimates, not tax, legal or accounting advice.</p>
+    <p>© 2026 LedgerKitDesign.</p>
+  </div>
+</footer>
+<script>
+(function(){
+  var $ = function(id){ return document.getElementById(id); };
+  var usd = function(n){ return (n < 0 ? '−$' : '$') + Math.round(Math.abs(n)).toLocaleString('en-US'); };
+  var usd2 = function(n){ return (n < 0 ? '−$' : '$') + Math.abs(n).toLocaleString('en-US', {minimumFractionDigits:2, maximumFractionDigits:2}); };
+  var pctStr = function(x, d){ return (x * 100).toFixed(d === undefined ? 1 : d).replace('-', '−') + '%'; };
+  var trimNum = function(n){ return (Math.round(n * 100) / 100).toLocaleString('en-US'); };
+
+  /* ==CALC-START== */
+  function round2(n){ return Math.round((n + Number.EPSILON) * 100) / 100; }
+
+  function rcTaxOn(netCommission, seTaxPct, incomeTaxPct) {
+    if (!(netCommission > 0)) { return { seTax: 0, halfSe: 0, incomeTax: 0, totalTax: 0, afterTax: round2(netCommission) }; }
+    var seTax = round2(netCommission * seTaxPct / 100);
+    var halfSe = round2(seTax * 0.5);
+    var incomeTax = round2(Math.max(0, netCommission - seTax * 0.5) * incomeTaxPct / 100);
+    var totalTax = round2(seTax + incomeTax);
+    return { seTax: seTax, halfSe: halfSe, incomeTax: incomeTax, totalTax: totalTax, afterTax: round2(netCommission - totalTax) };
+  }
+
+  function calcRealtorCommission(p) {
+    p = p || {};
+    var salePrice = Math.max(0, Number(p.salePrice) || 0);
+    var commissionPct = Math.min(100, Math.max(0, Number(p.commissionPct) || 0));
+    var splitPct = Math.min(100, Math.max(0, Number(p.splitPct) || 0));
+    var referralType = p.referralType === 'flat' ? 'flat' : 'pct';
+    var referralValue = Math.max(0, Number(p.referralValue) || 0);
+    var seTaxPct = Math.min(100, Math.max(0, Number(p.seTaxPct) || 0));
+    var incomeTaxPct = Math.min(100, Math.max(0, Number(p.incomeTaxPct) || 0));
+
+    var gci = round2(salePrice * commissionPct / 100);
+    var split = round2(gci * splitPct / 100);
+    var referralFee = referralType === 'flat' ? round2(referralValue) : round2(gci * referralValue / 100);
+    var maxFee = Math.max(0, gci - split);
+    if (referralFee > maxFee) { referralFee = maxFee; }
+    var netCommission = round2(gci - split - referralFee);
+    var netPct = salePrice > 0 ? netCommission / salePrice : 0;
+
+    var tx = rcTaxOn(netCommission, seTaxPct, incomeTaxPct);
+    var effectiveTaxRate = netCommission > 0 ? tx.totalTax / netCommission : 0;
+    var quarterly = round2(tx.totalTax / 4);
+    var afterTaxPct = salePrice > 0 ? tx.afterTax / salePrice : 0;
+
+    var splitScenarios = [20, 25, 30, 35].map(function(sp){
+      var spSplit = round2(gci * sp / 100);
+      var spNet = round2(gci - spSplit - referralFee);
+      if (spNet < 0) { spNet = 0; }
+      var spTx = rcTaxOn(spNet, seTaxPct, incomeTaxPct);
+      return { splitPct: sp, split: spSplit, net: spNet, totalTax: spTx.totalTax, afterTax: spTx.afterTax };
+    });
+
+    return {
+      salePrice: salePrice, commissionPct: commissionPct, splitPct: splitPct,
+      referralType: referralType, referralValue: referralValue,
+      seTaxPct: seTaxPct, incomeTaxPct: incomeTaxPct,
+      gci: gci, split: split, referralFee: referralFee,
+      netCommission: netCommission, netPct: netPct,
+      seTax: tx.seTax, halfSe: tx.halfSe, incomeTax: tx.incomeTax, totalTax: tx.totalTax,
+      afterTax: tx.afterTax, effectiveTaxRate: effectiveTaxRate, quarterly: quarterly,
+      afterTaxPct: afterTaxPct, splitScenarios: splitScenarios
+    };
+  }
+  /* ==CALC-END== */
+
+  function read() {
+    return {
+      salePrice: $('salePrice').value, commissionPct: $('commissionPct').value, splitPct: $('splitPct').value,
+      referralType: $('referralType').value, referralValue: $('referralValue').value,
+      seTaxPct: $('seTaxPct').value, incomeTaxPct: $('incomeTaxPct').value
+    };
+  }
+
+  function renderScenarios(r) {
+    var rows = '';
+    r.splitScenarios.forEach(function(s){
+      rows += '<tr><td>' + s.splitPct + '% <span class="det">' + usd2(s.split) + ' split</span></td><td>' + usd2(s.net) + '</td><td>' + usd2(s.totalTax) + '</td><td>' + usd2(s.afterTax) + '</td></tr>';
+    });
+    $('splitRows').innerHTML = rows;
+  }
+
+  function render() {
+    var p = read();
+    var r = calcRealtorCommission(p);
+
+    $('netCommission').textContent = usd2(r.netCommission);
+    $('netNote').textContent = pctStr(r.netPct, 2) + ' of the ' + usd2(r.salePrice) + ' sale price — after a ' + usd2(r.split) + ' brokerage split and ' + usd2(r.referralFee) + ' referral fee.';
+    $('afterTaxPill').textContent = usd2(r.afterTax) + ' after tax';
+
+    $('rSalePrice').textContent = usd2(r.salePrice);
+    $('dGci').textContent = trimNum(r.commissionPct) + '% × ' + usd2(r.salePrice);
+    $('rGci').textContent = usd2(r.gci);
+    $('dSplit').textContent = trimNum(r.splitPct) + '% of GCI';
+    $('rSplit').textContent = '−' + usd2(r.split);
+    $('dReferral').textContent = r.referralType === 'flat' ? 'flat fee' : trimNum(r.referralValue) + '% of GCI';
+    $('rReferral').textContent = '−' + usd2(r.referralFee);
+    $('rNetCommission').textContent = usd2(r.netCommission);
+    $('rNetPct').textContent = pctStr(r.netPct, 2) + ' of sale price';
+    $('taxFormulaNote').textContent = 'GCI = ' + usd2(r.salePrice) + ' × ' + trimNum(r.commissionPct) + '% = ' + usd2(r.gci) + '. Net commission = ' + usd2(r.gci) + ' − ' + usd2(r.split) + ' split − ' + usd2(r.referralFee) + ' referral = ' + usd2(r.netCommission) + '. SE tax = ' + usd2(r.netCommission) + ' × ' + trimNum(r.seTaxPct) + '% = ' + usd2(r.seTax) + '. Income tax = (' + usd2(r.netCommission) + ' − ' + usd2(r.halfSe) + ') × ' + trimNum(r.incomeTaxPct) + '% = ' + usd2(r.incomeTax) + '.';
+
+    $('dSeTax').textContent = trimNum(r.seTaxPct) + '% × ' + usd2(r.netCommission);
+    $('rSeTax').textContent = usd2(r.seTax);
+    $('rHalfSe').textContent = usd2(r.halfSe);
+    $('dIncomeTax').textContent = '(net − half SE tax) × ' + trimNum(r.incomeTaxPct) + '%';
+    $('rIncomeTax').textContent = usd2(r.incomeTax);
+    $('rTotalTax').textContent = usd2(r.totalTax);
+    $('rEffectiveTax').textContent = pctStr(r.effectiveTaxRate, 1) + ' of net commission';
+    $('rAfterTax').textContent = usd2(r.afterTax);
+    $('rAfterTaxPct').textContent = pctStr(r.afterTaxPct, 2) + ' of sale price';
+    $('rQuarterly').textContent = usd2(r.quarterly);
+
+    renderScenarios(r);
+
+    var v = $('verdict');
+    if (r.netCommission <= 0) {
+      v.className = 'verdict neutral';
+      v.textContent = 'Enter a sale price, commission % and split to see your net commission and the tax to set aside.';
+    } else if (r.totalTax <= 0) {
+      v.className = 'verdict ok';
+      v.textContent = 'Net commission ' + usd2(r.netCommission) + ' — no tax set aside at the 0% rates entered. After-tax take-home ' + usd2(r.afterTax) + '.';
+    } else {
+      v.className = 'verdict ok';
+      v.textContent = 'Set aside ' + usd2(r.totalTax) + ' from the ' + usd2(r.netCommission) + ' net commission — ' + usd2(r.afterTax) + ' stays after SE tax and income tax.';
+    }
+  }
+
+  ['salePrice','commissionPct','splitPct','referralType','referralValue','seTaxPct','incomeTaxPct'].forEach(function(id){
+    $(id).addEventListener('input', render);
+    $(id).addEventListener('change', render);
+  });
+  render();
+})();
+</script>
+</body>
+</html>
