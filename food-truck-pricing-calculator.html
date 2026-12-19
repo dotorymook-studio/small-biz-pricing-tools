@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Food Truck Menu Plate Cost &amp; Event Profit Calculator (Free)</title>
+<meta name="description" content="Free food truck pricing calculator: ingredient cost, waste %, packaging and menu price give plate cost, food cost %, a suggested price, plus event break-even, net profit and $/event hour.">
+<link rel="canonical" href="https://dotorymook-studio.github.io/small-biz-pricing-tools/food-truck-pricing-calculator.html">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#1B3A5C">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Small Biz Pricing Tools">
+<meta property="og:title" content="Food Truck Menu Plate Cost &amp; Event Profit Calculator (Free)">
+<meta property="og:description" content="Ingredient cost, waste %, packaging and menu price → plate cost, food cost %, suggested price, profit per serving — plus an event simulation: break-even plates, net profit and profit per event hour.">
+<meta property="og:url" content="https://dotorymook-studio.github.io/small-biz-pricing-tools/food-truck-pricing-calculator.html">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://dotorymook-studio.github.io/small-biz-pricing-tools/og_image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Food Truck Menu Plate Cost &amp; Event Profit Calculator (Free)">
+<meta name="twitter:description" content="10 menu items × ingredient cost, waste / loss %, packaging, target food cost % and menu price → plate cost, food cost %, a suggested price in $0.25 steps, profit per serving — plus event break-even, net profit and $/event hour. Free, no sign-up.">
+<meta name="twitter:image" content="https://dotorymook-studio.github.io/small-biz-pricing-tools/og_image.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231B3A5C'/%3E%3Ctext x='32' y='45' font-size='38' font-family='Arial,sans-serif' font-weight='700' text-anchor='middle' fill='%23fff'%3E%24%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareApplication", "@id": "https://dotorymook-studio.github.io/small-biz-pricing-tools/food-truck-pricing-calculator.html#app", "name": "Food Truck Menu Plate Cost & Event Profit Calculator", "url": "https://dotorymook-studio.github.io/small-biz-pricing-tools/food-truck-pricing-calculator.html", "description": "Free food truck menu pricing and event profit calculator. Pick one of 10 menu items or type your own ingredient cost, waste / loss %, packaging, target food cost % and menu price to get waste-adjusted food cost, plate cost, food cost %, a suggested price in $0.25 steps, price gap, profit per serving and margin — then model an event with plates sold, booth fee, cook and helper hours, round-trip miles at $0.70, generator hours at $2.50/h and card fee % to get break-even plates, net profit and profit per event hour.", "applicationCategory": "BusinessApplication", "applicationSubCategory": "Pricing Calculator", "operatingSystem": "Web browser (desktop and mobile)", "browserRequirements": "Requires JavaScript", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "featureList": ["10-item food truck menu catalog (Smoked Brisket Plate, Pulled Pork Sandwich, Street Tacos, Smash Burger, Loaded Fries, Mac & Cheese, slaw, lemonade, water) with ingredient cost, waste %, packaging and menu price", "Plate cost = ingredient cost ÷ (1 − waste %) + packaging; food cost % = plate cost ÷ menu price", "Suggested price = plate cost ÷ target food cost %, rounded UP to the next $0.25; price gap vs your menu price", "Profit per serving and margin at your menu price", "Event simulation: plates sold, booth fee, cook hours at $24/h, helper hours at $16/h, round-trip miles at $0.70, generator hours at $2.50/h, card fee %, comps", "Break-even plates and break-even sales, net profit, event margin and profit per event hour"], "inLanguage": "en-US", "publisher": {"@type": "Organization", "name": "LedgerKitDesign", "url": "https://ledgerkitdesign.gumroad.com"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I calculate plate cost and food cost % for a food truck menu item?", "acceptedAnswer": {"@type": "Answer", "text": "Plate cost = ingredient cost per serving ÷ (1 − waste / loss %) + packaging. On the default A23 MENU row M-01 Smoked Brisket Plate: ingredient cost $3.37 ÷ (1 − 20%) = $4.21, plus $0.55 packaging = $4.76 plate cost. Food cost % = plate cost ÷ menu price = $4.76 ÷ $18.00 = 26.4%. The MENU tab of the Food Truck & Mobile Catering Profit OS shows the same $3.37 ingredient cost, $4.76 plate cost and 26.4% food cost %."}}, {"@type": "Question", "name": "What is a good food cost percentage for a food truck?", "acceptedAnswer": {"@type": "Answer", "text": "The Finance OS default target is 30% of the menu price for food + packaging. On the $4.76 plate cost the suggested price is $4.76 ÷ 30% = $15.87, rounded up to the next $0.25 = $16.00 — the $18.00 menu price sits $2.00 above it and lands at 26.4%. A target in the 28–32% range leaves room for labor, booth fees, fuel and truck overhead. Loaded Fries (M-05) at $3.46 plate cost on a $9.00 menu price is 38.4% — $2.75 short of the $11.75 suggested price."}}, {"@type": "Question", "name": "How do I work out how many plates an event has to sell to break even?", "acceptedAnswer": {"@type": "Answer", "text": "Break-even plates = ROUNDUP((booth fee + labor + mileage + generator fuel + comps) ÷ (menu price × (1 − card fee %) − plate cost), 0). With the default event — $45 booth fee, 5 cook hours at $24 and 4 helper hours at $16 = $184.00 labor, 18 round-trip miles at $0.70 = $12.60, no generator, 2.6% card fee — fixed cost is $241.60 and each $18.00 plate keeps $12.77 after its $4.76 plate cost and 2.6% card fee. $241.60 ÷ $12.77 = 18.9 → 19 plates ($342.00) to break even."}}, {"@type": "Question", "name": "How much profit does a food truck event make?", "acceptedAnswer": {"@type": "Answer", "text": "On the default event: 120 plates × $18.00 = $2,160.00 actual sales; food & packaging 120 × $4.76 = $571.20; card fees 2.6% = $56.16; labor $184.00; mileage $12.60; booth fee $45.00; total event cost $868.96 → net profit $1,291.04 (59.8% margin) and $258.21 per event hour over 5 service hours. The tracker's EVENTS tab uses the same chain — actual sales less booth fee, generator fuel, mileage, labor, food & packaging and card fees."}}, {"@type": "Question", "name": "How do mileage, generator fuel and card fees change an event?", "acceptedAnswer": {"@type": "Answer", "text": "Mileage is round-trip miles × $0.70 (18 mi = $12.60; 52 mi = $36.40). Generator hours are billed at $2.50/h (10 h = $25.00, as at the County Fair example). Card fees are 2.6% of actual sales ($56.16 on $2,160.00; 3.5% would be $75.60). Every dollar of cost comes straight off the $1,291.04 net; a $350 booth fee instead of $45 takes net profit down to $986.04 (45.7%)."}}, {"@type": "Question", "name": "How does waste / loss % change the plate cost?", "acceptedAnswer": {"@type": "Answer", "text": "Waste / loss % is the trim, spill and over-portion share that never reaches a plate. The calculator divides ingredient cost by (1 − waste %): $3.37 at 0% = $3.37 → plate $3.92 (21.8%); 10% = $3.74 → $4.29 (23.8%); 20% = $4.21 → $4.76 (26.4%); 30% = $4.81 → $5.36 (29.8%). Measure waste from a week of prep — brisket trim and slaw loss add up faster than most operators expect."}}, {"@type": "Question", "name": "Is this food truck plate cost and event profit calculator free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, it is free and there is no sign-up. Everything runs in your browser; nothing you type is sent anywhere or stored on a server. It is a planning estimate — check your own invoices and local rules."}}]}]}
+</script>
+</head>
+<body>
+<header class="site">
+  <div class="hwrap">
+    <a class="brand" href="./">Small Biz Pricing Tools</a>
+    <span class="byline">by LedgerKitDesign</span>
+    <nav aria-label="Calculators">
+      <a href="./">All calculators</a>
+      <a href="cleaning-pricing-calculator.html">Cleaning</a>
+      <a href="commercial-cleaning-contract-calculator.html">Commercial cleaning</a>
+      <a href="pet-grooming-pricing-calculator.html">Pet grooming</a>
+      <a href="mobile-beauty-pricing-calculator.html">Mobile beauty</a>
+      <a href="handyman-estimate-calculator.html">Handyman</a>
+      <a href="airbnb-profit-calculator.html">Airbnb</a>
+      <a href="airbnb-str-profit-calculator.html">STR payout</a>
+      <a href="lawn-care-pricing-calculator.html">Lawn care</a>
+      <a href="landscaping-pricing-calculator.html">Landscaping</a>
+      <a href="mobile-detailing-pricing-calculator.html">Detailing</a>
+      <a href="auto-detailing-pricing-calculator.html">Auto detailing</a>
+      <a href="painting-estimate-calculator.html">Painting</a>
+      <a href="painting-bid-calculator.html">Painting bid</a>
+      <a href="wedding-planner-pricing-calculator.html">Wedding</a>
+      <a href="photographer-pricing-calculator.html">Photography</a>
+      <a href="bakery-pricing-calculator.html">Bakery</a>
+      <a href="fitness-coach-pricing-calculator.html">Fitness</a>
+      <a href="quarterly-tax-calculator.html">Quarterly tax</a>
+      <a href="realtor-commission-tax-calculator.html">Realtor commission</a>
+      <a href="invoice-estimate-generator.html">Invoice</a>
+      <a href="hvac-pricing-calculator.html">HVAC</a>
+      <a href="roofing-bid-calculator.html">Roofing</a>
+      <a href="plumbing-pricing-calculator.html">Plumbing</a>
+      <a href="electrical-bid-calculator.html">Electrical</a>
+      <a href="food-truck-pricing-calculator.html" aria-current="page">Food truck</a>
+      <a href="pet-sitting-pricing-calculator.html">Pet sitting</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <p class="crumb"><a href="./">← All free calculators</a></p>
+  <div class="kicker">Food truck &amp; mobile catering · Free pricing calculator</div>
+  <h1>Food Truck Menu Plate Cost &amp; Event Profit Calculator</h1>
+  <p class="lead">Price your food truck menu from the plate up: pick one of 10 menu items (or type your own), and ingredient cost per serving, waste / loss %, packaging, target food cost % and menu price give you the waste-adjusted food cost, plate cost, food cost %, a suggested price in $0.25 steps, profit per serving and margin. Then model an event — plates sold, booth fee, cook and helper hours, round-trip miles at $0.70, generator hours at $2.50/h and card fee % — to see break-even plates, net profit and profit per event hour. No sign-up; everything runs in your browser.</p>
+
+  <div class="calc-grid">
+    <section class="card" aria-labelledby="inputs-h">
+      <h2 id="inputs-h">Your menu item &amp; event</h2>
+      <fieldset>
+        <legend>Menu pricing (one plate)</legend>
+        <div class="grid2">
+          <div class="field">
+            <label for="menuItem">Menu item (10 items)</label>
+            <select id="menuItem">
+              <option value="Smoked Brisket Plate" selected>M-01 Smoked Brisket Plate — $18.00 menu · $4.76 plate · 26.4% food cost</option>
+              <option value="Pulled Pork Sandwich">M-02 Pulled Pork Sandwich — $12.00 menu · $3.01 plate · 25.1% food cost</option>
+              <option value="Street Tacos (3)">M-03 Street Tacos (3) — $10.00 menu · $2.34 plate · 23.4% food cost</option>
+              <option value="Smash Burger">M-04 Smash Burger — $11.00 menu · $2.76 plate · 25.1% food cost</option>
+              <option value="Loaded Fries">M-05 Loaded Fries — $9.00 menu · $3.46 plate · 38.4% food cost</option>
+              <option value="Pulled Pork Mac & Cheese">M-06 Pulled Pork Mac & Cheese — $12.00 menu · $2.48 plate · 20.7% food cost</option>
+              <option value="Mac & Cheese Cup">M-07 Mac & Cheese Cup — $6.00 menu · $1.30 plate · 21.7% food cost</option>
+              <option value="House Slaw">M-08 House Slaw — $4.00 menu · $0.77 plate · 19.2% food cost</option>
+              <option value="Fresh Lemonade (16 oz)">M-09 Fresh Lemonade (16 oz) — $4.00 menu · $0.77 plate · 19.2% food cost</option>
+              <option value="Bottled Water">M-10 Bottled Water — $2.50 menu · $0.35 plate · 14.0% food cost</option>
+            </select>
+            <div class="hint">Picking an item fills in its ingredient cost per serving, waste / loss %, packaging and menu price from the A23 MENU tab. Every field stays editable.</div>
+          </div>
+          <div class="field">
+            <label for="ingredientCost">Ingredient cost per serving ($)</label>
+            <input id="ingredientCost" type="number" inputmode="decimal" value="3.37" min="0" step="0.01">
+            <div class="hint">Recipe lines for one serving (0.5 lb brisket + slaw + BBQ sauce = $3.37 for M-01). Cost per unit = pack cost ÷ units per pack.</div>
+          </div>
+          <div class="field">
+            <label for="wastePct">Waste / loss %</label>
+            <input id="wastePct" type="number" inputmode="decimal" value="20" min="0" max="95" step="1">
+            <div class="hint">Trim, spill and over-portion share. Waste-adjusted food cost = ingredient cost ÷ (1 − waste %).</div>
+          </div>
+          <div class="field">
+            <label for="packaging">Packaging / serving ($)</label>
+            <input id="packaging" type="number" inputmode="decimal" value="0.55" min="0" step="0.01">
+            <div class="hint">Clamshell, liner, cup, lid, napkin and cutlery for one plate — $0.55 for M-01 in the MENU tab.</div>
+          </div>
+          <div class="field">
+            <label for="targetFoodPct">Target food cost %</label>
+            <input id="targetFoodPct" type="number" inputmode="decimal" value="30" min="0" max="95" step="1">
+            <div class="hint">The share of the menu price that food + packaging should cost. Suggested price = plate cost ÷ this %, rounded UP to the next $0.25.</div>
+          </div>
+          <div class="field">
+            <label for="menuPrice">Menu price ($)</label>
+            <input id="menuPrice" type="number" inputmode="decimal" value="18" min="0" step="0.25">
+            <div class="hint">The price on your board. $18.00 is the M-01 Smoked Brisket Plate menu price.</div>
+          </div>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Event simulation</legend>
+        <div class="grid2">
+          <div class="field">
+            <label for="units">Expected plates sold</label>
+            <input id="units" type="number" inputmode="decimal" value="120" min="0" step="10">
+            <div class="hint">Plates of this one menu item you expect to sell at the event.</div>
+          </div>
+          <div class="field">
+            <label for="boothFee">Booth fee ($)</label>
+            <input id="boothFee" type="number" inputmode="decimal" value="45" min="0" step="5">
+            <div class="hint">What the market, festival or venue charges for the spot — $45 at the Farmers Market example.</div>
+          </div>
+          <div class="field">
+            <label for="cookHours">Cook / operator hours (× $24/h)</label>
+            <input id="cookHours" type="number" inputmode="decimal" value="5" min="0" step="0.5">
+            <div class="hint">Cook / operator cost per hour is $24 in the Finance OS SETUP tab.</div>
+          </div>
+          <div class="field">
+            <label for="helperHours">Helper / server hours (× $16/h)</label>
+            <input id="helperHours" type="number" inputmode="decimal" value="4" min="0" step="0.5">
+            <div class="hint">Helper / server cost per hour is $16 in the Finance OS SETUP tab.</div>
+          </div>
+          <div class="field">
+            <label for="miles">Round-trip miles (× $0.70)</label>
+            <input id="miles" type="number" inputmode="decimal" value="18" min="0" step="1">
+            <div class="hint">Mileage rate $0.70 per mile (SETUP). 18 miles = $12.60.</div>
+          </div>
+          <div class="field">
+            <label for="generatorHours">Generator hours (× $2.50/h)</label>
+            <input id="generatorHours" type="number" inputmode="decimal" value="0" min="0" step="0.5">
+            <div class="hint">Generator fuel at $2.50 per event hour (SETUP). Leave 0 when the site has a power hookup.</div>
+          </div>
+          <div class="field">
+            <label for="cardPct">Card fee %</label>
+            <input id="cardPct" type="number" inputmode="decimal" value="2.6" min="0" max="100" step="0.1">
+            <div class="hint">Card processing on actual sales — 2.6% in the Finance OS SETUP tab.</div>
+          </div>
+          <div class="field">
+            <label for="serviceHours">Service hours</label>
+            <input id="serviceHours" type="number" inputmode="decimal" value="5" min="0" step="0.5">
+            <div class="hint">Hours the window is open — profit per event hour = net profit ÷ service hours.</div>
+          </div>
+          <div class="field">
+            <label for="comps">Comps / discounts ($)</label>
+            <input id="comps" type="number" inputmode="decimal" value="0" min="0" step="5">
+            <div class="hint">Free plates and discounts taken off gross sales (EVENTS tab column Q). Actual sales = gross sales − comps.</div>
+          </div>
+        </div>
+      </fieldset>
+    </section>
+
+    <section class="card result" aria-labelledby="result-h">
+      <div class="result-head">
+        <div>
+          <div class="kicker" id="result-h">Plate cost per serving</div>
+          <div class="big" id="plateCost" aria-live="polite">$4.76</div>
+          <p class="sub" id="plateNote">Waste-adjusted food $4.21 + packaging $0.55 — 26.4% of the $18.00 menu price.</p>
+        </div>
+        <span class="pill" id="profitPill">$13.24 profit / plate</span>
+      </div>
+      <table class="breakdown">
+        <caption>Plate cost &amp; menu price breakdown</caption>
+        <tbody>
+          <tr><td>Menu item <span class="det" id="dItem">M-01 · Smoked Brisket Plate</span></td><td id="rMenuPrice">$18.00</td></tr>
+          <tr><td>Ingredient cost per serving</td><td id="rIng">$3.37</td></tr>
+          <tr><td>Waste / loss share <span class="det" id="dWaste">20% of food</span></td><td id="rWasteLoss">$0.84</td></tr>
+          <tr><td>Waste-adjusted food cost <span class="det" id="dWasteAdj">$3.37 ÷ (1 − 20%)</span></td><td id="rWasteAdj">$4.21</td></tr>
+          <tr><td>Packaging / serving</td><td id="rPack">$0.55</td></tr>
+          <tr class="floor"><td>Plate cost (food + packaging)</td><td id="rPlate">$4.76</td></tr>
+          <tr><td>Food cost % of menu price <span class="det" id="dFc">$4.76 ÷ $18.00</span></td><td id="rFc">26.4%</td></tr>
+          <tr><td>Suggested price <span class="det" id="dSuggested">target 30% food cost · $0.25 steps</span></td><td id="rSuggested">$16.00</td></tr>
+          <tr><td>Price gap <span class="det" id="dGap">menu price − suggested</span></td><td id="rGap">+$2.00</td></tr>
+          <tr class="sum"><td>Profit per serving</td><td id="rProfitServing">$13.24</td></tr>
+          <tr><td>Margin on menu price</td><td id="rMargin">73.6%</td></tr>
+        </tbody>
+      </table>
+      <p class="note" id="priceNote">Plate cost = ingredient cost ÷ (1 − waste %) + packaging. Food cost % = plate cost ÷ menu price. Suggested price = plate cost ÷ target food cost %, rounded up to the next $0.25.</p>
+      <div class="verdict ok" id="verdict" aria-live="polite">Within your 30.0% food cost target — $4.76 plate cost is 26.4% of the $18.00 menu price and keeps $13.24 (73.6%) per plate, $2.00 above the $16.00 suggested price.</div>
+      <div class="check">
+        <div class="kicker" id="event-h">Event profit</div>
+        <table class="breakdown">
+          <caption>This event — sales, costs and profit</caption>
+          <tbody>
+            <tr><td>Expected plates sold</td><td id="eUnits">120</td></tr>
+            <tr><td>Gross sales <span class="det" id="dGross">120 × $18.00</span></td><td id="eGross">$2,160.00</td></tr>
+            <tr class="minor"><td>Less comps / discounts</td><td id="eComps">−$0.00</td></tr>
+            <tr><td>Actual sales</td><td id="eActual">$2,160.00</td></tr>
+            <tr><td>Food &amp; packaging <span class="det" id="dFood">120 × $4.76 plate cost</span></td><td id="eFood">$571.20</td></tr>
+            <tr><td>Card fees <span class="det" id="dCard">2.6% of actual sales</span></td><td id="eCard">$56.16</td></tr>
+            <tr><td>Labor <span class="det" id="dLabor">5.0 h × $24 + 4.0 h × $16</span></td><td id="eLabor">$184.00</td></tr>
+            <tr><td>Mileage <span class="det" id="dMile">18 mi × $0.70</span></td><td id="eMile">$12.60</td></tr>
+            <tr><td>Generator fuel <span class="det" id="dGen">0.0 h × $2.50</span></td><td id="eGen">$0.00</td></tr>
+            <tr><td>Booth fee</td><td id="eBooth">$45.00</td></tr>
+            <tr class="floor"><td>Total event cost</td><td id="eTotalCost">$868.96</td></tr>
+            <tr class="sum"><td>Net profit</td><td id="eNet">$1,291.04</td></tr>
+            <tr><td>Event margin</td><td id="eMargin">59.8%</td></tr>
+            <tr><td>Profit per event hour <span class="det" id="dPerHour">5.0 service h</span></td><td id="ePerHour">$258.21</td></tr>
+            <tr class="minor"><td>Break-even plates <span class="det" id="dBep">fixed cost ÷ $12.77 per plate</span></td><td id="eBepUnits">19</td></tr>
+            <tr class="minor"><td>Break-even sales</td><td id="eBepSales">$342.00</td></tr>
+          </tbody>
+        </table>
+        <p class="note" id="eventNote">Break-even plates = ROUNDUP((booth fee + labor + mileage + generator fuel + comps) ÷ (menu price × (1 − card fee %) − plate cost), 0). Net profit = actual sales − booth fee − generator fuel − mileage − labor − food &amp; packaging − card fees.</p>
+        <div class="verdict ok" id="eventVerdict" aria-live="polite">At 120 plates this event nets $1,291.04 — $258.21 per event hour. Break-even is 19 plates ($342.00).</div>
+      </div>
+    </section>
+  </div>
+
+  <aside class="cta" aria-labelledby="cta-h">
+    <div class="kicker">Full spreadsheet · Google Sheets &amp; Excel</div>
+    <h2 id="cta-h">Want the full 10-tab Google Sheets &amp; Excel OS (Client Tracker, Invoices &amp; Annual Tax Summary)?</h2>
+    <p>This calculator prices one plate and one event. The <b>Food Truck &amp; Mobile Catering Profit OS</b> keeps your menu, recipe costs, inventory, every event, expenses, invoices and months in one file — with the same recipe roll-up, waste-adjusted plate cost, suggested price in $0.25 steps, event profit and profit per event hour built in.</p>
+    <ul class="ticks">
+      <li>10 linked tabs: START HERE, DASHBOARD, SETUP, MENU, RECIPE_COST, EVENTS, EXPENSES, INVOICES, ANNUAL, INVENTORY</li>
+      <li>Works in Google Sheets and Microsoft Excel — no macros, no subscription</li>
+      <li>Instant download: .xlsx + plain-English PDF guide, with example rows filled in</li>
+    </ul>
+    <div class="btnrow">
+      <a class="btn primary" id="cta-gumroad" href="https://ledgerkitdesign.gumroad.com/l/food-truck-mobile-catering-profit-os/LAUNCH30" target="_blank" rel="noopener">Get it on Gumroad — $12.60</a>
+    </div>
+    <p class="fine"><s>$18</s> <b>$12.60</b> with 30% off code <code>LAUNCH30</code> on Gumroad · Instant digital download.</p>
+  </aside>
+
+  <p class="upsell" id="upsell-bundle"><b>Want the whole library?</b> Get all 12 profession editions in the <a href="https://ledgerkitdesign.gumroad.com/l/complete-small-business-finance-bundle/LAUNCH30" target="_blank" rel="noopener">Complete Small Business Mega Bundle (12 spreadsheets)</a> — <s>$79</s> <b>$55.30</b> with code <code>LAUNCH30</code> (save 63% vs $216 separately).</p>
+
+  <section class="section" aria-labelledby="how-h">
+    <h2 id="how-h">How the food truck plate cost &amp; event profit calculator works</h2>
+    <div class="explain">
+      <div><b>1 · Plate cost from the recipe up</b><span>Ingredient cost per serving — from your recipe lines (qty per serving × cost per unit) — is divided by (1 − waste / loss %) to get the waste-adjusted food cost. Add packaging per serving and you have the plate cost. Food cost % = plate cost ÷ menu price.</span></div>
+      <div><b>2 · Suggested menu price</b><span>Suggested price = plate cost ÷ your target food cost %, rounded UP to the next $0.25 — the same rule as the MENU tab. Price gap = menu price − suggested price. Profit per serving = menu price − plate cost, and margin = profit per serving ÷ menu price.</span></div>
+      <div><b>3 · What an event makes</b><span>Gross sales = plates sold × menu price; actual sales = gross sales − comps. Food &amp; packaging = plates sold × plate cost; card fees = actual sales × card fee %; labor = cook hours × $24 + helper hours × $16; mileage = round-trip miles × $0.70; generator fuel = generator hours × $2.50. Total event cost = booth fee + generator + mileage + labor + food &amp; packaging + card fees. Net profit = actual sales − total event cost; profit per event hour = net profit ÷ service hours.</span></div>
+    </div>
+    <pre class="formula">Ingredient cost per serving = SUM of recipe line costs (qty per serving × cost per unit)
+Waste-adjusted food cost   = ROUND(ingredient cost ÷ (1 − waste / loss %), 2)
+Plate cost                 = waste-adjusted food cost + packaging / serving
+Food cost %                = plate cost ÷ menu price
+Suggested price            = ROUNDUP(plate cost ÷ target food cost % ÷ 0.25, 0) × 0.25
+Price gap                  = menu price − suggested price
+Profit per serving         = menu price − plate cost
+Margin                     = profit per serving ÷ menu price
+Gross sales                = plates sold × menu price
+Actual sales               = gross sales − comps / discounts
+Food &amp; packaging cost      = plates sold × plate cost
+Card fees                  = actual sales × card fee %
+Labor                      = cook hours × $24 + helper hours × $16
+Mileage                    = round-trip miles × $0.70
+Generator fuel             = generator hours × $2.50
+Total event cost           = booth fee + generator fuel + mileage + labor + food &amp; packaging + card fees
+Net profit                 = actual sales − total event cost
+Profit per event hour      = net profit ÷ service hours
+Break-even plates          = ROUNDUP((booth fee + labor + mileage + generator fuel + comps) ÷ (menu price × (1 − card fee %) − plate cost), 0)</pre>
+    <p class="note">Estimates only. Ingredient prices, waste, packaging, labor rates and local rules vary — use your own numbers. The 10 menu items are the MENU tab of the Food Truck &amp; Mobile Catering Profit OS (rows 5-14); the rates ($24 cook, $16 helper, $0.70/mile, $2.50/generator hour, 30% target food cost, 2.6% card fee) are the SETUP tab defaults.</p>
+  </section>
+
+  <section class="section" aria-labelledby="menu-h">
+    <h2 id="menu-h">The 10 menu items — plate cost, food cost % and suggested price</h2>
+    <p>Base figures are the A23 MENU tab rows 5-14 at the 30% target food cost: ingredient cost per serving from RECIPE_COST, waste-adjusted, plus packaging. The suggested price is rounded up to the next $0.25.</p>
+    <table class="breakdown">
+      <caption>Food truck menu catalog — plate cost &amp; suggested price at 30% target food cost</caption>
+      <tbody>
+        <tr><td><b>Menu item</b></td><td><b>Ingredient</b></td><td><b>Waste</b></td><td><b>Packaging</b></td><td><b>Plate cost</b></td><td><b>Food cost %</b></td><td><b>Suggested</b></td><td><b>Menu price</b></td><td><b>Profit</b></td><td><b>Margin</b></td></tr>
+          <tr><td>M-01 · Smoked Brisket Plate <span class="det">Entree</span></td><td>$3.37</td><td>20%</td><td>$0.55</td><td>$4.76</td><td>26.4%</td><td>$16.00</td><td>$18.00</td><td>$13.24</td><td>73.6%</td></tr>
+          <tr><td>M-02 · Pulled Pork Sandwich <span class="det">Entree</span></td><td>$2.26</td><td>15%</td><td>$0.35</td><td>$3.01</td><td>25.1%</td><td>$10.25</td><td>$12.00</td><td>$8.99</td><td>74.9%</td></tr>
+          <tr><td>M-03 · Street Tacos (3) <span class="det">Entree</span></td><td>$1.84</td><td>10%</td><td>$0.30</td><td>$2.34</td><td>23.4%</td><td>$8.00</td><td>$10.00</td><td>$7.66</td><td>76.6%</td></tr>
+          <tr><td>M-04 · Smash Burger <span class="det">Entree</span></td><td>$2.22</td><td>8%</td><td>$0.35</td><td>$2.76</td><td>25.1%</td><td>$9.25</td><td>$11.00</td><td>$8.24</td><td>74.9%</td></tr>
+          <tr><td>M-05 · Loaded Fries <span class="det">Side</span></td><td>$2.65</td><td>12%</td><td>$0.45</td><td>$3.46</td><td>38.4%</td><td>$11.75</td><td>$9.00</td><td>$5.54</td><td>61.6%</td></tr>
+          <tr><td>M-06 · Pulled Pork Mac & Cheese <span class="det">Entree</span></td><td>$1.82</td><td>8%</td><td>$0.50</td><td>$2.48</td><td>20.7%</td><td>$8.50</td><td>$12.00</td><td>$9.52</td><td>79.3%</td></tr>
+          <tr><td>M-07 · Mac & Cheese Cup <span class="det">Side</span></td><td>$0.90</td><td>5%</td><td>$0.35</td><td>$1.30</td><td>21.7%</td><td>$4.50</td><td>$6.00</td><td>$4.70</td><td>78.3%</td></tr>
+          <tr><td>M-08 · House Slaw <span class="det">Side</span></td><td>$0.49</td><td>5%</td><td>$0.25</td><td>$0.77</td><td>19.2%</td><td>$2.75</td><td>$4.00</td><td>$3.23</td><td>80.8%</td></tr>
+          <tr><td>M-09 · Fresh Lemonade (16 oz) <span class="det">Drink</span></td><td>$0.38</td><td>3%</td><td>$0.38</td><td>$0.77</td><td>19.2%</td><td>$2.75</td><td>$4.00</td><td>$3.23</td><td>80.8%</td></tr>
+          <tr><td>M-10 · Bottled Water <span class="det">Drink</span></td><td>$0.30</td><td>0%</td><td>$0.05</td><td>$0.35</td><td>14.0%</td><td>$1.25</td><td>$2.50</td><td>$2.15</td><td>86.0%</td></tr>
+      </tbody>
+    </table>
+    <p class="note">Worked example: M-01 Smoked Brisket Plate — 0.5 lb brisket ($5.29/lb) = $2.65, 0.30 lb slaw ($1.39/lb) = $0.42, 2 oz BBQ sauce ($0.15/oz) = $0.30 → ingredient cost $3.37. Waste 20% → $3.37 ÷ 0.80 = $4.21; + $0.55 packaging = $4.76 plate cost; $4.76 ÷ $18.00 = 26.4% food cost; $4.76 ÷ 30% = $15.87 → suggested $16.00; profit $13.24 (73.6%) at the $18.00 menu price. Loaded Fries (M-05) is the item to re-price: $3.46 plate cost on a $9.00 menu price is 38.4%, $2.75 short of its $11.75 suggested price.</p>
+  </section>
+
+  <section class="section" aria-labelledby="event-table-h">
+    <h2 id="event-table-h">What an event can make at different volumes</h2>
+    <p>Same default event and M-01 Smoked Brisket Plate: $45 booth fee, 5 cook hours at $24, 4 helper hours at $16, 18 round-trip miles at $0.70, no generator, 2.6% card fee, 5 service hours. Only the plates sold change.</p>
+    <table class="breakdown">
+      <caption>Event profit by plates sold — M-01 Smoked Brisket Plate ($18.00, $4.76 plate cost)</caption>
+      <tbody>
+        <tr><td><b>Plates sold</b></td><td><b>Actual sales</b></td><td><b>Food &amp; packaging</b></td><td><b>Card fees</b></td><td><b>Total event cost</b></td><td><b>Net profit</b></td><td><b>$/event hour</b></td><td><b>Margin</b></td></tr>
+          <tr><td>60 plates</td><td>$1,080.00</td><td>$285.60</td><td>$28.08</td><td>$555.28</td><td>$524.72</td><td>$104.94</td><td>48.6%</td></tr>
+          <tr><td>120 plates</td><td>$2,160.00</td><td>$571.20</td><td>$56.16</td><td>$868.96</td><td>$1,291.04</td><td>$258.21</td><td>59.8%</td></tr>
+          <tr><td>200 plates</td><td>$3,600.00</td><td>$952.00</td><td>$93.60</td><td>$1,287.20</td><td>$2,312.80</td><td>$462.56</td><td>64.2%</td></tr>
+          <tr><td>300 plates</td><td>$5,400.00</td><td>$1,428.00</td><td>$140.40</td><td>$1,810.00</td><td>$3,590.00</td><td>$718.00</td><td>66.5%</td></tr>
+      </tbody>
+    </table>
+    <p class="note">Break-even is 19 plates ($342.00): at 19 plates the event clears about $1.07. Other cost lines move the same way — a $350 festival booth fee instead of $45 takes the 120-plate net profit from $1,291.04 to $986.04 (45.7%); 10 generator hours at $2.50 add $25.00; a 52-mile round trip at $0.70 adds $36.40.</p>
+  </section>
+
+  <section class="section" aria-labelledby="faq-h">
+    <h2 id="faq-h">Food truck plate cost and event profit FAQ</h2>
+    <details>
+      <summary>How do I calculate plate cost and food cost % for a food truck menu item?</summary>
+      <p>Plate cost = ingredient cost per serving ÷ (1 − waste / loss %) + packaging. On the default A23 MENU row M-01 Smoked Brisket Plate: ingredient cost $3.37 ÷ (1 − 20%) = $4.21, plus $0.55 packaging = $4.76 plate cost. Food cost % = plate cost ÷ menu price = $4.76 ÷ $18.00 = 26.4%. The MENU tab of the Food Truck & Mobile Catering Profit OS shows the same $3.37 ingredient cost, $4.76 plate cost and 26.4% food cost %.</p>
+    </details>
+    <details>
+      <summary>What is a good food cost percentage for a food truck?</summary>
+      <p>The Finance OS default target is 30% of the menu price for food + packaging. On the $4.76 plate cost the suggested price is $4.76 ÷ 30% = $15.87, rounded up to the next $0.25 = $16.00 — the $18.00 menu price sits $2.00 above it and lands at 26.4%. A target in the 28–32% range leaves room for labor, booth fees, fuel and truck overhead. Loaded Fries (M-05) at $3.46 plate cost on a $9.00 menu price is 38.4% — $2.75 short of the $11.75 suggested price.</p>
+    </details>
+    <details>
+      <summary>How do I work out how many plates an event has to sell to break even?</summary>
+      <p>Break-even plates = ROUNDUP((booth fee + labor + mileage + generator fuel + comps) ÷ (menu price × (1 − card fee %) − plate cost), 0). With the default event — $45 booth fee, 5 cook hours at $24 and 4 helper hours at $16 = $184.00 labor, 18 round-trip miles at $0.70 = $12.60, no generator, 2.6% card fee — fixed cost is $241.60 and each $18.00 plate keeps $12.77 after its $4.76 plate cost and 2.6% card fee. $241.60 ÷ $12.77 = 18.9 → 19 plates ($342.00) to break even.</p>
+    </details>
+    <details>
+      <summary>How much profit does a food truck event make?</summary>
+      <p>On the default event: 120 plates × $18.00 = $2,160.00 actual sales; food & packaging 120 × $4.76 = $571.20; card fees 2.6% = $56.16; labor $184.00; mileage $12.60; booth fee $45.00; total event cost $868.96 → net profit $1,291.04 (59.8% margin) and $258.21 per event hour over 5 service hours. The tracker's EVENTS tab uses the same chain — actual sales less booth fee, generator fuel, mileage, labor, food & packaging and card fees.</p>
+    </details>
+    <details>
+      <summary>How do mileage, generator fuel and card fees change an event?</summary>
+      <p>Mileage is round-trip miles × $0.70 (18 mi = $12.60; 52 mi = $36.40). Generator hours are billed at $2.50/h (10 h = $25.00, as at the County Fair example). Card fees are 2.6% of actual sales ($56.16 on $2,160.00; 3.5% would be $75.60). Every dollar of cost comes straight off the $1,291.04 net; a $350 booth fee instead of $45 takes net profit down to $986.04 (45.7%).</p>
+    </details>
+    <details>
+      <summary>How does waste / loss % change the plate cost?</summary>
+      <p>Waste / loss % is the trim, spill and over-portion share that never reaches a plate. The calculator divides ingredient cost by (1 − waste %): $3.37 at 0% = $3.37 → plate $3.92 (21.8%); 10% = $3.74 → $4.29 (23.8%); 20% = $4.21 → $4.76 (26.4%); 30% = $4.81 → $5.36 (29.8%). Measure waste from a week of prep — brisket trim and slaw loss add up faster than most operators expect.</p>
+    </details>
+    <details>
+      <summary>Is this food truck plate cost and event profit calculator free?</summary>
+      <p>Yes, it is free and there is no sign-up. Everything runs in your browser; nothing you type is sent anywhere or stored on a server. It is a planning estimate — check your own invoices and local rules.</p>
+    </details>
+  </section>
+
+  <section class="section" aria-labelledby="rel-h">
+    <h2 id="rel-h">More free calculators</h2>
+    <div class="related">
+      <a href="pet-sitting-pricing-calculator.html">Pet sitting &amp; dog walking pricing calculator</a>
+      <a href="cleaning-pricing-calculator.html">Cleaning quote calculator</a>
+      <a href="commercial-cleaning-contract-calculator.html">Commercial cleaning contract &amp; MRR calculator</a>
+      <a href="pet-grooming-pricing-calculator.html">Pet grooming pricing calculator</a>
+      <a href="mobile-beauty-pricing-calculator.html">Mobile beauty pricing calculator</a>
+      <a href="handyman-estimate-calculator.html">Handyman estimate calculator</a>
+      <a href="airbnb-profit-calculator.html">Airbnb profit calculator</a>
+      <a href="airbnb-str-profit-calculator.html">Airbnb STR payout &amp; NOI calculator</a>
+      <a href="lawn-care-pricing-calculator.html">Lawn care quote calculator</a>
+      <a href="landscaping-pricing-calculator.html">Landscaping quote &amp; MRR calculator</a>
+      <a href="mobile-detailing-pricing-calculator.html">Mobile detailing pricing calculator</a>
+      <a href="auto-detailing-pricing-calculator.html">Auto detailing &amp; ceramic coating pricing calculator</a>
+      <a href="painting-estimate-calculator.html">Painting estimate calculator</a>
+      <a href="painting-bid-calculator.html">Painting bid &amp; gallon cost calculator</a>
+      <a href="wedding-planner-pricing-calculator.html">Wedding planner fee calculator</a>
+      <a href="photographer-pricing-calculator.html">Photographer pricing calculator</a>
+      <a href="bakery-pricing-calculator.html">Bakery pricing calculator</a>
+      <a href="fitness-coach-pricing-calculator.html">Personal trainer pricing calculator</a>
+      <a href="quarterly-tax-calculator.html">Quarterly tax set-aside calculator</a>
+      <a href="realtor-commission-tax-calculator.html">Real estate commission &amp; tax calculator</a>
+      <a href="invoice-estimate-generator.html">Invoice &amp; estimate generator</a>
+      <a href="hvac-pricing-calculator.html">HVAC job costing calculator</a>
+      <a href="roofing-bid-calculator.html">Roofing bid calculator</a>
+      <a href="plumbing-pricing-calculator.html">Plumbing job costing calculator</a>
+      <a href="electrical-bid-calculator.html">Electrical bid calculator</a>
+      <a href="./">All calculators</a>
+    </div>
+  </section>
+</main>
+<footer class="site">
+  <div class="fwrap">
+    <p><b>Small Biz Pricing Tools</b> by <a href="https://ledgerkitdesign.gumroad.com" target="_blank" rel="noopener">LedgerKitDesign</a> · Free calculators for planning only — estimates, not tax, legal or accounting advice.</p>
+    <p>© 2026 LedgerKitDesign.</p>
+  </div>
+</footer>
+<script>
+(function(){
+  var $ = function(id){ return document.getElementById(id); };
+  var usd = function(n){ return (n < 0 ? '−$' : '$') + Math.round(Math.abs(n)).toLocaleString('en-US'); };
+  var usd2 = function(n){ return (n < 0 ? '−$' : '$') + Math.abs(n).toLocaleString('en-US', {minimumFractionDigits:2, maximumFractionDigits:2}); };
+  var pctStr = function(x, d){ return (x * 100).toFixed(d === undefined ? 1 : d).replace('-', '−') + '%'; };
+  var signedUsd2 = function(n){ return (n >= 0 ? '+$' : '−$') + Math.abs(n).toLocaleString('en-US', {minimumFractionDigits:2, maximumFractionDigits:2}); };
+  var trimNum = function(n){ return (Math.round(n * 100) / 100).toLocaleString('en-US'); };
+
+  /* ==CALC-START== */
+  var FT_MENU = {
+    'Smoked Brisket Plate': { code: 'M-01', category: 'Entree', price: 18.00, packaging: 0.55, wastePct: 20, ingredient: 3.37 },
+    'Pulled Pork Sandwich': { code: 'M-02', category: 'Entree', price: 12.00, packaging: 0.35, wastePct: 15, ingredient: 2.26 },
+    'Street Tacos (3)': { code: 'M-03', category: 'Entree', price: 10.00, packaging: 0.30, wastePct: 10, ingredient: 1.84 },
+    'Smash Burger': { code: 'M-04', category: 'Entree', price: 11.00, packaging: 0.35, wastePct: 8, ingredient: 2.22 },
+    'Loaded Fries': { code: 'M-05', category: 'Side', price: 9.00, packaging: 0.45, wastePct: 12, ingredient: 2.65 },
+    'Pulled Pork Mac & Cheese': { code: 'M-06', category: 'Entree', price: 12.00, packaging: 0.50, wastePct: 8, ingredient: 1.82 },
+    'Mac & Cheese Cup': { code: 'M-07', category: 'Side', price: 6.00, packaging: 0.35, wastePct: 5, ingredient: 0.90 },
+    'House Slaw': { code: 'M-08', category: 'Side', price: 4.00, packaging: 0.25, wastePct: 5, ingredient: 0.49 },
+    'Fresh Lemonade (16 oz)': { code: 'M-09', category: 'Drink', price: 4.00, packaging: 0.38, wastePct: 3, ingredient: 0.38 },
+    'Bottled Water': { code: 'M-10', category: 'Drink', price: 2.50, packaging: 0.05, wastePct: 0, ingredient: 0.30 }
+  };
+  var FT_DEFAULTS = { cookRate: 24, helperRate: 16, mileageRate: 0.70, generatorRate: 2.50 };
+
+  function round2(n){ return Math.round((n + Number.EPSILON) * 100) / 100; }
+
+  function ftCostsFor(menuItem) {
+    var m = FT_MENU[menuItem] || FT_MENU['Smoked Brisket Plate'];
+    return { ingredientCost: m.ingredient, wastePct: m.wastePct, packaging: m.packaging, menuPrice: m.price };
+  }
+
+  function calcFoodTruck(p) {
+    p = p || {};
+    var itemName = p.menuItem || 'Smoked Brisket Plate';
+    var item = FT_MENU[itemName] || FT_MENU['Smoked Brisket Plate'];
+    var ing = Math.max(0, Number(p.ingredientCost) || 0);
+    var wastePct = Math.min(95, Math.max(0, Number(p.wastePct) || 0));
+    var packaging = Math.max(0, Number(p.packaging) || 0);
+    var targetPct = Math.min(95, Math.max(0, Number(p.targetFoodPct) || 0));
+    var price = Math.max(0, Number(p.menuPrice) || 0);
+
+    var units = Math.max(0, Number(p.units) || 0);
+    var boothFee = Math.max(0, Number(p.boothFee) || 0);
+    var cookHours = Math.max(0, Number(p.cookHours) || 0);
+    var helperHours = Math.max(0, Number(p.helperHours) || 0);
+    var miles = Math.max(0, Number(p.miles) || 0);
+    var generatorHours = Math.max(0, Number(p.generatorHours) || 0);
+    var cardPct = Math.min(100, Math.max(0, Number(p.cardPct) || 0));
+    var serviceHours = Math.max(0, Number(p.serviceHours) || 0);
+    var comps = Math.max(0, Number(p.comps) || 0);
+
+    var wasteAdjusted = round2(ing / (1 - wastePct / 100));
+    var wasteLoss = round2(wasteAdjusted - ing);
+    var plateCost = round2(wasteAdjusted + packaging);
+    var foodCostPct = price > 0 ? plateCost / price : 0;
+    var suggestedRaw = targetPct > 0 ? plateCost / (targetPct / 100) : 0;
+    var suggested = suggestedRaw > 0 ? Math.ceil(suggestedRaw / 0.25 - 1e-9) * 0.25 : 0;
+    var priceGap = round2(price - suggested);
+    var profitPerServing = round2(price - plateCost);
+    var margin = price > 0 ? profitPerServing / price : 0;
+    var belowCost = price > 0 && profitPerServing < 0;
+    var aboveTarget = !belowCost && price > 0 && targetPct > 0 && foodCostPct > (targetPct / 100) + 1e-9;
+
+    var grossSales = round2(units * price);
+    var actualSales = round2(Math.max(0, grossSales - comps));
+    var foodCost = round2(units * plateCost);
+    var cardFee = round2(actualSales * cardPct / 100);
+    var labor = round2(cookHours * FT_DEFAULTS.cookRate + helperHours * FT_DEFAULTS.helperRate);
+    var mileage = round2(miles * FT_DEFAULTS.mileageRate);
+    var generator = round2(generatorHours * FT_DEFAULTS.generatorRate);
+    var fixedCost = round2(boothFee + labor + mileage + generator);
+    var totalCost = round2(fixedCost + foodCost + cardFee);
+    var netProfit = round2(actualSales - totalCost);
+    var eventMargin = actualSales > 0 ? netProfit / actualSales : 0;
+    var perEventHour = serviceHours > 0 ? round2(netProfit / serviceHours) : 0;
+    var contribution = price > 0 ? round2(price * (1 - cardPct / 100) - plateCost) : 0;
+    var breakEvenUnits = contribution > 0 ? Math.ceil((fixedCost + comps) / contribution - 1e-9) : 0;
+    var breakEvenSales = round2(breakEvenUnits * price);
+    var eventLoses = actualSales > 0 && netProfit < 0;
+    var eventShortOfBreakEven = !eventLoses && actualSales > 0 && contribution > 0 && units < breakEvenUnits;
+
+    return {
+      menuItem: itemName, itemCode: item.code, category: item.category,
+      ingredientCost: ing, wastePct: wastePct, wasteAdjusted: wasteAdjusted, wasteLoss: wasteLoss,
+      packaging: packaging, targetFoodPct: targetPct, menuPrice: price,
+      plateCost: plateCost, foodCostPct: foodCostPct, suggestedRaw: suggestedRaw, suggested: suggested,
+      priceGap: priceGap, profitPerServing: profitPerServing, margin: margin,
+      belowCost: belowCost, aboveTarget: aboveTarget,
+      units: units, boothFee: boothFee, cookHours: cookHours, helperHours: helperHours,
+      miles: miles, generatorHours: generatorHours, cardPct: cardPct, serviceHours: serviceHours, comps: comps,
+      grossSales: grossSales, actualSales: actualSales, foodCost: foodCost, cardFee: cardFee,
+      labor: labor, mileage: mileage, generator: generator, fixedCost: fixedCost, totalCost: totalCost,
+      netProfit: netProfit, eventMargin: eventMargin, perEventHour: perEventHour,
+      contribution: contribution, breakEvenUnits: breakEvenUnits, breakEvenSales: breakEvenSales,
+      eventLoses: eventLoses, eventShortOfBreakEven: eventShortOfBreakEven
+    };
+  }
+  /* ==CALC-END== */
+
+  function read() {
+    return {
+      menuItem: $('menuItem').value,
+      ingredientCost: $('ingredientCost').value, wastePct: $('wastePct').value, packaging: $('packaging').value,
+      targetFoodPct: $('targetFoodPct').value, menuPrice: $('menuPrice').value,
+      units: $('units').value, boothFee: $('boothFee').value, cookHours: $('cookHours').value,
+      helperHours: $('helperHours').value, miles: $('miles').value, generatorHours: $('generatorHours').value,
+      cardPct: $('cardPct').value, serviceHours: $('serviceHours').value, comps: $('comps').value
+    };
+  }
+
+  function fillItem() {
+    var c = ftCostsFor($('menuItem').value);
+    $('ingredientCost').value = c.ingredientCost;
+    $('wastePct').value = c.wastePct;
+    $('packaging').value = c.packaging;
+    $('menuPrice').value = c.menuPrice;
+  }
+
+  function render() {
+    var p = read();
+    var r = calcFoodTruck(p);
+
+    $('plateCost').textContent = usd2(r.plateCost);
+    $('plateNote').textContent = 'Waste-adjusted food ' + usd2(r.wasteAdjusted) + ' + packaging ' + usd2(r.packaging) + ' — ' + pctStr(r.foodCostPct, 1) + ' of the ' + usd2(r.menuPrice) + ' menu price.';
+    $('profitPill').textContent = r.menuPrice > 0 ? usd2(r.profitPerServing) + ' profit / plate' : '— / plate';
+
+    $('dItem').textContent = r.itemCode + ' · ' + r.menuItem;
+    $('rMenuPrice').textContent = usd2(r.menuPrice);
+    $('rIng').textContent = usd2(r.ingredientCost);
+    $('dWaste').textContent = trimNum(r.wastePct) + '% of food';
+    $('rWasteLoss').textContent = usd2(r.wasteLoss);
+    $('dWasteAdj').textContent = usd2(r.ingredientCost) + ' ÷ (1 − ' + trimNum(r.wastePct) + '%)';
+    $('rWasteAdj').textContent = usd2(r.wasteAdjusted);
+    $('rPack').textContent = usd2(r.packaging);
+    $('rPlate').textContent = usd2(r.plateCost);
+    $('dFc').textContent = usd2(r.plateCost) + ' ÷ ' + usd2(r.menuPrice);
+    $('rFc').textContent = pctStr(r.foodCostPct, 1);
+    $('dSuggested').textContent = 'target ' + trimNum(r.targetFoodPct) + '% food cost · $0.25 steps';
+    $('rSuggested').textContent = usd2(r.suggested);
+    $('rGap').textContent = signedUsd2(r.priceGap);
+    $('rProfitServing').textContent = usd2(r.profitPerServing);
+    $('rProfitServing').className = r.profitPerServing >= 0 ? 'pos' : 'neg';
+    $('rMargin').textContent = pctStr(r.margin, 1);
+    $('priceNote').textContent = 'Waste-adjusted food = ' + usd2(r.ingredientCost) + ' ÷ (1 − ' + trimNum(r.wastePct) + '%) = ' + usd2(r.wasteAdjusted) + '. Plate cost = ' + usd2(r.wasteAdjusted) + ' + ' + usd2(r.packaging) + ' packaging = ' + usd2(r.plateCost) + '. Food cost = ' + usd2(r.plateCost) + ' ÷ ' + usd2(r.menuPrice) + ' = ' + pctStr(r.foodCostPct, 1) + '. Suggested price = ' + usd2(r.plateCost) + ' ÷ ' + trimNum(r.targetFoodPct) + '% = ' + usd2(r.suggestedRaw) + ', rounded up to the next $0.25 → ' + usd2(r.suggested) + '.';
+
+    var v = $('verdict');
+    if (r.menuPrice <= 0) {
+      v.className = 'verdict neutral';
+      v.textContent = 'Enter a menu price to see food cost %, the suggested price, profit per serving and margin.';
+    } else if (r.belowCost) {
+      v.className = 'verdict bad';
+      v.textContent = 'Menu price is below plate cost — at ' + usd2(r.menuPrice) + ' this plate loses ' + usd2(Math.abs(r.profitPerServing)) + ' per serving (' + usd2(r.plateCost) + ' plate cost).';
+    } else if (r.aboveTarget) {
+      v.className = 'verdict warn';
+      v.textContent = 'Above your ' + pctStr(r.targetFoodPct / 100, 1) + ' food cost target — ' + usd2(r.plateCost) + ' plate cost is ' + pctStr(r.foodCostPct, 1) + ' of the ' + usd2(r.menuPrice) + ' menu price. The suggested price is ' + usd2(r.suggested) + ' — ' + usd2(Math.abs(r.priceGap)) + ' more.';
+    } else {
+      v.className = 'verdict ok';
+      v.textContent = 'Within your ' + pctStr(r.targetFoodPct / 100, 1) + ' food cost target — ' + usd2(r.plateCost) + ' plate cost is ' + pctStr(r.foodCostPct, 1) + ' of the ' + usd2(r.menuPrice) + ' menu price and keeps ' + usd2(r.profitPerServing) + ' (' + pctStr(r.margin, 1) + ') per plate, ' + usd2(Math.abs(r.priceGap)) + ' ' + (r.priceGap >= 0 ? 'above' : 'below') + ' the ' + usd2(r.suggested) + ' suggested price.';
+    }
+
+    $('eUnits').textContent = Math.round(r.units).toLocaleString('en-US');
+    $('dGross').textContent = Math.round(r.units).toLocaleString('en-US') + ' × ' + usd2(r.menuPrice);
+    $('eGross').textContent = usd2(r.grossSales);
+    $('eComps').textContent = '−' + usd2(r.comps);
+    $('eActual').textContent = usd2(r.actualSales);
+    $('dFood').textContent = Math.round(r.units).toLocaleString('en-US') + ' × ' + usd2(r.plateCost) + ' plate cost';
+    $('eFood').textContent = usd2(r.foodCost);
+    $('dCard').textContent = trimNum(r.cardPct) + '% of actual sales';
+    $('eCard').textContent = usd2(r.cardFee);
+    $('dLabor').textContent = r.cookHours.toFixed(1) + ' h × $24 + ' + r.helperHours.toFixed(1) + ' h × $16';
+    $('eLabor').textContent = usd2(r.labor);
+    $('dMile').textContent = trimNum(r.miles) + ' mi × $0.70';
+    $('eMile').textContent = usd2(r.mileage);
+    $('dGen').textContent = r.generatorHours.toFixed(1) + ' h × $2.50';
+    $('eGen').textContent = usd2(r.generator);
+    $('eBooth').textContent = usd2(r.boothFee);
+    $('eTotalCost').textContent = usd2(r.totalCost);
+    $('eNet').textContent = usd2(r.netProfit);
+    $('eNet').className = r.netProfit >= 0 ? 'pos' : 'neg';
+    $('eMargin').textContent = pctStr(r.eventMargin, 1);
+    $('dPerHour').textContent = r.serviceHours.toFixed(1) + ' service h';
+    $('ePerHour').textContent = r.serviceHours > 0 ? usd2(r.perEventHour) : '—';
+    $('dBep').textContent = r.contribution > 0 ? 'fixed ' + usd2(r.fixedCost + r.comps) + ' ÷ ' + usd2(r.contribution) + ' per plate' : 'contribution ≤ $0';
+    $('eBepUnits').textContent = r.contribution > 0 ? Math.round(r.breakEvenUnits).toLocaleString('en-US') : '—';
+    $('eBepSales').textContent = r.contribution > 0 ? usd2(r.breakEvenSales) : '—';
+    $('eventNote').textContent = 'Fixed cost = ' + usd2(r.boothFee) + ' booth + ' + usd2(r.labor) + ' labor + ' + usd2(r.mileage) + ' mileage + ' + usd2(r.generator) + ' generator = ' + usd2(r.fixedCost) + '. Each plate keeps ' + usd2(r.contribution) + ' (' + usd2(r.menuPrice) + ' × (1 − ' + trimNum(r.cardPct) + '%) − ' + usd2(r.plateCost) + ' plate cost) → break-even ' + Math.round(r.breakEvenUnits).toLocaleString('en-US') + ' plates. Total event cost = ' + usd2(r.fixedCost) + ' + ' + usd2(r.foodCost) + ' food + ' + usd2(r.cardFee) + ' card fees = ' + usd2(r.totalCost) + '. Net profit = ' + usd2(r.actualSales) + ' − ' + usd2(r.totalCost) + ' = ' + usd2(r.netProfit) + '.';
+
+    var ev = $('eventVerdict');
+    if (r.actualSales <= 0 || r.units <= 0) {
+      ev.className = 'verdict neutral';
+      ev.textContent = 'Enter expected plates sold to see event net profit, profit per event hour and break-even plates.';
+    } else if (r.eventLoses) {
+      ev.className = 'verdict bad';
+      ev.textContent = 'This event loses money at ' + Math.round(r.units).toLocaleString('en-US') + ' plates — actual sales ' + usd2(r.actualSales) + ' against ' + usd2(r.totalCost) + ' of event cost, ' + usd2(Math.abs(r.netProfit)) + ' short. Break-even is ' + Math.round(r.breakEvenUnits).toLocaleString('en-US') + ' plates (' + usd2(r.breakEvenSales) + ').';
+    } else if (r.eventShortOfBreakEven) {
+      ev.className = 'verdict warn';
+      ev.textContent = 'Under break-even — ' + Math.round(r.units).toLocaleString('en-US') + ' plates clears ' + usd2(r.netProfit) + '. Break-even is ' + Math.round(r.breakEvenUnits).toLocaleString('en-US') + ' plates (' + usd2(r.breakEvenSales) + ').';
+    } else {
+      ev.className = 'verdict ok';
+      ev.textContent = 'At ' + Math.round(r.units).toLocaleString('en-US') + ' plates this event nets ' + usd2(r.netProfit) + ' — ' + (r.serviceHours > 0 ? usd2(r.perEventHour) + ' per event hour' : usd2(r.eventMargin * 100) + '% margin') + '. Break-even is ' + Math.round(r.breakEvenUnits).toLocaleString('en-US') + ' plates (' + usd2(r.breakEvenSales) + ').';
+    }
+  }
+
+  $('menuItem').addEventListener('change', function(){ fillItem(); render(); });
+  ['ingredientCost','wastePct','packaging','targetFoodPct','menuPrice','units','boothFee','cookHours','helperHours','miles','generatorHours','cardPct','serviceHours','comps'].forEach(function(id){
+    $(id).addEventListener('input', render);
+    $(id).addEventListener('change', render);
+  });
+  render();
+})();
+</script>
+</body>
+</html>
