@@ -1,0 +1,811 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tree Service Job Costing &amp; Equipment Rate Calculator (Free)</title>
+<meta name="description" content="Free tree service job costing calculator: work type, height, DBH and risk multipliers, equipment true cost per hour, break-even, minimum quote and profit per crew-hour.">
+<link rel="canonical" href="https://dotorymook-studio.github.io/small-biz-pricing-tools/tree-service-cost-calculator.html">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#1B3A5C">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Small Biz Pricing Tools">
+<meta property="og:title" content="Tree Service Job Costing &amp; Equipment Rate Calculator (Free)">
+<meta property="og:description" content="Work type × height × DBH × risk = combined difficulty factor → labor, equipment charge at true cost per hour, break-even, minimum quote, profit per crew-hour and an Equipment undercharged verdict.">
+<meta property="og:url" content="https://dotorymook-studio.github.io/small-biz-pricing-tools/tree-service-cost-calculator.html">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://dotorymook-studio.github.io/small-biz-pricing-tools/og_image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Tree Service Job Costing &amp; Equipment Rate Calculator (Free)">
+<meta name="twitter:description" content="Removal 1.10 × 41-60 ft 1.15 × 24 in. 1.00 × High 1.20 = 1.518; 4.5 h × 3 crew = 13.5 crew-hr; labor $1,946.84 + chipper $225 + insurance $173.75 = list $2,345.59; break-even $685.65; profit $1,764.35 ($130.69/crew-hr, 72.0%); minimum quote $1,145. Free, no sign-up.">
+<meta name="twitter:image" content="https://dotorymook-studio.github.io/small-biz-pricing-tools/og_image.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231B3A5C'/%3E%3Ctext x='32' y='45' font-size='38' font-family='Arial,sans-serif' font-weight='700' text-anchor='middle' fill='%23fff'%3E%24%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareApplication", "@id": "https://dotorymook-studio.github.io/small-biz-pricing-tools/tree-service-cost-calculator.html#app", "name": "Tree Service Job Costing & Equipment Rate Calculator", "url": "https://dotorymook-studio.github.io/small-biz-pricing-tools/tree-service-cost-calculator.html", "description": "Free tree service job costing calculator. Enter work type, tree height band, trunk diameter (DBH), risk level, crew hours, crew size, equipment and equipment hours, round-trip miles, wood waste tons and your quote with the base crew-hour bill rate, crew cost, mileage, target margin, card fees, wood disposal and insurance & safety surcharge to get the combined difficulty factor, labor charge, equipment charge, list price, break-even, minimum quote, profit per crew-hour and equipment charge vs cost.", "applicationCategory": "BusinessApplication", "applicationSubCategory": "Tree Service Job Costing Calculator", "operatingSystem": "Web browser (desktop and mobile)", "browserRequirements": "Requires JavaScript", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "featureList": ["Rate card multipliers: 5 work types, 5 tree height bands, 5 trunk diameter (DBH) bands and 4 risk levels", "Combined difficulty factor, crew hours, labor charge, equipment charge and 8% insurance & safety surcharge", "LIST PRICE from the rate card and quote vs list price gap", "True cost per hour for 12 pieces of equipment: charge rate, profit per hour, status and recommended rate", "Break-even cost, minimum quote at the target margin (rounded up to $5), profit, profit per crew-hour and margin", "Equipment charge vs cost with an Equipment undercharged verdict, deposit, balance and tax set-aside"], "inLanguage": "en-US", "publisher": {"@type": "Organization", "name": "LedgerKitDesign", "url": "https://ledgerkitdesign.gumroad.com"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I price a tree removal or trimming job?", "acceptedAnswer": {"@type": "Answer", "text": "Multiply the base crew-hour bill rate by the combined difficulty factor: work type × tree height × trunk diameter (DBH) × risk. The default Removal is 1.10 × 1.15 (41-60 ft) × 1.00 (24 in. DBH) × 1.20 (High) = 1.518. Crew hours = 4.5 hours on site × 3 crew = 13.5, so labor is 13.5 × $95 × 1.518 = $1,946.84. Add the equipment charge (13 in. brush chipper $45/hr × 5 h = $225.00) and the 8% insurance & safety surcharge ($173.75) and the LIST PRICE is $2,345.59 — the default $2,450 quote is $104.41 above it."}}, {"@type": "Question", "name": "What is the combined difficulty factor?", "acceptedAnswer": {"@type": "Answer", "text": "It is the product of four multipliers from the RATE_CARD: work type (Trim / Prune 1.00, Removal 1.10, Stump Grinding 0.80, Emergency Storm 1.30, Crane Removal 1.25), tree height (Up to 20 ft 0.85 to Over 80 ft 1.50), trunk diameter DBH (Up to 12 in 0.90 to Over 48 in 1.45) and risk (Low 0.90, Standard 1.00, High 1.20, Extreme 1.40). Removal × 41-60 ft × 24 in. × High = 1.10 × 1.15 × 1.00 × 1.20 = 1.518. A Low-risk 21-40 ft trim is 1.00 × 1.00 × 1.00 × 0.90 = 0.90; an Extreme crane removal of an 85 ft, 50 in. tree is 1.25 × 1.50 × 1.45 × 1.40 = 3.8063."}}, {"@type": "Question", "name": "What is equipment charge vs cost, and what does Equipment undercharged mean?", "acceptedAnswer": {"@type": "Answer", "text": "Every machine has a true cost per hour (depreciation, maintenance & insurance, fuel and any rental fee) and a charge rate you bill the customer. Equipment charge vs cost = charge rate × hours − true cost/hr × hours. The 13 in. brush chipper costs $18.83/hr and bills $45/hr, so 5 hours is +$130.85. When the charge rate is below the true cost the verdict reads Equipment undercharged: the 24 hp stump grinder bills $20/hr against $22.00/hr (−$2.00/hr, −$10.00 on 5 hours) and the rented trailer stump grinder bills $150/hr against $180.00/hr (−$30.00/hr, −$150.00 on 5 hours)."}}, {"@type": "Question", "name": "How is the equipment's true cost per hour calculated?", "acceptedAnswer": {"@type": "Answer", "text": "Depreciation a year = (purchase price − salvage value) ÷ life in years. Ownership per hour = depreciation a year ÷ hours used a year. Maintenance per hour = maintenance & insurance a year ÷ hours a year. TRUE COST PER HOUR = ownership + maintenance + fuel & lube per hour + rental per hour. Example — the 60 ft bucket truck: ($68,000 − $12,000) ÷ 12 = $4,666.67 a year ÷ 450 h = $10.37/hr ownership, plus $14.44/hr maintenance and $12.00/hr fuel = $36.81/hr. At a $40/hr charge it is Thin margin; the recommended rate at a 40% target is $65/hr. A rented crane truck is simply its $250/hr rental; billing $320/hr leaves $70/hr."}}, {"@type": "Question", "name": "What is the minimum quote and how is it set?", "acceptedAnswer": {"@type": "Answer", "text": "MINIMUM QUOTE = break-even cost ÷ (1 − target margin), rounded up to the next $5. On the default job the break-even is $685.65 (crew $432.00 + equipment $94.15 + wood waste $72.00 + mileage $23.80 + card fees $63.70), so at a 40% target the minimum quote is $1,145. At a 30% target it is $980; at 50% it is $1,375. The default $2,450 quote is $1,305 above the minimum, earning $1,764.35 of profit — $130.69 per crew-hour and a 72.0% margin."}}, {"@type": "Question", "name": "What does wood waste and chip disposal cost?", "acceptedAnswer": {"@type": "Answer", "text": "Wood waste / chip disposal = tons × the SETUP rate ($45 a ton by default). On the default job 1.6 tons × $45 = $72.00. At 0 tons it is $0.00; at 3 tons it is $135.00, which lifts break-even by $63.00. Rented equipment can help here too: the 15 in. chipper (rented) is $75/hr, so 5 hours adds $375.00 to the equipment cost and $575.00 to the charge."}}, {"@type": "Question", "name": "Is this tree service job costing calculator free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, it is free and there is no sign-up. Everything runs in your browser; nothing you type is sent anywhere or stored on a server. It is a planning estimate — check your own machine costs, crew rates, wood-waste fees and local rules before you send a quote."}}]}]}
+</script>
+</head>
+<body>
+<header class="site">
+  <div class="hwrap">
+    <a class="brand" href="./">Small Biz Pricing Tools</a>
+    <span class="byline">by LedgerKitDesign</span>
+    <nav aria-label="Calculators">
+      <a href="./">All calculators</a>
+      <a href="cleaning-pricing-calculator.html">Cleaning</a>
+      <a href="commercial-cleaning-contract-calculator.html">Commercial cleaning</a>
+      <a href="pet-grooming-pricing-calculator.html">Pet grooming</a>
+      <a href="mobile-beauty-pricing-calculator.html">Mobile beauty</a>
+      <a href="handyman-estimate-calculator.html">Handyman</a>
+      <a href="airbnb-profit-calculator.html">Airbnb</a>
+      <a href="airbnb-str-profit-calculator.html">STR payout</a>
+      <a href="lawn-care-pricing-calculator.html">Lawn care</a>
+      <a href="landscaping-pricing-calculator.html">Landscaping</a>
+      <a href="mobile-detailing-pricing-calculator.html">Detailing</a>
+      <a href="auto-detailing-pricing-calculator.html">Auto detailing</a>
+      <a href="painting-estimate-calculator.html">Painting</a>
+      <a href="painting-bid-calculator.html">Painting bid</a>
+      <a href="wedding-planner-pricing-calculator.html">Wedding</a>
+      <a href="photographer-pricing-calculator.html">Photography</a>
+      <a href="bakery-pricing-calculator.html">Bakery</a>
+      <a href="fitness-coach-pricing-calculator.html">Fitness</a>
+      <a href="quarterly-tax-calculator.html">Quarterly tax</a>
+      <a href="realtor-commission-tax-calculator.html">Realtor commission</a>
+      <a href="invoice-estimate-generator.html">Invoice</a>
+      <a href="hvac-pricing-calculator.html">HVAC</a>
+      <a href="roofing-bid-calculator.html">Roofing</a>
+      <a href="plumbing-pricing-calculator.html">Plumbing</a>
+      <a href="electrical-bid-calculator.html">Electrical</a>
+      <a href="food-truck-pricing-calculator.html">Food truck</a>
+      <a href="pet-sitting-pricing-calculator.html">Pet sitting</a>
+      <a href="mobile-dj-pricing-calculator.html">Mobile DJ</a>
+      <a href="pool-service-route-calculator.html">Pool service</a>
+      <a href="house-flipping-deal-calculator.html">House flipping</a>
+      <a href="wedding-budget-calculator.html">Wedding budget</a>
+      <a href="junk-removal-pricing-calculator.html">Junk removal</a>
+      <a href="tree-service-cost-calculator.html" aria-current="page">Tree service</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <p class="crumb"><a href="./">← All free calculators</a></p>
+  <div class="kicker">Tree service &amp; arborist · Free job costing &amp; equipment rate calculator</div>
+  <h1>Tree Service Job Costing &amp; Equipment Rate Calculator</h1>
+  <p class="lead">Price a tree job with a real rate card and then cost it machine by machine: pick the work type, tree height band, trunk diameter (DBH) and risk level, type crew hours, crew size, equipment and equipment hours, round-trip miles, wood waste tons and your quote → work-type, height, diameter and risk factors, combined difficulty factor, labor charge, equipment charge, insurance &amp; safety surcharge, list price, crew labor, equipment true cost, wood waste, mileage, card fees, break-even cost, minimum quote, profit, profit per crew-hour, equipment charge vs cost and a verdict. No sign-up; everything runs in your browser.</p>
+
+  <div class="calc-grid">
+    <section class="card" aria-labelledby="inputs-h">
+      <h2 id="inputs-h">This tree job</h2>
+      <fieldset>
+        <legend>Rate card — the job</legend>
+        <div class="grid2">
+          <div class="field">
+            <label for="workType">Work type</label>
+            <select id="workType">
+              <option value="Trim / Prune">Trim / Prune — ×1.00</option>
+              <option value="Removal" selected>Removal — ×1.10</option>
+              <option value="Stump Grinding">Stump Grinding — ×0.80</option>
+              <option value="Emergency Storm">Emergency Storm — ×1.30</option>
+              <option value="Crane Removal">Crane Removal — ×1.25</option>
+            </select>
+            <div class="hint">Work-type multiplier — default Removal ×1.10.</div>
+          </div>
+          <div class="field">
+            <label for="heightBand">Tree height band</label>
+            <select id="heightBand">
+              <option value="Up to 20 ft">Up to 20 ft — ×0.85</option>
+              <option value="21-40 ft">21-40 ft — ×1.00</option>
+              <option value="41-60 ft" selected>41-60 ft — ×1.15</option>
+              <option value="61-80 ft">61-80 ft — ×1.30</option>
+              <option value="Over 80 ft">Over 80 ft — ×1.50</option>
+            </select>
+            <div class="hint">Height multiplier — default 41-60 ft ×1.15.</div>
+          </div>
+          <div class="field">
+            <label for="dbh">Trunk diameter (DBH, in)</label>
+            <input id="dbh" type="number" inputmode="decimal" value="24" min="0" max="120" step="1">
+            <div class="hint">Diameter at breast height → Up to 12 in ×0.90 · 13-24 in ×1.00 · 25-36 in ×1.15 · 37-48 in ×1.30 · Over 48 in ×1.45. Default 24 in.</div>
+          </div>
+          <div class="field">
+            <label for="risk">Risk / difficulty</label>
+            <select id="risk">
+              <option value="Low">Low — ×0.90</option>
+              <option value="Standard">Standard — ×1.00</option>
+              <option value="High" selected>High — ×1.20</option>
+              <option value="Extreme">Extreme — ×1.40</option>
+            </select>
+            <div class="hint">Risk multiplier — default High ×1.20 (near house, fence, pool or wires).</div>
+          </div>
+          <div class="field">
+            <label for="hours">Crew hours on site</label>
+            <input id="hours" type="number" inputmode="decimal" value="4.5" min="0" max="24" step="0.25">
+            <div class="hint">Hours the crew is on site, before multiplying by crew size — default 4.5 h.</div>
+          </div>
+          <div class="field">
+            <label for="crew">Crew size (people)</label>
+            <input id="crew" type="number" inputmode="numeric" value="3" min="0" max="12" step="1">
+            <div class="hint">Crew hours = hours on site × crew size — default 3 people.</div>
+          </div>
+          <div class="field">
+            <label for="equipment">Equipment used (primary)</label>
+            <select id="equipment">
+              <option value="13 in. brush chipper" selected>13 in. brush chipper — bill $45/hr · cost $18.83/hr</option>
+              <option value="Stump grinder 24 hp">Stump grinder 24 hp — bill $20/hr · cost $22/hr</option>
+              <option value="Bucket truck 60 ft">Bucket truck 60 ft — bill $40/hr · cost $36.81/hr</option>
+              <option value="Crane truck 50 ton + operator">Crane truck 50 ton + operator — bill $320/hr · cost $250/hr</option>
+              <option value="15 in. chainsaw pair">15 in. chainsaw pair — bill $6/hr · cost $4.63/hr</option>
+              <option value="Climbing kit - ropes & saddle">Climbing kit - ropes & saddle — bill $8/hr · cost $1.17/hr</option>
+              <option value="Rigging kit - blocks & slings">Rigging kit - blocks & slings — bill $5/hr · cost $0.69/hr</option>
+              <option value="14 ft debris trailer">14 ft debris trailer — bill $18/hr · cost $4/hr</option>
+              <option value="Mini skid steer 48 in.">Mini skid steer 48 in. — bill $55/hr · cost $19.07/hr</option>
+              <option value="6 in. backup chipper (rented)">6 in. backup chipper (rented) — bill $140/hr · cost $95/hr</option>
+              <option value="Trailer stump grinder (rented)">Trailer stump grinder (rented) — bill $150/hr · cost $180/hr</option>
+              <option value="15 in. chipper (rented)">15 in. chipper (rented) — bill $115/hr · cost $75/hr</option>
+            </select>
+            <div class="hint">Charged at the charge rate per hour; costed at the true cost per hour from EQUIPMENT.</div>
+          </div>
+          <div class="field">
+            <label for="equipHours">Equipment hours</label>
+            <input id="equipHours" type="number" inputmode="decimal" value="5" min="0" max="24" step="0.5">
+            <div class="hint">How long the machine runs on the job — default 5 h.</div>
+          </div>
+          <div class="field">
+            <label for="miles">Round-trip miles</label>
+            <input id="miles" type="number" inputmode="numeric" value="34" min="0" max="1000" step="1">
+            <div class="hint">Drive to the job and back to the yard — default 34 miles.</div>
+          </div>
+          <div class="field">
+            <label for="tons">Wood waste / chip disposal (tons)</label>
+            <input id="tons" type="number" inputmode="decimal" value="1.6" min="0" max="100" step="0.1">
+            <div class="hint">Brush, logs and chips hauled off — default 1.6 tons.</div>
+          </div>
+          <div class="field">
+            <label for="quote">Your quote ($)</label>
+            <input id="quote" type="number" inputmode="decimal" value="2450" min="0" max="100000" step="25">
+            <div class="hint">What you plan to charge the customer — default $2,450.</div>
+          </div>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Costs &amp; targets (SETUP)</legend>
+        <div class="grid2">
+          <div class="field">
+            <label for="baseRate">Base crew-hour bill rate ($/hr)</label>
+            <input id="baseRate" type="number" inputmode="decimal" value="95" min="0" max="500" step="5">
+            <div class="hint">One crew-hour of work before the multipliers — SETUP default $95.</div>
+          </div>
+          <div class="field">
+            <label for="crewCost">Crew labor cost per hour ($/hr)</label>
+            <input id="crewCost" type="number" inputmode="decimal" value="32" min="0" max="200" step="1">
+            <div class="hint">Wages + payroll taxes — what one crew hour really costs you. SETUP default $32.</div>
+          </div>
+          <div class="field">
+            <label for="mileageRate">Mileage rate per mile ($)</label>
+            <input id="mileageRate" type="number" inputmode="decimal" value="0.70" min="0" max="5" step="0.05">
+            <div class="hint">Fuel + wear for the truck — SETUP default $0.70.</div>
+          </div>
+          <div class="field">
+            <label for="targetMarginPct">Target profit margin % (pricing)</label>
+            <input id="targetMarginPct" type="number" inputmode="decimal" value="40" min="0" max="90" step="1">
+            <div class="hint">Profit you want to keep as a share of the quote — SETUP default 40%.</div>
+          </div>
+          <div class="field">
+            <label for="cardPct">Card processing fee % of sales</label>
+            <input id="cardPct" type="number" inputmode="decimal" value="2.6" min="0" max="20" step="0.1">
+            <div class="hint">Square / Stripe-style rate charged on card payments — SETUP default 2.6%.</div>
+          </div>
+          <div class="field">
+            <label for="depositPct">Deposit % of quote</label>
+            <input id="depositPct" type="number" inputmode="decimal" value="30" min="0" max="100" step="5">
+            <div class="hint">The deposit you ask for at booking — SETUP default 30%.</div>
+          </div>
+          <div class="field">
+            <label for="taxPct">Tax set-aside % of profit</label>
+            <input id="taxPct" type="number" inputmode="decimal" value="25" min="0" max="60" step="1">
+            <div class="hint">Share of net profit to move aside for income tax — SETUP default 25%.</div>
+          </div>
+          <div class="field">
+            <label for="minPerCrewHour">Minimum profit per crew-hour ($/hr)</label>
+            <input id="minPerCrewHour" type="number" inputmode="decimal" value="50" min="0" max="1000" step="5">
+            <div class="hint">Jobs under this $/crew-hr get a low-profit warning — SETUP default $50.</div>
+          </div>
+          <div class="field">
+            <label for="woodPerTon">Wood waste / chip disposal ($/ton)</label>
+            <input id="woodPerTon" type="number" inputmode="decimal" value="45" min="0" max="500" step="5">
+            <div class="hint">Tipping fee per ton of brush, logs and chips — SETUP default $45.</div>
+          </div>
+          <div class="field">
+            <label for="insPct">Insurance &amp; safety surcharge %</label>
+            <input id="insPct" type="number" inputmode="decimal" value="8" min="0" max="50" step="0.5">
+            <div class="hint">Added to labor + equipment on every quote — liability, rigging gear, spotters and permits. SETUP default 8%.</div>
+          </div>
+        </div>
+      </fieldset>
+    </section>
+
+    <section class="card result" aria-labelledby="result-h">
+      <div class="result-head">
+        <div>
+          <div class="kicker" id="result-h">Profit per crew-hour</div>
+          <div class="big" id="pph" aria-live="polite">$130.69</div>
+          <p class="sub" id="pphNote">$1,764.35 profit ÷ 13.5 crew hours — 72.0% margin on your $2,450.00 quote.</p>
+        </div>
+        <span class="pill" id="statusPill">At or above target</span>
+      </div>
+      <table class="breakdown">
+        <caption>From the rate card to profit per crew-hour</caption>
+        <tbody>
+          <tr class="minor"><td>Work-type factor <span class="det" id="dWork">Removal</span></td><td id="rWork">1.10</td></tr>
+          <tr class="minor"><td>Height factor <span class="det" id="dHeight">41-60 ft</span></td><td id="rHeight">1.15</td></tr>
+          <tr class="minor"><td>Diameter factor (from DBH) <span class="det" id="dDbh">24 in. → 13-24 in</span></td><td id="rDbh">1.00</td></tr>
+          <tr class="minor"><td>Risk factor <span class="det" id="dRisk">High</span></td><td id="rRisk">1.20</td></tr>
+          <tr class="sum"><td>COMBINED DIFFICULTY FACTOR <span class="det" id="dFactor">1.10 × 1.15 × 1.00 × 1.20</span></td><td id="rFactor">1.518</td></tr>
+          <tr><td>Crew hours (on site × crew) <span class="det" id="dCrewHours">4.5 h on site × 3 crew</span></td><td id="rCrewHours">13.5 h</td></tr>
+          <tr><td>Labor charge (crew-hrs × rate × factor) <span class="det" id="dLabor">13.5 × $95.00 × 1.518</span></td><td id="rLabor">$1,946.84</td></tr>
+          <tr><td>Equipment charge (charge/hr × hours) <span class="det" id="dEquipCharge">13 in. brush chipper $45.00/hr × 5 h</span></td><td id="rEquipCharge">$225.00</td></tr>
+          <tr class="minor"><td>Insurance &amp; safety surcharge (SETUP %) <span class="det" id="dInsurance">($1,946.84 + $225.00) × 8%</span></td><td id="rInsurance">$173.75</td></tr>
+          <tr class="sum"><td>LIST PRICE (rate card)</td><td id="rList">$2,345.59</td></tr>
+          <tr class="minor"><td>Crew labor cost (SETUP $/hr) <span class="det" id="dCrewLabor">13.5 × $32.00/hr</span></td><td id="rCrewLabor">$432.00</td></tr>
+          <tr class="minor"><td>Equipment cost (true cost/hr × hours) <span class="det" id="dEquipCost">$18.83/hr × 5 h</span></td><td id="rEquipCost">$94.15</td></tr>
+          <tr class="minor"><td>Wood waste / chip disposal (tons × $/ton) <span class="det" id="dWood">1.6 t × $45.00</span></td><td id="rWood">$72.00</td></tr>
+          <tr class="minor"><td>Truck &amp; mileage (miles × SETUP rate) <span class="det" id="dMiles">34 mi × $0.70</span></td><td id="rMiles">$23.80</td></tr>
+          <tr class="minor"><td>Card fees (your quote × SETUP %) <span class="det" id="dCardFees">$2,450.00 × 2.6%</span></td><td id="rCardFees">$63.70</td></tr>
+          <tr class="floor"><td>BREAK-EVEN COST (profit = $0)</td><td id="rBreakEven">$685.65</td></tr>
+          <tr><td>MINIMUM QUOTE (target margin) <span class="det" id="dMinQuote">break-even ÷ (1 − 40%), rounded up to $5</span></td><td id="rMinQuote">$1,145.00</td></tr>
+          <tr class="sum"><td>PROFIT ON YOUR QUOTE</td><td id="rProfit">$1,764.35</td></tr>
+          <tr><td>PROFIT PER CREW-HOUR <span class="det" id="dPph">$1,764.35 ÷ 13.5 h</span></td><td id="rPph">$130.69</td></tr>
+          <tr><td>EQUIPMENT CHARGE VS COST <span class="det" id="dEquipVs">$225.00 charge − $94.15 true cost · 13 in. brush chipper</span></td><td id="rEquipVs">+$130.85</td></tr>
+          <tr class="minor"><td>Profit margin on your quote</td><td id="rMargin">72.0%</td></tr>
+          <tr class="minor"><td>Quote vs list price (gap)</td><td id="rGap">+$104.41</td></tr>
+          <tr class="minor"><td>DEPOSIT DUE NOW (SETUP %) <span class="det" id="dDeposit">30% of the quote</span></td><td id="rDeposit">$735.00</td></tr>
+          <tr class="minor"><td>Balance due at completion</td><td id="rBalance">$1,715.00</td></tr>
+          <tr class="minor"><td>Tax set-aside (SETUP % of profit) <span class="det" id="dTax">25% of profit</span></td><td id="rTax">$441.09</td></tr>
+          <tr class="minor"><td>Profit after tax set-aside <span class="det" id="dMinPph">above your $50.00/crew-hr minimum</span></td><td id="rAfterTax">$1,323.26</td></tr>
+        </tbody>
+      </table>
+      <div class="check">
+        <div class="verdict warn" id="verdict" aria-live="polite">At or above target — Break-even $685.65, profit $1,764.35 (72.0%, $130.69 a crew-hour). Equipment 13 in. brush chipper: charge $225.00 vs true cost $94.15 (+$130.85). Minimum quote $1,145.00 (+$1,305.00 vs your quote). List price $2,345.59 (+$104.41).</div>
+      </div>
+    </section>
+  </div>
+
+  <aside class="cta" aria-labelledby="cta-h">
+    <div class="kicker">Full spreadsheet · Google Sheets &amp; Excel</div>
+    <h2 id="cta-h">Want the full 10-tab Google Sheets &amp; Excel OS (Rate Card, Quote, Jobs, Equipment &amp; Annual)?</h2>
+    <p>This calculator costs one job. The <b>Tree Service &amp; Arborist Job Costing OS</b> runs the whole business: a 19-multiplier rate card, a quote calculator, one job row per tree with crew hours and the machine it used, a 12-item EQUIPMENT register with true cost per hour, charge rate and recommended rate, expenses, invoices with overdue alerts and an annual profit and tax set-aside summary.</p>
+    <ul class="ticks">
+      <li>10 linked tabs: START HERE, DASHBOARD, SETUP, RATE_CARD, QUOTE, JOBS, EQUIPMENT, EXPENSES, INVOICES, ANNUAL</li>
+      <li>Works in Google Sheets and Microsoft Excel — no macros, no subscription</li>
+      <li>Instant download: .xlsx + plain-English PDF guide, with Summit Tree &amp; Arborist Co.'s July sample month filled in</li>
+    </ul>
+    <div class="btnrow">
+      <a class="btn primary" id="cta-gumroad" href="https://ledgerkitdesign.gumroad.com/l/tree-service-arborist-job-costing-os/LAUNCH30" target="_blank" rel="noopener">Get it on Gumroad — $12.60</a>
+    </div>
+    <p class="fine"><s>$18</s> <b>$12.60</b> with 30% off code <code>LAUNCH30</code> on Gumroad · Instant digital download.</p>
+  </aside>
+
+  <p class="upsell" id="upsell-bundle"><b>Want the whole spreadsheet library?</b> The <a href="https://ledgerkitdesign.gumroad.com/l/complete-28-spreadsheet-all-access-vault/LAUNCH30" target="_blank" rel="noopener">Complete 28-Spreadsheet All-Access Vault (28 spreadsheets)</a> covers every LedgerKit edition from cleaning to wedding budgets (A1–A28) — <s>$129</s> <b>$90.30</b> with code <code>LAUNCH30</code> (save 82% vs $504 separately). This tree-service spreadsheet is sold separately and is not part of that vault.</p>
+
+  <section class="section" aria-labelledby="how-h">
+    <h2 id="how-h">How the tree service job costing calculator works</h2>
+    <div class="explain">
+      <div><b>1 · The rate card</b><span>COMBINED DIFFICULTY FACTOR = work-type × height × diameter (DBH) × risk multiplier. The default Removal is 1.10 × 1.15 (41-60 ft) × 1.00 (24 in. DBH) × 1.20 (High) = 1.518. Height bands run 0.85 to 1.50, DBH bands 0.90 to 1.45 and risk 0.90 to 1.40.</span></div>
+      <div><b>2 · Labor, equipment and the list price</b><span>Crew hours = hours on site × crew size (4.5 × 3 = 13.5). Labor charge = crew hours × base crew-hour bill rate × factor (13.5 × $95 × 1.518 = $1,946.84). Equipment charge = charge rate/hr × equipment hours ($45 × 5 = $225.00). Insurance &amp; safety surcharge = (labor + equipment) × 8% = $173.75 → LIST PRICE $2,345.59.</span></div>
+      <div><b>3 · True costs, break-even and the verdict</b><span>Crew labor at $32/hr ($432.00), equipment true cost/hr × hours ($18.83 × 5 = $94.15), wood waste 1.6 t × $45 = $72.00, mileage 34 × $0.70 = $23.80, card fees $2,450 × 2.6% = $63.70 → BREAK-EVEN COST $685.65. MINIMUM QUOTE = break-even ÷ (1 − target margin), rounded up to $5 = $1,145. PROFIT = quote − break-even. EQUIPMENT CHARGE VS COST = equipment charge − equipment cost — negative means Equipment undercharged.</span></div>
+    </div>
+    <pre class="formula">COMBINED DIFFICULTY FACTOR = work-type × height × diameter (DBH) × risk multiplier
+Crew hours                 = hours on site × crew size
+Labor charge               = ROUND(crew hours × base crew-hour bill rate × factor, 2)
+Equipment charge           = ROUND(equipment charge/hr × equipment hours, 2)
+Insurance &amp; safety         = ROUND((labor charge + equipment charge) × SETUP ins %, 2)
+LIST PRICE                 = labor charge + equipment charge + insurance &amp; safety
+Crew labor cost            = ROUND(crew hours × SETUP crew $/hr, 2)
+Equipment cost             = ROUND(equipment TRUE COST/hr × equipment hours, 2)
+Wood waste / chip disposal = ROUND(tons × SETUP $/ton, 2)
+Truck &amp; mileage            = ROUND(miles × SETUP mileage rate, 2)
+Card fees                  = ROUND(your quote × SETUP card %, 2)
+BREAK-EVEN COST            = crew labor + equipment cost + wood waste + mileage + card fees
+MINIMUM QUOTE              = ROUNDUP(BREAK-EVEN COST ÷ (1 − target margin) ÷ 5, 0) × 5
+PROFIT                     = your quote − BREAK-EVEN COST
+Profit per crew-hour       = PROFIT ÷ crew hours
+EQUIPMENT CHARGE VS COST   = equipment charge − equipment cost
+Verdict                    = Below break-even if profit ≤ 0 · Equipment undercharged if charge vs cost &lt; 0 · Below target margin if margin &lt; target · otherwise At or above target</pre>
+    <p class="note">Estimates only. Machine costs, crew rates, wood-waste fees and local rules vary — use your own numbers. The defaults reproduce the QUOTE, RATE_CARD, EQUIPMENT and SETUP tabs of the Tree Service &amp; Arborist Job Costing OS (Summit Tree &amp; Arborist Co.): Removal, 41-60 ft, 24 in. DBH, High risk, 4.5 hours on site, crew 3, 13 in. brush chipper 5 hours, 34 miles, 1.6 tons of wood waste, a $2,450 quote, $95/hr base bill rate, $32/hr crew cost, $0.70 a mile, 40% target margin, 2.6% card fees, 30% deposit, 25% tax set-aside, $50 minimum per crew-hour, $45 a ton wood disposal and an 8% insurance &amp; safety surcharge.</p>
+  </section>
+
+  <section class="section" aria-labelledby="example-h">
+    <h2 id="example-h">Worked example: a 50 ft removal near the house at $2,450</h2>
+    <p>Take the calculator's default job: a Removal of a 41-60 ft tree, 24 in. DBH, High risk, 4.5 hours on site with a 3-person crew, the 13 in. brush chipper for 5 hours, 34 round-trip miles, 1.6 tons of wood waste and a $2,450 quote.</p>
+    <table class="breakdown">
+      <caption>Summit Tree &amp; Arborist Co. — the QUOTE tab, line by line</caption>
+      <tbody>
+        <tr><td><b>Line</b></td><td><b>Math</b></td><td><b>Amount</b></td></tr>
+        <tr><td>COMBINED DIFFICULTY FACTOR</td><td>1.10 × 1.15 × 1.00 × 1.20</td><td>1.518</td></tr>
+        <tr><td>Crew hours</td><td>4.5 h on site × 3 crew</td><td>13.5 h</td></tr>
+        <tr><td>Labor charge</td><td>13.5 × $95.00 × 1.518</td><td>$1,946.84</td></tr>
+        <tr><td>Equipment charge</td><td>13 in. brush chipper $45.00/hr × 5 h</td><td>$225.00</td></tr>
+        <tr><td>Insurance &amp; safety surcharge</td><td>($1,946.84 + $225.00) × 8%</td><td>$173.75</td></tr>
+        <tr class="sum"><td><b>LIST PRICE (rate card)</b></td><td>$1,946.84 + $225.00 + $173.75</td><td><b>$2,345.59</b></td></tr>
+        <tr><td>Crew labor cost</td><td>13.5 crew h × $32.00/hr</td><td>$432.00</td></tr>
+        <tr><td>Equipment cost (true cost per hour)</td><td>$18.83/hr × 5 h</td><td>$94.15</td></tr>
+        <tr><td>Wood waste / chip disposal</td><td>1.6 t × $45.00</td><td>$72.00</td></tr>
+        <tr><td>Truck &amp; mileage</td><td>34 mi × $0.70</td><td>$23.80</td></tr>
+        <tr><td>Card fees</td><td>$2,450.00 × 2.6%</td><td>$63.70</td></tr>
+        <tr class="floor"><td><b>BREAK-EVEN COST</b></td><td>$432.00 + $94.15 + $72.00 + $23.80 + $63.70</td><td><b>$685.65</b></td></tr>
+        <tr><td>Minimum quote (40% target)</td><td>$685.65 ÷ 0.60 = $1,142.75 → $1,145</td><td>$1,145</td></tr>
+        <tr class="sum"><td><b>PROFIT ON YOUR QUOTE</b></td><td>$2,450.00 − $685.65</td><td><b>$1,764.35</b></td></tr>
+        <tr><td>Profit per crew-hour</td><td>$1,764.35 ÷ 13.5 h</td><td>$130.69</td></tr>
+        <tr><td>Equipment charge vs cost</td><td>$225.00 − $94.15</td><td>+$130.85</td></tr>
+        <tr><td>Profit margin</td><td>$1,764.35 ÷ $2,450.00</td><td>72.0%</td></tr>
+        <tr><td>Quote vs list price (gap)</td><td>$2,450.00 − $2,345.59</td><td>+$104.41</td></tr>
+        <tr><td>Deposit due now (30%)</td><td>$2,450.00 × 30%</td><td>$735.00</td></tr>
+        <tr><td>Balance due at completion</td><td>$2,450.00 − $735.00</td><td>$1,715.00</td></tr>
+        <tr><td>Tax set-aside (25%)</td><td>$1,764.35 × 25%</td><td>$441.09</td></tr>
+        <tr class="sum"><td><b>Quote verdict</b></td><td>margin 72.0% ≥ 40% · equipment +$130.85 vs cost</td><td><b>At or above target</b></td></tr>
+      </tbody>
+    </table>
+    <p>The $2,450 quote clears the 40% target by a wide margin (72.0%), sits $104.41 above the $2,345.59 rate-card list price and $1,305 above the $1,145 minimum quote. The machine is pulling its weight too: 5 hours on the 13 in. brush chipper bills $225.00 against a true cost of $94.15 — $130.85 over. Look at a job like this if the machine had been billed under its cost: the verdict would read Equipment undercharged before anything else.</p>
+  </section>
+
+  <section class="section" aria-labelledby="card-h">
+    <h2 id="card-h">The multiplier rate card — work types, height, DBH and risk</h2>
+    <table class="breakdown">
+      <caption>Work types (A30 RATE_CARD)</caption>
+      <tbody>
+        <tr><td><b>Work type</b></td><td><b>Multiplier</b></td><td><b>Typical crew</b></td><td><b>Typical hours</b></td><td><b>What it covers</b></td></tr>
+          <tr><td>Trim / Prune</td><td>1.00</td><td>2</td><td>4.0 h</td><td>Crown cleaning, dead-wooding, shaping, sight-line pruning</td></tr>
+          <tr><td>Removal</td><td>1.10</td><td>3</td><td>6.0 h</td><td>Full removal: climb or bucket, rigging, section felling, cleanup</td></tr>
+          <tr><td>Stump Grinding</td><td>0.80</td><td>1</td><td>1.5 h</td><td>Grind the stump 6-8 in. below grade, backfill with chips</td></tr>
+          <tr><td>Emergency Storm</td><td>1.30</td><td>3</td><td>5.0 h</td><td>24/7 storm response: hanging limbs, split trunks, street clearance</td></tr>
+          <tr><td>Crane Removal</td><td>1.25</td><td>4</td><td>7.0 h</td><td>Crane-assisted removal near houses, wires or in a tight lot</td></tr>
+      </tbody>
+    </table>
+    <table class="breakdown">
+      <caption>Height, trunk diameter (DBH) and risk multipliers</caption>
+      <tbody>
+        <tr><td><b>Group</b></td><td><b>Band</b></td><td><b>Multiplier</b></td><td><b>Note</b></td></tr>
+          <tr><td>Height</td><td>Up to 20 ft</td><td>0.85</td><td>Small ornamentals and young trees</td></tr>
+          <tr><td>Height</td><td>21-40 ft</td><td>1.00</td><td>Standard residential tree - reference height</td></tr>
+          <tr><td>Height</td><td>41-60 ft</td><td>1.15</td><td>Large shade tree - rigging from the top</td></tr>
+          <tr><td>Height</td><td>61-80 ft</td><td>1.30</td><td>Tall mature tree - bucket truck or long climb</td></tr>
+          <tr><td>Height</td><td>Over 80 ft</td><td>1.50</td><td>Landmark tree - specialist rigging and spotters</td></tr>
+          <tr><td>Trunk diameter (DBH)</td><td>Up to 12 in DBH</td><td>0.90</td><td>Young / ornamental - light wood volume</td></tr>
+          <tr><td>Trunk diameter (DBH)</td><td>13-24 in (≤ 24 in DBH)</td><td>1.00</td><td>Standard residential tree</td></tr>
+          <tr><td>Trunk diameter (DBH)</td><td>25-36 in (≤ 36 in DBH)</td><td>1.15</td><td>Large tree - heavier limbs, more rigging</td></tr>
+          <tr><td>Trunk diameter (DBH)</td><td>37-48 in (≤ 48 in DBH)</td><td>1.30</td><td>Big removal - mill or split the wood</td></tr>
+          <tr><td>Trunk diameter (DBH)</td><td>Over 48 in (> 48 in DBH)</td><td>1.45</td><td>Heritage-size tree - crane or heavy rigging</td></tr>
+          <tr><td>Risk</td><td>Low</td><td>0.90</td><td>Open yard, away from wires, structures and slope</td></tr>
+          <tr><td>Risk</td><td>Standard</td><td>1.00</td><td>Typical backyard, one drop zone, no wires</td></tr>
+          <tr><td>Risk</td><td>High</td><td>1.20</td><td>Near house, fence, pool or service wires - rigging and spotters</td></tr>
+          <tr><td>Risk</td><td>Extreme</td><td>1.40</td><td>Power lines, steep slope, tight drop zone, permit or road closure</td></tr>
+      </tbody>
+    </table>
+    <p>Change one band at a time and price the job at the resulting rate-card list price — the same 13.5 crew hours, 5 chipper hours, 34 miles and 1.6 tons of wood waste are behind every row:</p>
+    <table class="breakdown">
+      <caption>Each band on its own — combined factor, labor charge, list price, then the profit, margin, profit per crew-hour and verdict if you quote that list price</caption>
+      <tbody>
+        <tr><td><b>Group</b></td><td><b>Band</b></td><td><b>Factor</b></td><td><b>Labor charge</b></td><td><b>List price</b></td><td><b>Profit at list price</b></td><td><b>Margin</b></td><td><b>Profit / crew-hour</b></td><td><b>Verdict</b></td></tr>
+          <tr><td>Work type</td><td>Trim / Prune</td><td>1.38</td><td>$1,769.85</td><td>$2,154.44</td><td>$1,476.47</td><td>68.5%</td><td>$109.37</td><td>At or above target</td></tr>
+          <tr><td>Work type</td><td>Removal</td><td>1.518</td><td>$1,946.84</td><td>$2,345.59</td><td>$1,662.65</td><td>70.9%</td><td>$123.16</td><td>At or above target</td></tr>
+          <tr><td>Work type</td><td>Stump Grinding</td><td>1.104</td><td>$1,415.88</td><td>$1,772.15</td><td>$1,104.12</td><td>62.3%</td><td>$81.79</td><td>At or above target</td></tr>
+          <tr><td>Work type</td><td>Emergency Storm</td><td>1.794</td><td>$2,300.80</td><td>$2,727.86</td><td>$2,034.99</td><td>74.6%</td><td>$150.74</td><td>At or above target</td></tr>
+          <tr><td>Work type</td><td>Crane Removal</td><td>1.725</td><td>$2,212.31</td><td>$2,632.29</td><td>$1,941.90</td><td>73.8%</td><td>$143.84</td><td>At or above target</td></tr>
+          <tr><td>Height</td><td>Up to 20 ft</td><td>1.122</td><td>$1,438.97</td><td>$1,797.09</td><td>$1,128.42</td><td>62.8%</td><td>$83.59</td><td>At or above target</td></tr>
+          <tr><td>Height</td><td>21-40 ft</td><td>1.32</td><td>$1,692.90</td><td>$2,071.33</td><td>$1,395.53</td><td>67.4%</td><td>$103.37</td><td>At or above target</td></tr>
+          <tr><td>Height</td><td>41-60 ft</td><td>1.518</td><td>$1,946.84</td><td>$2,345.59</td><td>$1,662.65</td><td>70.9%</td><td>$123.16</td><td>At or above target</td></tr>
+          <tr><td>Height</td><td>61-80 ft</td><td>1.716</td><td>$2,200.77</td><td>$2,619.83</td><td>$1,929.76</td><td>73.7%</td><td>$142.95</td><td>At or above target</td></tr>
+          <tr><td>Height</td><td>Over 80 ft</td><td>1.98</td><td>$2,539.35</td><td>$2,985.50</td><td>$2,285.93</td><td>76.6%</td><td>$169.33</td><td>At or above target</td></tr>
+          <tr><td>DBH</td><td>Up to 12 in (10 in.)</td><td>1.3662</td><td>$1,752.15</td><td>$2,135.32</td><td>$1,457.85</td><td>68.3%</td><td>$107.99</td><td>At or above target</td></tr>
+          <tr><td>DBH</td><td>13-24 in (20 in.)</td><td>1.518</td><td>$1,946.84</td><td>$2,345.59</td><td>$1,662.65</td><td>70.9%</td><td>$123.16</td><td>At or above target</td></tr>
+          <tr><td>DBH</td><td>25-36 in (30 in.)</td><td>1.7457</td><td>$2,238.86</td><td>$2,660.97</td><td>$1,969.83</td><td>74.0%</td><td>$145.91</td><td>At or above target</td></tr>
+          <tr><td>DBH</td><td>37-48 in (42 in.)</td><td>1.9734</td><td>$2,530.89</td><td>$2,976.36</td><td>$2,277.02</td><td>76.5%</td><td>$168.67</td><td>At or above target</td></tr>
+          <tr><td>DBH</td><td>Over 48 in (60 in.)</td><td>2.2011</td><td>$2,822.91</td><td>$3,291.74</td><td>$2,584.20</td><td>78.5%</td><td>$191.42</td><td>At or above target</td></tr>
+          <tr><td>Risk</td><td>Low</td><td>1.1385</td><td>$1,460.13</td><td>$1,819.94</td><td>$1,150.67</td><td>63.2%</td><td>$85.23</td><td>At or above target</td></tr>
+          <tr><td>Risk</td><td>Standard</td><td>1.265</td><td>$1,622.36</td><td>$1,995.15</td><td>$1,321.33</td><td>66.2%</td><td>$97.88</td><td>At or above target</td></tr>
+          <tr><td>Risk</td><td>High</td><td>1.518</td><td>$1,946.84</td><td>$2,345.59</td><td>$1,662.65</td><td>70.9%</td><td>$123.16</td><td>At or above target</td></tr>
+          <tr><td>Risk</td><td>Extreme</td><td>1.771</td><td>$2,271.31</td><td>$2,696.01</td><td>$2,003.96</td><td>74.3%</td><td>$148.44</td><td>At or above target</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="section" aria-labelledby="equip-h">
+    <h2 id="equip-h">Equipment rate check — is each machine billed above its true cost per hour?</h2>
+    <p>True cost per hour = depreciation a year ÷ hours a year + maintenance &amp; insurance a year ÷ hours a year + fuel &amp; lube per hour + rental per hour. Depreciation a year = (purchase price − salvage value) ÷ life. Undercharged when the charge rate is below the true cost; Thin margin when it is below 1.25× the true cost; recommended per hour = true cost ÷ (1 − 40% target), rounded up to $5.</p>
+    <table class="breakdown">
+      <caption>The 12 equipment items (A30 EQUIPMENT) — charge per hour vs true cost per hour, status and recommended rate</caption>
+      <tbody>
+        <tr><td><b>Equipment</b></td><td><b>Category</b></td><td><b>Owned / Rented</b></td><td><b>Charge / hr</b></td><td><b>True cost / hr</b></td><td><b>Profit / hr</b></td><td><b>Status</b></td><td><b>Recommended / hr</b></td></tr>
+          <tr><td>13 in. brush chipper</td><td>Chipper</td><td>Owned</td><td>$45.00</td><td>$18.83</td><td>+$26.17</td><td>Healthy</td><td>$35</td></tr>
+          <tr><td>Stump grinder 24 hp</td><td>Stump grinder</td><td>Owned</td><td>$20.00</td><td>$22.00</td><td>−$2.00</td><td>Undercharged</td><td>$40</td></tr>
+          <tr><td>Bucket truck 60 ft</td><td>Bucket truck</td><td>Owned</td><td>$40.00</td><td>$36.81</td><td>+$3.19</td><td>Thin margin</td><td>$65</td></tr>
+          <tr><td>Crane truck 50 ton + operator</td><td>Crane</td><td>Rented</td><td>$320.00</td><td>$250.00</td><td>+$70.00</td><td>Healthy</td><td>$420</td></tr>
+          <tr><td>15 in. chainsaw pair</td><td>Saw</td><td>Owned</td><td>$6.00</td><td>$4.63</td><td>+$1.37</td><td>Healthy</td><td>$10</td></tr>
+          <tr><td>Climbing kit - ropes & saddle</td><td>Rigging</td><td>Owned</td><td>$8.00</td><td>$1.17</td><td>+$6.83</td><td>Healthy</td><td>$5</td></tr>
+          <tr><td>Rigging kit - blocks & slings</td><td>Rigging</td><td>Owned</td><td>$5.00</td><td>$0.69</td><td>+$4.31</td><td>Healthy</td><td>$5</td></tr>
+          <tr><td>14 ft debris trailer</td><td>Trailer</td><td>Owned</td><td>$18.00</td><td>$4.00</td><td>+$14.00</td><td>Healthy</td><td>$10</td></tr>
+          <tr><td>Mini skid steer 48 in.</td><td>Loader</td><td>Owned</td><td>$55.00</td><td>$19.07</td><td>+$35.93</td><td>Healthy</td><td>$35</td></tr>
+          <tr><td>6 in. backup chipper (rented)</td><td>Chipper</td><td>Rented</td><td>$140.00</td><td>$95.00</td><td>+$45.00</td><td>Healthy</td><td>$160</td></tr>
+          <tr><td>Trailer stump grinder (rented)</td><td>Stump grinder</td><td>Rented</td><td>$150.00</td><td>$180.00</td><td>−$30.00</td><td>Undercharged</td><td>$300</td></tr>
+          <tr><td>15 in. chipper (rented)</td><td>Chipper</td><td>Rented</td><td>$115.00</td><td>$75.00</td><td>+$40.00</td><td>Healthy</td><td>$125</td></tr>
+      </tbody>
+    </table>
+    <p>Two machines lose money every hour they turn: the 24 hp stump grinder bills $20/hr against a true cost of $22.00/hr, and the rented trailer stump grinder bills $150/hr while it rents for $180.00/hr. The bucket truck at $40/hr against $36.81/hr is a Thin margin (recommended $65/hr). The rented 50-ton crane truck is the cleanest money-maker per hour: $320 billed against a $250 rental (+$70/hr), though it comes with an operator. The 60 ft bucket truck carries the largest annual depreciation at $4,666.67.</p>
+    <p>Now put each machine on the same default job (5 equipment hours, $2,450 quote, 13.5 crew hours) and see what it does to the verdict:</p>
+    <table class="breakdown">
+      <caption>Equipment choice in the quote — charge vs true cost over 5 hours, profit, profit per crew-hour, verdict and machine status</caption>
+      <tbody>
+        <tr><td><b>Equipment</b></td><td><b>Charge / hr</b></td><td><b>Equipment charge (5 h)</b></td><td><b>True cost (5 h)</b></td><td><b>Charge vs cost</b></td><td><b>Profit</b></td><td><b>Profit / crew-hour</b></td><td><b>Verdict</b></td><td><b>Machine status</b></td></tr>
+          <tr><td>13 in. brush chipper</td><td>$45.00</td><td>$225.00</td><td>$94.15</td><td>+$130.85</td><td>$1,764.35</td><td>$130.69</td><td>At or above target</td><td>Healthy</td></tr>
+          <tr><td>Stump grinder 24 hp</td><td>$20.00</td><td>$100.00</td><td>$110.00</td><td>−$10.00</td><td>$1,748.50</td><td>$129.52</td><td>Equipment undercharged</td><td>Undercharged</td></tr>
+          <tr><td>Bucket truck 60 ft</td><td>$40.00</td><td>$200.00</td><td>$184.05</td><td>+$15.95</td><td>$1,674.45</td><td>$124.03</td><td>At or above target</td><td>Thin margin</td></tr>
+          <tr><td>Crane truck 50 ton + operator</td><td>$320.00</td><td>$1,600.00</td><td>$1,250.00</td><td>+$350.00</td><td>$608.50</td><td>$45.07</td><td>Below target margin</td><td>Healthy</td></tr>
+          <tr><td>15 in. chainsaw pair</td><td>$6.00</td><td>$30.00</td><td>$23.15</td><td>+$6.85</td><td>$1,835.35</td><td>$135.95</td><td>At or above target</td><td>Healthy</td></tr>
+          <tr><td>Climbing kit - ropes & saddle</td><td>$8.00</td><td>$40.00</td><td>$5.85</td><td>+$34.15</td><td>$1,852.65</td><td>$137.23</td><td>At or above target</td><td>Healthy</td></tr>
+          <tr><td>Rigging kit - blocks & slings</td><td>$5.00</td><td>$25.00</td><td>$3.45</td><td>+$21.55</td><td>$1,855.05</td><td>$137.41</td><td>At or above target</td><td>Healthy</td></tr>
+          <tr><td>14 ft debris trailer</td><td>$18.00</td><td>$90.00</td><td>$20.00</td><td>+$70.00</td><td>$1,838.50</td><td>$136.19</td><td>At or above target</td><td>Healthy</td></tr>
+          <tr><td>Mini skid steer 48 in.</td><td>$55.00</td><td>$275.00</td><td>$95.35</td><td>+$179.65</td><td>$1,763.15</td><td>$130.60</td><td>At or above target</td><td>Healthy</td></tr>
+          <tr><td>6 in. backup chipper (rented)</td><td>$140.00</td><td>$700.00</td><td>$475.00</td><td>+$225.00</td><td>$1,383.50</td><td>$102.48</td><td>At or above target</td><td>Healthy</td></tr>
+          <tr><td>Trailer stump grinder (rented)</td><td>$150.00</td><td>$750.00</td><td>$900.00</td><td>−$150.00</td><td>$958.50</td><td>$71.00</td><td>Equipment undercharged</td><td>Undercharged</td></tr>
+          <tr><td>15 in. chipper (rented)</td><td>$115.00</td><td>$575.00</td><td>$375.00</td><td>+$200.00</td><td>$1,483.50</td><td>$109.89</td><td>At or above target</td><td>Healthy</td></tr>
+      </tbody>
+    </table>
+    <p class="note">With the two undercharged machines the job verdict flips to Equipment undercharged even though the profit is still healthy — the warning is that the machine is being given away, not that the job lost money. Raise the charge rate or add the difference to the quote.</p>
+  </section>
+
+  <section class="section" aria-labelledby="quote-h">
+    <h2 id="quote-h">Quote sensitivity, target margin and hours on site</h2>
+    <p>Hold the costs at the default and change only your quote. Card fees are 2.6% of the quote, so the break-even moves slightly with the price:</p>
+    <table class="breakdown">
+      <caption>Your quote vs card fees, break-even, profit, margin, profit per crew-hour and verdict</caption>
+      <tbody>
+        <tr><td><b>Your quote</b></td><td><b>Card fees</b></td><td><b>Break-even cost</b></td><td><b>Profit</b></td><td><b>Margin</b></td><td><b>Profit / crew-hour</b></td><td><b>Verdict</b></td></tr>
+          <tr><td>$1,500.00</td><td>$39.00</td><td>$660.95</td><td>$839.05</td><td>55.9%</td><td>$62.15</td><td>At or above target</td></tr>
+          <tr><td>$2,000.00</td><td>$52.00</td><td>$673.95</td><td>$1,326.05</td><td>66.3%</td><td>$98.23</td><td>At or above target</td></tr>
+          <tr><td>$2,345.59</td><td>$60.99</td><td>$682.94</td><td>$1,662.65</td><td>70.9%</td><td>$123.16</td><td>At or above target</td></tr>
+          <tr><td>$2,450.00</td><td>$63.70</td><td>$685.65</td><td>$1,764.35</td><td>72.0%</td><td>$130.69</td><td>At or above target</td></tr>
+          <tr><td>$2,700.00</td><td>$70.20</td><td>$692.15</td><td>$2,007.85</td><td>74.4%</td><td>$148.73</td><td>At or above target</td></tr>
+          <tr><td>$3,000.00</td><td>$78.00</td><td>$699.95</td><td>$2,300.05</td><td>76.7%</td><td>$170.37</td><td>At or above target</td></tr>
+      </tbody>
+    </table>
+    <p>The rate-card list price of $2,345.59 already earns a 70.9% margin at these costs; the $1,145 minimum is the floor at a 40% target. Change only the target profit margin:</p>
+    <table class="breakdown">
+      <caption>Target margin vs minimum quote, gap to your $2,450 quote, recommended equipment rate and verdict</caption>
+      <tbody>
+        <tr><td><b>Target margin</b></td><td><b>Minimum quote</b></td><td><b>Gap vs $2,450 quote</b></td><td><b>Chipper recommended / hr</b></td><td><b>Margin at $2,450</b></td><td><b>Verdict at $2,450</b></td></tr>
+          <tr><td>25%</td><td>$915</td><td>+$1,535.00</td><td>$30</td><td>72.0%</td><td>At or above target</td></tr>
+          <tr><td>30%</td><td>$980</td><td>+$1,470.00</td><td>$30</td><td>72.0%</td><td>At or above target</td></tr>
+          <tr><td>35%</td><td>$1,055</td><td>+$1,395.00</td><td>$30</td><td>72.0%</td><td>At or above target</td></tr>
+          <tr><td>40%</td><td>$1,145</td><td>+$1,305.00</td><td>$35</td><td>72.0%</td><td>At or above target</td></tr>
+          <tr><td>45%</td><td>$1,250</td><td>+$1,200.00</td><td>$35</td><td>72.0%</td><td>At or above target</td></tr>
+          <tr><td>50%</td><td>$1,375</td><td>+$1,075.00</td><td>$40</td><td>72.0%</td><td>At or above target</td></tr>
+      </tbody>
+    </table>
+    <p>And change only the hours on site — crew hours drive both the labor charge and the denominator of profit per crew-hour:</p>
+    <table class="breakdown">
+      <caption>Hours on site vs crew hours, labor charge, list price, break-even, profit, profit per crew-hour and verdict ($2,450 quote)</caption>
+      <tbody>
+        <tr><td><b>Hours on site</b></td><td><b>Crew hours</b></td><td><b>Labor charge</b></td><td><b>List price</b></td><td><b>Break-even cost</b></td><td><b>Profit</b></td><td><b>Profit / crew-hour</b></td><td><b>Verdict</b></td></tr>
+          <tr><td>2.5 h</td><td>7.5 h</td><td>$1,081.58</td><td>$1,411.11</td><td>$493.65</td><td>$1,956.35</td><td>$260.85</td><td>At or above target</td></tr>
+          <tr><td>3.5 h</td><td>10.5 h</td><td>$1,514.21</td><td>$1,878.35</td><td>$589.65</td><td>$1,860.35</td><td>$177.18</td><td>At or above target</td></tr>
+          <tr><td>4.5 h</td><td>13.5 h</td><td>$1,946.84</td><td>$2,345.59</td><td>$685.65</td><td>$1,764.35</td><td>$130.69</td><td>At or above target</td></tr>
+          <tr><td>5.5 h</td><td>16.5 h</td><td>$2,379.47</td><td>$2,812.83</td><td>$781.65</td><td>$1,668.35</td><td>$101.11</td><td>At or above target</td></tr>
+          <tr><td>6.5 h</td><td>19.5 h</td><td>$2,812.10</td><td>$3,280.07</td><td>$877.65</td><td>$1,572.35</td><td>$80.63</td><td>At or above target</td></tr>
+      </tbody>
+    </table>
+    <p>At 2.5 hours on site the same $2,450 quote earns $260.85 a crew-hour; at 6.5 hours it is $80.63. Longer jobs lift the list price above the $2,450 quote (5.5 hours → $2,812.83) — which is exactly the moment to re-quote from the rate card rather than hold the old price.</p>
+    <p class="note">The minimum-quote column uses the break-even at the quote shown; the chipper recommended rate is true cost $18.83/hr ÷ (1 − target margin), rounded up to $5.</p>
+  </section>
+
+  <section class="section" aria-labelledby="faq-h">
+    <h2 id="faq-h">Tree service job costing and equipment rate FAQ</h2>
+    <details>
+      <summary>How do I price a tree removal or trimming job?</summary>
+      <p>Multiply the base crew-hour bill rate by the combined difficulty factor: work type × tree height × trunk diameter (DBH) × risk. The default Removal is 1.10 × 1.15 (41-60 ft) × 1.00 (24 in. DBH) × 1.20 (High) = 1.518. Crew hours = 4.5 hours on site × 3 crew = 13.5, so labor is 13.5 × $95 × 1.518 = $1,946.84. Add the equipment charge (13 in. brush chipper $45/hr × 5 h = $225.00) and the 8% insurance & safety surcharge ($173.75) and the LIST PRICE is $2,345.59 — the default $2,450 quote is $104.41 above it.</p>
+    </details>
+    <details>
+      <summary>What is the combined difficulty factor?</summary>
+      <p>It is the product of four multipliers from the RATE_CARD: work type (Trim / Prune 1.00, Removal 1.10, Stump Grinding 0.80, Emergency Storm 1.30, Crane Removal 1.25), tree height (Up to 20 ft 0.85 to Over 80 ft 1.50), trunk diameter DBH (Up to 12 in 0.90 to Over 48 in 1.45) and risk (Low 0.90, Standard 1.00, High 1.20, Extreme 1.40). Removal × 41-60 ft × 24 in. × High = 1.10 × 1.15 × 1.00 × 1.20 = 1.518. A Low-risk 21-40 ft trim is 1.00 × 1.00 × 1.00 × 0.90 = 0.90; an Extreme crane removal of an 85 ft, 50 in. tree is 1.25 × 1.50 × 1.45 × 1.40 = 3.8063.</p>
+    </details>
+    <details>
+      <summary>What is equipment charge vs cost, and what does Equipment undercharged mean?</summary>
+      <p>Every machine has a true cost per hour (depreciation, maintenance & insurance, fuel and any rental fee) and a charge rate you bill the customer. Equipment charge vs cost = charge rate × hours − true cost/hr × hours. The 13 in. brush chipper costs $18.83/hr and bills $45/hr, so 5 hours is +$130.85. When the charge rate is below the true cost the verdict reads Equipment undercharged: the 24 hp stump grinder bills $20/hr against $22.00/hr (−$2.00/hr, −$10.00 on 5 hours) and the rented trailer stump grinder bills $150/hr against $180.00/hr (−$30.00/hr, −$150.00 on 5 hours).</p>
+    </details>
+    <details>
+      <summary>How is the equipment's true cost per hour calculated?</summary>
+      <p>Depreciation a year = (purchase price − salvage value) ÷ life in years. Ownership per hour = depreciation a year ÷ hours used a year. Maintenance per hour = maintenance & insurance a year ÷ hours a year. TRUE COST PER HOUR = ownership + maintenance + fuel & lube per hour + rental per hour. Example — the 60 ft bucket truck: ($68,000 − $12,000) ÷ 12 = $4,666.67 a year ÷ 450 h = $10.37/hr ownership, plus $14.44/hr maintenance and $12.00/hr fuel = $36.81/hr. At a $40/hr charge it is Thin margin; the recommended rate at a 40% target is $65/hr. A rented crane truck is simply its $250/hr rental; billing $320/hr leaves $70/hr.</p>
+    </details>
+    <details>
+      <summary>What is the minimum quote and how is it set?</summary>
+      <p>MINIMUM QUOTE = break-even cost ÷ (1 − target margin), rounded up to the next $5. On the default job the break-even is $685.65 (crew $432.00 + equipment $94.15 + wood waste $72.00 + mileage $23.80 + card fees $63.70), so at a 40% target the minimum quote is $1,145. At a 30% target it is $980; at 50% it is $1,375. The default $2,450 quote is $1,305 above the minimum, earning $1,764.35 of profit — $130.69 per crew-hour and a 72.0% margin.</p>
+    </details>
+    <details>
+      <summary>What does wood waste and chip disposal cost?</summary>
+      <p>Wood waste / chip disposal = tons × the SETUP rate ($45 a ton by default). On the default job 1.6 tons × $45 = $72.00. At 0 tons it is $0.00; at 3 tons it is $135.00, which lifts break-even by $63.00. Rented equipment can help here too: the 15 in. chipper (rented) is $75/hr, so 5 hours adds $375.00 to the equipment cost and $575.00 to the charge.</p>
+    </details>
+    <details>
+      <summary>Is this tree service job costing calculator free?</summary>
+      <p>Yes, it is free and there is no sign-up. Everything runs in your browser; nothing you type is sent anywhere or stored on a server. It is a planning estimate — check your own machine costs, crew rates, wood-waste fees and local rules before you send a quote.</p>
+    </details>
+  </section>
+
+  <section class="section" aria-labelledby="rel-h">
+    <h2 id="rel-h">More free calculators</h2>
+    <div class="related">
+      <a href="junk-removal-pricing-calculator.html">Junk removal load size &amp; dump fee pricing calculator</a>
+      <a href="landscaping-pricing-calculator.html">Landscaping quote &amp; MRR calculator</a>
+      <a href="lawn-care-pricing-calculator.html">Lawn care quote calculator</a>
+      <a href="handyman-estimate-calculator.html">Handyman estimate calculator</a>
+      <a href="cleaning-pricing-calculator.html">Cleaning quote calculator</a>
+      <a href="commercial-cleaning-contract-calculator.html">Commercial cleaning contract &amp; MRR calculator</a>
+      <a href="pet-grooming-pricing-calculator.html">Pet grooming pricing calculator</a>
+      <a href="mobile-beauty-pricing-calculator.html">Mobile beauty pricing calculator</a>
+      <a href="airbnb-profit-calculator.html">Airbnb profit calculator</a>
+      <a href="airbnb-str-profit-calculator.html">Airbnb STR payout &amp; NOI calculator</a>
+      <a href="mobile-detailing-pricing-calculator.html">Mobile detailing pricing calculator</a>
+      <a href="auto-detailing-pricing-calculator.html">Auto detailing &amp; ceramic coating pricing calculator</a>
+      <a href="painting-estimate-calculator.html">Painting estimate calculator</a>
+      <a href="painting-bid-calculator.html">Painting bid &amp; gallon cost calculator</a>
+      <a href="wedding-planner-pricing-calculator.html">Wedding planner fee calculator</a>
+      <a href="photographer-pricing-calculator.html">Photographer pricing calculator</a>
+      <a href="bakery-pricing-calculator.html">Bakery pricing calculator</a>
+      <a href="fitness-coach-pricing-calculator.html">Personal trainer pricing calculator</a>
+      <a href="quarterly-tax-calculator.html">Quarterly tax set-aside calculator</a>
+      <a href="realtor-commission-tax-calculator.html">Real estate commission &amp; tax calculator</a>
+      <a href="invoice-estimate-generator.html">Invoice &amp; estimate generator</a>
+      <a href="hvac-pricing-calculator.html">HVAC job costing calculator</a>
+      <a href="roofing-bid-calculator.html">Roofing bid calculator</a>
+      <a href="plumbing-pricing-calculator.html">Plumbing job costing calculator</a>
+      <a href="electrical-bid-calculator.html">Electrical bid calculator</a>
+      <a href="food-truck-pricing-calculator.html">Food truck menu &amp; event profit calculator</a>
+      <a href="pet-sitting-pricing-calculator.html">Pet sitting &amp; dog walking pricing calculator</a>
+      <a href="mobile-dj-pricing-calculator.html">Mobile DJ &amp; event quote calculator</a>
+      <a href="pool-service-route-calculator.html">Pool service route &amp; monthly profit calculator</a>
+      <a href="house-flipping-deal-calculator.html">House flipping deal analyzer &amp; 70% rule MAO calculator</a>
+      <a href="wedding-budget-calculator.html">Wedding budget &amp; catering cost per guest calculator</a>
+      <a href="./">All calculators</a>
+    </div>
+  </section>
+</main>
+<footer class="site">
+  <div class="fwrap">
+    <p><b>Small Biz Pricing Tools</b> by <a href="https://ledgerkitdesign.gumroad.com" target="_blank" rel="noopener">LedgerKitDesign</a> · Free calculators for planning only — estimates, not tax, legal or accounting advice.</p>
+    <p>© 2026 LedgerKitDesign.</p>
+  </div>
+</footer>
+<script>
+(function(){
+  var $ = function(id){ return document.getElementById(id); };
+  var usd2 = function(n){ return (n < 0 ? '−$' : '$') + Math.abs(n).toLocaleString('en-US', {minimumFractionDigits:2, maximumFractionDigits:2}); };
+  var pctStr = function(x, d){ return (x * 100).toFixed(d === undefined ? 1 : d).replace('-', '−') + '%'; };
+  var trimNum = function(n){ return (Math.round(n * 100) / 100).toLocaleString('en-US'); };
+  var signed = function(n){ return (n < 0 ? '−$' : '+$') + Math.abs(n).toLocaleString('en-US', {minimumFractionDigits:2, maximumFractionDigits:2}); };
+  var fixed4 = function(n){ var s = Number(n).toFixed(4); while (s.length > 1 && s.charAt(s.length - 1) === '0') { s = s.slice(0, -1); } if (s.charAt(s.length - 1) === '.') { s = s.slice(0, -1); } return s; };
+
+  /* ==CALC-START== */
+  var TREE_WORK = {
+    'Trim / Prune': 1.00,
+    'Removal': 1.10,
+    'Stump Grinding': 0.80,
+    'Emergency Storm': 1.30,
+    'Crane Removal': 1.25
+  };
+  var TREE_HEIGHT = {
+    'Up to 20 ft': 0.85,
+    '21-40 ft': 1.00,
+    '41-60 ft': 1.15,
+    '61-80 ft': 1.30,
+    'Over 80 ft': 1.50
+  };
+  var TREE_RISK = {
+    'Low': 0.90,
+    'Standard': 1.00,
+    'High': 1.20,
+    'Extreme': 1.40
+  };
+  var TREE_EQUIP = {"13 in. brush chipper": {"charge": 45.0, "cost": 18.83}, "Stump grinder 24 hp": {"charge": 20.0, "cost": 22.0}, "Bucket truck 60 ft": {"charge": 40.0, "cost": 36.81}, "Crane truck 50 ton + operator": {"charge": 320.0, "cost": 250.0}, "15 in. chainsaw pair": {"charge": 6.0, "cost": 4.63}, "Climbing kit - ropes & saddle": {"charge": 8.0, "cost": 1.17}, "Rigging kit - blocks & slings": {"charge": 5.0, "cost": 0.69}, "14 ft debris trailer": {"charge": 18.0, "cost": 4.0}, "Mini skid steer 48 in.": {"charge": 55.0, "cost": 19.07}, "6 in. backup chipper (rented)": {"charge": 140.0, "cost": 95.0}, "Trailer stump grinder (rented)": {"charge": 150.0, "cost": 180.0}, "15 in. chipper (rented)": {"charge": 115.0, "cost": 75.0}};
+  var TREE_DEFAULTS = { workType: 'Removal', heightBand: '41-60 ft', risk: 'High', equipment: '13 in. brush chipper', dbh: 24, hours: 4.5, crew: 3, equipHours: 5, miles: 34, tons: 1.6, quote: 2450, baseRate: 95, crewCost: 32, mileageRate: 0.7, targetMarginPct: 40, cardPct: 2.6, depositPct: 30, taxPct: 25, minPerCrewHour: 50, woodPerTon: 45, insPct: 8 };
+
+  function round2(n){ return Math.round((n + Number.EPSILON) * 100) / 100; }
+  function round4(n){ return Math.round((n + Number.EPSILON) * 10000) / 10000; }
+  function clampNum(v, lo, hi){ v = Number(v); if (!isFinite(v)) { v = 0; } return Math.min(hi, Math.max(lo, v)); }
+
+  function treeDbhFactor(dbh) {
+    if (dbh <= 12) { return 0.90; }
+    if (dbh <= 24) { return 1.00; }
+    if (dbh <= 36) { return 1.15; }
+    if (dbh <= 48) { return 1.30; }
+    return 1.45;
+  }
+  function treeDbhBand(dbh) {
+    if (dbh <= 12) { return 'Up to 12 in'; }
+    if (dbh <= 24) { return '13-24 in'; }
+    if (dbh <= 36) { return '25-36 in'; }
+    if (dbh <= 48) { return '37-48 in'; }
+    return 'Over 48 in';
+  }
+
+  function calcTreeJob(p) {
+    p = p || {};
+    var work = (p.workType === undefined) ? TREE_DEFAULTS.workType : String(p.workType);
+    var height = (p.heightBand === undefined) ? TREE_DEFAULTS.heightBand : String(p.heightBand);
+    var risk = (p.risk === undefined) ? TREE_DEFAULTS.risk : String(p.risk);
+    var equipment = (p.equipment === undefined) ? TREE_DEFAULTS.equipment : String(p.equipment);
+    if (!TREE_WORK[work]) { work = TREE_DEFAULTS.workType; }
+    if (!TREE_HEIGHT[height]) { height = TREE_DEFAULTS.heightBand; }
+    if (!TREE_RISK[risk]) { risk = TREE_DEFAULTS.risk; }
+    if (!TREE_EQUIP[equipment]) { equipment = TREE_DEFAULTS.equipment; }
+
+    var dbh = clampNum(p.dbh === undefined ? TREE_DEFAULTS.dbh : p.dbh, 0, 120);
+    var hours = clampNum(p.hours === undefined ? TREE_DEFAULTS.hours : p.hours, 0, 24);
+    var crew = clampNum(p.crew === undefined ? TREE_DEFAULTS.crew : p.crew, 0, 12);
+    var equipHours = clampNum(p.equipHours === undefined ? TREE_DEFAULTS.equipHours : p.equipHours, 0, 24);
+    var miles = clampNum(p.miles === undefined ? TREE_DEFAULTS.miles : p.miles, 0, 1000);
+    var tons = clampNum(p.tons === undefined ? TREE_DEFAULTS.tons : p.tons, 0, 100);
+    var quote = clampNum(p.quote === undefined ? TREE_DEFAULTS.quote : p.quote, 0, 100000);
+    var baseRate = clampNum(p.baseRate === undefined ? TREE_DEFAULTS.baseRate : p.baseRate, 0, 500);
+    var crewCost = clampNum(p.crewCost === undefined ? TREE_DEFAULTS.crewCost : p.crewCost, 0, 200);
+    var mileageRate = clampNum(p.mileageRate === undefined ? TREE_DEFAULTS.mileageRate : p.mileageRate, 0, 5);
+    var targetMarginPct = clampNum(p.targetMarginPct === undefined ? TREE_DEFAULTS.targetMarginPct : p.targetMarginPct, 0, 90);
+    var cardPct = clampNum(p.cardPct === undefined ? TREE_DEFAULTS.cardPct : p.cardPct, 0, 20);
+    var depositPct = clampNum(p.depositPct === undefined ? TREE_DEFAULTS.depositPct : p.depositPct, 0, 100);
+    var taxPct = clampNum(p.taxPct === undefined ? TREE_DEFAULTS.taxPct : p.taxPct, 0, 60);
+    var minPerCrewHour = clampNum(p.minPerCrewHour === undefined ? TREE_DEFAULTS.minPerCrewHour : p.minPerCrewHour, 0, 1000);
+    var woodPerTon = clampNum(p.woodPerTon === undefined ? TREE_DEFAULTS.woodPerTon : p.woodPerTon, 0, 500);
+    var insPct = clampNum(p.insPct === undefined ? TREE_DEFAULTS.insPct : p.insPct, 0, 50);
+
+    var workFactor = TREE_WORK[work];
+    var heightFactor = TREE_HEIGHT[height];
+    var dbhFactor = treeDbhFactor(dbh);
+    var dbhBand = treeDbhBand(dbh);
+    var riskFactor = TREE_RISK[risk];
+    var eq = TREE_EQUIP[equipment];
+    var chargeHr = eq.charge;
+    var costHr = eq.cost;
+
+    var factor = round4(workFactor * heightFactor * dbhFactor * riskFactor);
+    var crewHours = round2(hours * crew);
+    var laborCharge = round2(crewHours * baseRate * factor);
+    var equipCharge = round2(chargeHr * equipHours);
+    var insurance = round2((laborCharge + equipCharge) * insPct / 100);
+    var listPrice = round2(laborCharge + equipCharge + insurance);
+    var crewLaborCost = round2(crewHours * crewCost);
+    var equipCost = round2(costHr * equipHours);
+    var woodCost = round2(tons * woodPerTon);
+    var truckMiles = round2(miles * mileageRate);
+    var cardFees = round2(quote * cardPct / 100);
+    var breakEven = round2(crewLaborCost + equipCost + woodCost + truckMiles + cardFees);
+    var denom = 1 - targetMarginPct / 100;
+    var minQuote = denom > 0 ? Math.ceil(breakEven / denom / 5 - 1e-9) * 5 : 0;
+    var profit = round2(quote - breakEven);
+    var profitPerCrewHour = crewHours > 0 ? profit / crewHours : 0;
+    var equipVsCost = round2(equipCharge - equipCost);
+    var margin = quote > 0 ? profit / quote : 0;
+    var gap = round2(quote - listPrice);
+    var gapVsMin = round2(quote - minQuote);
+    var deposit = round2(quote * depositPct / 100);
+    var balance = round2(quote - deposit);
+    var taxSetAside = round2(Math.max(0, profit) * taxPct / 100);
+    var afterTax = round2(profit - taxSetAside);
+    var lowCrewHour = profit > 0 && profitPerCrewHour < minPerCrewHour;
+    var undercharged = equipVsCost < 0;
+    var verdict = profit <= 0 ? 'Below break-even' : (undercharged ? 'Equipment undercharged' : (margin < targetMarginPct / 100 ? 'Below target margin' : 'At or above target'));
+    var equipStatus = chargeHr <= 0 ? 'Not billed' : (chargeHr < costHr ? 'Undercharged' : (chargeHr < costHr * 1.25 ? 'Thin margin' : 'Healthy'));
+
+    return {
+      workType: work, heightBand: height, risk: risk, equipment: equipment, dbh: dbh, dbhBand: dbhBand,
+      workFactor: workFactor, heightFactor: heightFactor, dbhFactor: dbhFactor, riskFactor: riskFactor,
+      factor: factor, hours: hours, crew: crew, crewHours: crewHours, baseRate: baseRate,
+      laborCharge: laborCharge, equipCharge: equipCharge, equipChargeHr: chargeHr, equipHours: equipHours,
+      equipCostHr: costHr, insPct: insPct, insurance: insurance, listPrice: listPrice, crewCost: crewCost,
+      crewLaborCost: crewLaborCost, equipCost: equipCost, woodPerTon: woodPerTon, tons: tons, woodCost: woodCost,
+      miles: miles, mileageRate: mileageRate, truckMiles: truckMiles, quote: quote, cardPct: cardPct,
+      cardFees: cardFees, breakEven: breakEven, targetMarginPct: targetMarginPct, targetMargin: targetMarginPct / 100,
+      minQuote: minQuote, profit: profit, profitPerCrewHour: profitPerCrewHour, equipVsCost: equipVsCost,
+      margin: margin, gap: gap, gapVsMin: gapVsMin, depositPct: depositPct, deposit: deposit, balance: balance,
+      taxPct: taxPct, taxSetAside: taxSetAside, afterTax: afterTax, minPerCrewHour: minPerCrewHour,
+      lowCrewHour: lowCrewHour, undercharged: undercharged, verdict: verdict, equipStatus: equipStatus,
+      equipRec: denom > 0 ? Math.ceil(costHr / denom / 5 - 1e-9) * 5 : 0
+    };
+  }
+  /* ==CALC-END== */
+
+  function read() {
+    return {
+      workType: $('workType').value, heightBand: $('heightBand').value, dbh: $('dbh').value, risk: $('risk').value,
+      hours: $('hours').value, crew: $('crew').value, equipment: $('equipment').value, equipHours: $('equipHours').value,
+      miles: $('miles').value, tons: $('tons').value, quote: $('quote').value, baseRate: $('baseRate').value,
+      crewCost: $('crewCost').value, mileageRate: $('mileageRate').value, targetMarginPct: $('targetMarginPct').value,
+      cardPct: $('cardPct').value, depositPct: $('depositPct').value, taxPct: $('taxPct').value,
+      minPerCrewHour: $('minPerCrewHour').value, woodPerTon: $('woodPerTon').value, insPct: $('insPct').value
+    };
+  }
+
+  function render() {
+    var p = read();
+    var r = calcTreeJob(p);
+
+    $('pph').textContent = usd2(r.profitPerCrewHour);
+    $('pphNote').textContent = usd2(r.profit) + ' profit ÷ ' + trimNum(r.crewHours) + ' crew hours — ' + pctStr(r.margin, 1) + ' margin on your ' + usd2(r.quote) + ' quote.';
+    $('statusPill').textContent = r.verdict;
+
+    $('dWork').textContent = r.workType;
+    $('rWork').textContent = r.workFactor.toFixed(2);
+    $('dHeight').textContent = r.heightBand;
+    $('rHeight').textContent = r.heightFactor.toFixed(2);
+    $('dDbh').textContent = trimNum(r.dbh) + ' in. → ' + r.dbhBand;
+    $('rDbh').textContent = r.dbhFactor.toFixed(2);
+    $('dRisk').textContent = r.risk;
+    $('rRisk').textContent = r.riskFactor.toFixed(2);
+    $('dFactor').textContent = r.workFactor.toFixed(2) + ' × ' + r.heightFactor.toFixed(2) + ' × ' + r.dbhFactor.toFixed(2) + ' × ' + r.riskFactor.toFixed(2);
+    $('rFactor').textContent = fixed4(r.factor);
+    $('dCrewHours').textContent = trimNum(r.hours) + ' h on site × ' + trimNum(r.crew) + ' crew';
+    $('rCrewHours').textContent = r.crewHours.toFixed(1) + ' h';
+    $('dLabor').textContent = trimNum(r.crewHours) + ' × ' + usd2(r.baseRate) + ' × ' + fixed4(r.factor);
+    $('rLabor').textContent = usd2(r.laborCharge);
+    $('dEquipCharge').textContent = r.equipment + ' ' + usd2(r.equipChargeHr) + '/hr × ' + trimNum(r.equipHours) + ' h';
+    $('rEquipCharge').textContent = usd2(r.equipCharge);
+    $('dInsurance').textContent = '(' + usd2(r.laborCharge) + ' + ' + usd2(r.equipCharge) + ') × ' + trimNum(r.insPct) + '%';
+    $('rInsurance').textContent = usd2(r.insurance);
+    $('rList').textContent = usd2(r.listPrice);
+    $('dCrewLabor').textContent = trimNum(r.crewHours) + ' × ' + usd2(r.crewCost) + '/hr';
+    $('rCrewLabor').textContent = usd2(r.crewLaborCost);
+    $('dEquipCost').textContent = usd2(r.equipCostHr) + '/hr × ' + trimNum(r.equipHours) + ' h';
+    $('rEquipCost').textContent = usd2(r.equipCost);
+    $('dWood').textContent = trimNum(r.tons) + ' t × ' + usd2(r.woodPerTon);
+    $('rWood').textContent = usd2(r.woodCost);
+    $('dMiles').textContent = trimNum(r.miles) + ' mi × ' + usd2(r.mileageRate);
+    $('rMiles').textContent = usd2(r.truckMiles);
+    $('dCardFees').textContent = usd2(r.quote) + ' × ' + trimNum(r.cardPct) + '%';
+    $('rCardFees').textContent = usd2(r.cardFees);
+    $('rBreakEven').textContent = usd2(r.breakEven);
+    $('dMinQuote').textContent = 'break-even ÷ (1 − ' + trimNum(r.targetMarginPct) + '%), rounded up to $5';
+    $('rMinQuote').textContent = usd2(r.minQuote);
+    $('rProfit').textContent = usd2(r.profit);
+    $('rProfit').className = r.profit >= 0 ? 'pos' : 'neg';
+    $('dPph').textContent = usd2(r.profit) + ' ÷ ' + trimNum(r.crewHours) + ' h';
+    $('rPph').textContent = usd2(r.profitPerCrewHour);
+    $('dEquipVs').textContent = usd2(r.equipCharge) + ' charge − ' + usd2(r.equipCost) + ' true cost · ' + r.equipment;
+    $('rEquipVs').textContent = signed(r.equipVsCost);
+    $('rEquipVs').className = r.equipVsCost >= 0 ? 'pos' : 'neg';
+    $('rMargin').textContent = r.quote > 0 ? pctStr(r.margin, 1) : '—';
+    $('rGap').textContent = signed(r.gap);
+    $('rGap').className = r.gap >= 0 ? 'pos' : 'neg';
+    $('dDeposit').textContent = trimNum(r.depositPct) + '% of the quote';
+    $('rDeposit').textContent = usd2(r.deposit);
+    $('rBalance').textContent = usd2(r.balance);
+    $('dTax').textContent = trimNum(r.taxPct) + '% of profit';
+    $('rTax').textContent = usd2(r.taxSetAside);
+    $('dMinPph').textContent = r.lowCrewHour ? 'below your ' + usd2(r.minPerCrewHour) + '/crew-hr minimum' : 'above your ' + usd2(r.minPerCrewHour) + '/crew-hr minimum';
+    $('rAfterTax').textContent = usd2(r.afterTax);
+
+    var v = $('verdict');
+    var detail = 'Break-even ' + usd2(r.breakEven) + ', profit ' + usd2(r.profit) + ' (' + pctStr(r.margin, 1) + ', ' + usd2(r.profitPerCrewHour) + ' a crew-hour). Equipment ' + r.equipment + ': charge ' + usd2(r.equipCharge) + ' vs true cost ' + usd2(r.equipCost) + ' (' + signed(r.equipVsCost) + '). Minimum quote ' + usd2(r.minQuote) + ' (' + signed(r.gapVsMin) + ' vs your quote). List price ' + usd2(r.listPrice) + ' (' + signed(r.gap) + ').';
+    if (r.verdict === 'Below break-even') {
+      v.className = 'verdict bad';
+      v.textContent = 'Below break-even — ' + detail;
+    } else if (r.verdict === 'Equipment undercharged') {
+      v.className = 'verdict bad';
+      v.textContent = 'Equipment undercharged — ' + r.equipment + ' bills ' + usd2(r.equipChargeHr) + '/hr against a true cost of ' + usd2(r.equipCostHr) + '/hr (' + signed(r.equipVsCost) + ' on ' + trimNum(r.equipHours) + ' h). Raise the charge rate or add it to the quote. ' + detail;
+    } else if (r.verdict === 'Below target margin') {
+      v.className = 'verdict warn';
+      v.textContent = 'Below target margin — margin ' + pctStr(r.margin, 1) + ' is under your ' + trimNum(r.targetMarginPct) + '% target. ' + detail;
+    } else {
+      v.className = 'verdict ok';
+      v.textContent = 'At or above target — ' + detail;
+    }
+    if (r.lowCrewHour) {
+      v.textContent += ' Low $/crew-hr: ' + usd2(r.profitPerCrewHour) + ' is under your ' + usd2(r.minPerCrewHour) + ' minimum.';
+    }
+  }
+
+  ['workType','heightBand','dbh','risk','hours','crew','equipment','equipHours','miles','tons','quote','baseRate','crewCost','mileageRate','targetMarginPct','cardPct','depositPct','taxPct','minPerCrewHour','woodPerTon','insPct'].forEach(function(id){
+    $(id).addEventListener('input', render);
+    $(id).addEventListener('change', render);
+  });
+  render();
+})();
+</script>
+</body>
+</html>
