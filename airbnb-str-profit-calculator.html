@@ -391,7 +391,7 @@ After-tax profit      = net profit − tax set-aside</pre>
     var n = $('monthlyNote');
     if (!r.hasMonthly) {
       n.className = 'verdict neutral';
-      n.textContent = 'Monthly costs are $0, so this stay is treated as the month's only booking — NOI and net profit equal the booking profit of ' + usd2(r.bookingProfit) + '. Enter monthly operating expenses and the mortgage to see the month's NOI and net profit.';
+      n.textContent = 'Monthly costs are $0, so this stay is treated as the month’s only booking — NOI and net profit equal the booking profit of ' + usd2(r.bookingProfit) + '. Enter monthly operating expenses and the mortgage to see the month’s NOI and net profit.';
     } else if (r.negative) {
       n.className = 'verdict bad';
       n.textContent = 'Net profit is ' + usd2(r.netProfit) + ' after ' + usd2(r.monthlyOpex) + ' operating expenses and ' + usd2(r.monthlyMortgage) + ' mortgage — this month does not cover its costs, so no tax set-aside is needed.';
