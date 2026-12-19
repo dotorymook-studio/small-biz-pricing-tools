@@ -1,0 +1,683 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Junk Removal Load Size &amp; Dump Fee Pricing Calculator (Free)</title>
+<meta name="description" content="Free junk removal pricing calculator: load size, heavy surcharge, dump tons and fee, crew, mileage and card fees give break-even, recommended quote and profit per truck-hour.">
+<link rel="canonical" href="https://dotorymook-studio.github.io/small-biz-pricing-tools/junk-removal-pricing-calculator.html">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#1B3A5C">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Small Biz Pricing Tools">
+<meta property="og:title" content="Junk Removal Load Size &amp; Dump Fee Pricing Calculator (Free)">
+<meta property="og:description" content="Load tier + heavy surcharge, dump tons × facility rate, crew, mileage and card fees → list price, break-even, recommended quote, profit per truck-hour and a Dump fee alert.">
+<meta property="og:url" content="https://dotorymook-studio.github.io/small-biz-pricing-tools/junk-removal-pricing-calculator.html">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://dotorymook-studio.github.io/small-biz-pricing-tools/og_image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Junk Removal Load Size &amp; Dump Fee Pricing Calculator (Free)">
+<meta name="twitter:description" content="3/4 Load $520 + Concrete / brick / dirt $95 = $615 list; 3.5 truck h × 2 crew, 42 mi, 2.4 t at the landfill $68/t + $60 heavy extra → break-even $440.36, profit $319.64 ($91.33/truck-hr, 42.1%), recommended $735, dump fee 29.4% → Dump fee alert. Free, no sign-up.">
+<meta name="twitter:image" content="https://dotorymook-studio.github.io/small-biz-pricing-tools/og_image.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231B3A5C'/%3E%3Ctext x='32' y='45' font-size='38' font-family='Arial,sans-serif' font-weight='700' text-anchor='middle' fill='%23fff'%3E%24%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareApplication", "@id": "https://dotorymook-studio.github.io/small-biz-pricing-tools/junk-removal-pricing-calculator.html#app", "name": "Junk Removal Load Size & Dump Fee Pricing Calculator", "url": "https://dotorymook-studio.github.io/small-biz-pricing-tools/junk-removal-pricing-calculator.html", "description": "Free junk removal pricing calculator. Enter load size, heavy-material surcharge, truck hours, crew size, round-trip miles, dump tons, dump facility, scrap recovery and your quote with crew rate, mileage, target margin, card fees, deposit, tax and dump-fee alert to get list price, break-even cost, profit, profit per truck-hour, recommended quote and a verdict.", "applicationCategory": "BusinessApplication", "applicationSubCategory": "Junk Removal Pricing Calculator", "operatingSystem": "Web browser (desktop and mobile)", "browserRequirements": "Requires JavaScript", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "featureList": ["Five truck load tiers: 1/8 Load $125 to Full Load $650, with truck fill %, default truck hours and base price per truck-hour", "Seven heavy / special material surcharges: Concrete / brick / dirt +$95 and extra dump $60, Tires, Appliances, Mattresses, Construction debris, E-waste", "Four dump facilities: Landfill $68/t, Transfer station $85/t, Recycling / C&D $42/t, Scrap yard $0/t", "Crew hours, crew labor, truck & fuel, dump fee (est.), card fees and BREAK-EVEN COST", "Profit, profit per truck-hour, margin, RECOMMENDED QUOTE at the target margin (rounded up to $5) and gap", "Dump fee % of quote with a Dump fee alert line (20% default), deposit due now, balance due and tax set-aside"], "inLanguage": "en-US", "publisher": {"@type": "Organization", "name": "LedgerKitDesign", "url": "https://ledgerkitdesign.gumroad.com"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I price a junk removal job by load size?", "acceptedAnswer": {"@type": "Answer", "text": "Start with the load tier base price and add the heavy-material surcharge. On the default ClearHaul quote, a 3/4 Load is $520 and Concrete / brick / dirt adds $95, so the LIST PRICE is $615.00. Then check the real cost: 3.5 truck hours x 2 crew = 7.0 crew hours x $24/hr = $168.00; 42 miles x $0.70 = $29.40; 2.4 tons x $68 at the landfill + $60 heavy extra = $223.20; card fees $760 x 2.6% = $19.76. BREAK-EVEN COST is $440.36, so the $760 quote earns $319.64 — $91.33 per truck-hour and a 42.1% margin."}}, {"@type": "Question", "name": "How is the dump fee calculated?", "acceptedAnswer": {"@type": "Answer", "text": "Dump fee (est.) = dump tons x the facility's rate per ton + the heavy material's extra dump cost. At the landfill ($68 a ton) with 2.4 tons and Concrete / brick / dirt (+$60 extra) the estimate is 2.4 x $68 + $60 = $223.20. The same load at the transfer station ($85 a ton) is $264.00; at Recycling / C&D ($42) it is $160.80. Once you have the real receipt, the workbook's DUMP_LOG replaces the estimate for that job."}}, {"@type": "Question", "name": "What is the dump-fee alert and why does my quote show it?", "acceptedAnswer": {"@type": "Answer", "text": "When the estimated dump fee is more than your SETUP alert % of the quote (20% by default) the verdict reads Dump fee alert. On the default $760 quote the $223.20 dump fee is 29.4% of the quote — over the 20% line — even though the margin is 42.1%, above the 40% target. A dump fee of 20% of $760 is $152.00. Quote heavy loads higher, sort the load or pick a cheaper facility."}}, {"@type": "Question", "name": "What is the recommended quote and how is it rounded?", "acceptedAnswer": {"@type": "Answer", "text": "RECOMMENDED QUOTE = break-even cost / (1 - target margin), rounded up to the next $5. With a $440.36 break-even and a 40% target margin: $440.36 / 0.60 = $733.93, rounded up to $735. The default $760 quote is $25.00 above that. At a 30% target the recommendation is $630; at 50% it is $885. If your quote comes in under the recommendation, the verdict reads Below target margin (or Below break-even when profit is $0 or less)."}}, {"@type": "Question", "name": "What counts as heavy or special material?", "acceptedAnswer": {"@type": "Answer", "text": "Seven options: None; Concrete / brick / dirt (+$95, extra dump $60); Tires, set of 4 (+$60, +$32); Appliances with freon (+$45, +$24); Mattresses & box springs (+$35, +$20); Construction debris, heavy (+$110, +$75); and E-waste / TV & monitors (+$40, +$18). The surcharge is added to the load tier base price to make the LIST PRICE, and the extra dump cost is added to the tonnage dump fee."}}, {"@type": "Question", "name": "What are scrap and recycling recovery, and why are they not in the quote?", "acceptedAnswer": {"@type": "Answer", "text": "Recovery is money you get back — for example a scrap-yard check for metal or appliances. It is added to total revenue (quote + recovery), not to the price the customer pays. With a $180 recovery on a $760 quote, total revenue is $940.00 and profit is $499.64 ($142.75 a truck-hour). The dump-fee % still compares the dump fee with the quote."}}, {"@type": "Question", "name": "Is this junk removal pricing calculator free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, it is free and there is no sign-up. Everything runs in your browser; nothing you type is sent anywhere or stored on a server. It is a planning estimate — check your landfill and transfer-station rates, local disposal rules and your own crew and truck costs before you send a quote."}}]}]}
+</script>
+</head>
+<body>
+<header class="site">
+  <div class="hwrap">
+    <a class="brand" href="./">Small Biz Pricing Tools</a>
+    <span class="byline">by LedgerKitDesign</span>
+    <nav aria-label="Calculators">
+      <a href="./">All calculators</a>
+      <a href="cleaning-pricing-calculator.html">Cleaning</a>
+      <a href="commercial-cleaning-contract-calculator.html">Commercial cleaning</a>
+      <a href="pet-grooming-pricing-calculator.html">Pet grooming</a>
+      <a href="mobile-beauty-pricing-calculator.html">Mobile beauty</a>
+      <a href="handyman-estimate-calculator.html">Handyman</a>
+      <a href="airbnb-profit-calculator.html">Airbnb</a>
+      <a href="airbnb-str-profit-calculator.html">STR payout</a>
+      <a href="lawn-care-pricing-calculator.html">Lawn care</a>
+      <a href="landscaping-pricing-calculator.html">Landscaping</a>
+      <a href="mobile-detailing-pricing-calculator.html">Detailing</a>
+      <a href="auto-detailing-pricing-calculator.html">Auto detailing</a>
+      <a href="painting-estimate-calculator.html">Painting</a>
+      <a href="painting-bid-calculator.html">Painting bid</a>
+      <a href="wedding-planner-pricing-calculator.html">Wedding</a>
+      <a href="photographer-pricing-calculator.html">Photography</a>
+      <a href="bakery-pricing-calculator.html">Bakery</a>
+      <a href="fitness-coach-pricing-calculator.html">Fitness</a>
+      <a href="quarterly-tax-calculator.html">Quarterly tax</a>
+      <a href="realtor-commission-tax-calculator.html">Realtor commission</a>
+      <a href="invoice-estimate-generator.html">Invoice</a>
+      <a href="hvac-pricing-calculator.html">HVAC</a>
+      <a href="roofing-bid-calculator.html">Roofing</a>
+      <a href="plumbing-pricing-calculator.html">Plumbing</a>
+      <a href="electrical-bid-calculator.html">Electrical</a>
+      <a href="food-truck-pricing-calculator.html">Food truck</a>
+      <a href="pet-sitting-pricing-calculator.html">Pet sitting</a>
+      <a href="mobile-dj-pricing-calculator.html">Mobile DJ</a>
+      <a href="pool-service-route-calculator.html">Pool service</a>
+      <a href="house-flipping-deal-calculator.html">House flipping</a>
+      <a href="wedding-budget-calculator.html">Wedding budget</a>
+      <a href="junk-removal-pricing-calculator.html" aria-current="page">Junk removal</a>
+      <a href="tree-service-cost-calculator.html">Tree service</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <p class="crumb"><a href="./">← All free calculators</a></p>
+  <div class="kicker">Junk removal &amp; hauling · Free load, dump fee &amp; profit calculator</div>
+  <h1>Junk Removal Load Size &amp; Dump Fee Pricing Calculator</h1>
+  <p class="lead">Price a haul the way the dump actually bills it: pick the truck load size and heavy-material surcharge, type truck hours, crew size, round-trip miles, dump tons, the dump facility, any scrap recovery and your quote → list price, crew hours, crew labor, truck &amp; fuel, dump fee (est.), card fees, break-even cost, profit, profit per truck-hour, recommended quote at your target margin, dump fee % with an alert line, deposit and balance due. No sign-up; everything runs in your browser.</p>
+
+  <div class="calc-grid">
+    <section class="card" aria-labelledby="inputs-h">
+      <h2 id="inputs-h">This haul</h2>
+      <fieldset>
+        <legend>Load, material &amp; dump</legend>
+        <div class="grid2">
+          <div class="field">
+            <label for="load">Load size (truck fill)</label>
+            <select id="load">
+              <option value="1/8 Load">1/8 Load — $125 base · 1.0 h</option>
+              <option value="1/4 Load">1/4 Load — $210 base · 1.5 h</option>
+              <option value="1/2 Load">1/2 Load — $375 base · 2.5 h</option>
+              <option value="3/4 Load" selected>3/4 Load — $520 base · 3.5 h</option>
+              <option value="Full Load">Full Load — $650 base · 4.5 h</option>
+            </select>
+            <div class="hint">The tier base price is your list price for the load — default 3/4 Load $520.</div>
+          </div>
+          <div class="field">
+            <label for="heavy">Heavy / special material</label>
+            <select id="heavy">
+              <option value="None">None — $0</option>
+              <option value="Concrete / brick / dirt" selected>Concrete / brick / dirt — $95 · extra dump $60</option>
+              <option value="Tires (set of 4)">Tires (set of 4) — $60 · extra dump $32</option>
+              <option value="Appliances - freon (fridge / AC)">Appliances - freon (fridge / AC) — $45 · extra dump $24</option>
+              <option value="Mattresses & box springs">Mattresses & box springs — $35 · extra dump $20</option>
+              <option value="Construction debris (heavy)">Construction debris (heavy) — $110 · extra dump $75</option>
+              <option value="E-waste / TV & monitors">E-waste / TV & monitors — $40 · extra dump $18</option>
+            </select>
+            <div class="hint">The surcharge is added to the base price; the extra dump cost is added to the tonnage fee.</div>
+          </div>
+          <div class="field">
+            <label for="truckHours">Truck hours (on-site + dump run)</label>
+            <input id="truckHours" type="number" inputmode="decimal" value="3.5" min="0" max="24" step="0.25">
+            <div class="hint">How long the truck and crew are tied up, including the trip to the dump — default 3.5 h.</div>
+          </div>
+          <div class="field">
+            <label for="crew">Crew size (people)</label>
+            <input id="crew" type="number" inputmode="numeric" value="2" min="0" max="10" step="1">
+            <div class="hint">Crew hours = truck hours × crew size — default 2 people.</div>
+          </div>
+          <div class="field">
+            <label for="miles">Round-trip miles (incl. dump run)</label>
+            <input id="miles" type="number" inputmode="numeric" value="42" min="0" max="1000" step="1">
+            <div class="hint">From the shop to the job, to the dump and back — default 42 miles.</div>
+          </div>
+          <div class="field">
+            <label for="tons">Dump tons (est.)</label>
+            <input id="tons" type="number" inputmode="decimal" value="2.4" min="0" max="100" step="0.1">
+            <div class="hint">The weight on the landfill ticket — default 2.4 tons.</div>
+          </div>
+          <div class="field">
+            <label for="facility">Dump facility</label>
+            <select id="facility">
+              <option value="Landfill" selected>Landfill — $68 / ton</option>
+              <option value="Transfer station">Transfer station — $85 / ton</option>
+              <option value="Recycling / C&D">Recycling / C&D — $42 / ton</option>
+              <option value="Scrap yard">Scrap yard — $0 / ton</option>
+            </select>
+            <div class="hint">The dump is billed by the ton — the scrap yard pays you for metal instead.</div>
+          </div>
+          <div class="field">
+            <label for="recovery">Scrap / recycling recovery ($)</label>
+            <input id="recovery" type="number" inputmode="decimal" value="0" min="0" max="10000" step="5">
+            <div class="hint">Money you get back (a scrap-yard check). Added to total revenue, not to the customer price — default $0.</div>
+          </div>
+          <div class="field">
+            <label for="quote">Your quote ($)</label>
+            <input id="quote" type="number" inputmode="decimal" value="760" min="0" max="100000" step="5">
+            <div class="hint">What you plan to charge the customer — default $760.</div>
+          </div>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Costs &amp; targets (SETUP)</legend>
+        <div class="grid2">
+          <div class="field">
+            <label for="crewRate">Crew labor cost per hour ($/hr)</label>
+            <input id="crewRate" type="number" inputmode="decimal" value="24" min="0" max="200" step="1">
+            <div class="hint">Wages + payroll taxes — what one crew hour really costs you. SETUP default $24.</div>
+          </div>
+          <div class="field">
+            <label for="mileageRate">Mileage rate per mile ($)</label>
+            <input id="mileageRate" type="number" inputmode="decimal" value="0.70" min="0" max="5" step="0.05">
+            <div class="hint">Fuel + wear for the truck and the dump run — SETUP default $0.70.</div>
+          </div>
+          <div class="field">
+            <label for="targetMarginPct">Target profit margin % (pricing)</label>
+            <input id="targetMarginPct" type="number" inputmode="decimal" value="40" min="0" max="90" step="1">
+            <div class="hint">Profit you want to keep as a share of the quote — SETUP default 40%.</div>
+          </div>
+          <div class="field">
+            <label for="cardPct">Card processing fee % of sales</label>
+            <input id="cardPct" type="number" inputmode="decimal" value="2.6" min="0" max="20" step="0.1">
+            <div class="hint">Square / Stripe-style rate charged on card payments — SETUP default 2.6%.</div>
+          </div>
+          <div class="field">
+            <label for="depositPct">Deposit % of quote</label>
+            <input id="depositPct" type="number" inputmode="decimal" value="30" min="0" max="100" step="5">
+            <div class="hint">The deposit you ask for at booking — SETUP default 30%.</div>
+          </div>
+          <div class="field">
+            <label for="taxPct">Tax set-aside % of profit</label>
+            <input id="taxPct" type="number" inputmode="decimal" value="25" min="0" max="60" step="1">
+            <div class="hint">Share of net profit to move aside for income tax — SETUP default 25%.</div>
+          </div>
+          <div class="field">
+            <label for="minPerTruckHour">Minimum profit per truck-hour ($/hr)</label>
+            <input id="minPerTruckHour" type="number" inputmode="decimal" value="65" min="0" max="1000" step="5">
+            <div class="hint">Jobs under this $/truck-hr get a low-profit warning — SETUP default $65.</div>
+          </div>
+          <div class="field">
+            <label for="dumpAlertPct">Dump fee alert % of job revenue</label>
+            <input id="dumpAlertPct" type="number" inputmode="decimal" value="20" min="0" max="100" step="1">
+            <div class="hint">Dump fee above this share of the quote is flagged Dump fee alert — SETUP default 20%.</div>
+          </div>
+        </div>
+      </fieldset>
+    </section>
+
+    <section class="card result" aria-labelledby="result-h">
+      <div class="result-head">
+        <div>
+          <div class="kicker" id="result-h">Profit per truck-hour</div>
+          <div class="big" id="pph" aria-live="polite">$91.33</div>
+          <p class="sub" id="pphNote">$319.64 profit ÷ 3.5 truck hours — 42.1% margin on your $760.00 quote.</p>
+        </div>
+        <span class="pill" id="statusPill">Dump fee alert</span>
+      </div>
+      <table class="breakdown">
+        <caption>From load tier and dump tons to profit per truck-hour</caption>
+        <tbody>
+          <tr><td>Base haul price (load tier) <span class="det" id="dBase">3/4 Load</span></td><td id="rBase">$520.00</td></tr>
+          <tr><td>Heavy / special surcharge <span class="det" id="dHeavy">Concrete / brick / dirt</span></td><td id="rHeavy">$95.00</td></tr>
+          <tr class="sum"><td>LIST PRICE (base + heavy surcharge)</td><td id="rList">$615.00</td></tr>
+          <tr><td>Crew hours (truck hours × crew) <span class="det" id="dCrewHours">3.5 h × 2 crew</span></td><td id="rCrewHours">7.0 h</td></tr>
+          <tr class="minor"><td>Crew labor cost (SETUP $/hr) <span class="det" id="dCrewLabor">7.0 crew hours × $24.00/hr</span></td><td id="rCrewLabor">$168.00</td></tr>
+          <tr class="minor"><td>Truck &amp; fuel (miles × SETUP rate) <span class="det" id="dTruckFuel">42 mi × $0.70</span></td><td id="rTruckFuel">$29.40</td></tr>
+          <tr class="minor"><td>Dump rate per ton (facility) <span class="det" id="dDumpRate">Landfill</span></td><td id="rDumpRate">$68.00</td></tr>
+          <tr><td>Dump fee (est.) — tons + heavy extra <span class="det" id="dDumpFee">2.4 t × $68.00 + $60.00 extra</span></td><td id="rDumpFee">$223.20</td></tr>
+          <tr class="minor"><td>Card fees (your quote × SETUP %) <span class="det" id="dCardFees">$760.00 × 2.6%</span></td><td id="rCardFees">$19.76</td></tr>
+          <tr class="floor"><td>BREAK-EVEN COST (profit = $0)</td><td id="rBreakEven">$440.36</td></tr>
+          <tr><td>TOTAL REVENUE (quote + recovery) <span class="det" id="dTotalRevenue">$760.00 + $0.00 recovery</span></td><td id="rTotalRevenue">$760.00</td></tr>
+          <tr class="sum"><td>PROFIT ON YOUR QUOTE</td><td id="rProfit">$319.64</td></tr>
+          <tr><td>PROFIT PER TRUCK-HOUR <span class="det" id="dPph">$319.64 ÷ 3.5 h</span></td><td id="rPph">$91.33</td></tr>
+          <tr class="minor"><td>Profit margin on your quote</td><td id="rMargin">42.1%</td></tr>
+          <tr><td>RECOMMENDED QUOTE (target margin) <span class="det" id="dRecommended">break-even ÷ (1 − 40%), rounded up to $5</span></td><td id="rRecommended">$735.00</td></tr>
+          <tr class="minor"><td>Gap: your quote vs recommended</td><td id="rGap">+$25.00</td></tr>
+          <tr><td>Dump fee % of your quote <span class="det" id="dDumpAlert">alert line 20% of the quote</span></td><td id="rDumpPct">29.4%</td></tr>
+          <tr class="minor"><td>DEPOSIT DUE NOW (SETUP %) <span class="det" id="dDeposit">30% of the quote</span></td><td id="rDeposit">$228.00</td></tr>
+          <tr class="minor"><td>Balance due at job completion</td><td id="rBalance">$532.00</td></tr>
+          <tr class="minor"><td>Tax set-aside (SETUP % of profit) <span class="det" id="dTax">25% of profit</span></td><td id="rTax">$79.91</td></tr>
+          <tr class="minor"><td>Profit after tax set-aside <span class="det" id="dMinPph">above your $65.00/truck-hr minimum</span></td><td id="rAfterTax">$239.73</td></tr>
+        </tbody>
+      </table>
+      <div class="check">
+        <div class="verdict warn" id="verdict" aria-live="polite">Dump fee alert — the estimated dump fee is 29.4% of your quote, over the 20% alert line (a $152.00 fee on this quote). Quote heavy loads higher, sort the load or pick a cheaper facility. Break-even $440.36, profit $319.64 (42.1%, $91.33 a truck-hour). Dump fee $223.20 is 29.4% of the quote. Recommended quote $735.00 (+$25.00 vs your quote).</div>
+      </div>
+    </section>
+  </div>
+
+  <aside class="cta" aria-labelledby="cta-h">
+    <div class="kicker">Full spreadsheet · Google Sheets &amp; Excel</div>
+    <h2 id="cta-h">Want the full 10-tab Google Sheets &amp; Excel OS (Load Pricing, Quote, Jobs, Dump Log &amp; Annual)?</h2>
+    <p>This calculator prices one haul. The <b>Junk Removal &amp; Hauling Profit OS</b> runs the whole business: 5 load tiers and 7 heavy-material surcharges, a quote calculator, one job row per haul with the real dump ticket from DUMP_LOG (by job #), scrap recovery, overhead expenses, invoices with overdue alerts and an annual profit and tax set-aside summary.</p>
+    <ul class="ticks">
+      <li>10 linked tabs: START HERE, DASHBOARD, SETUP, LOAD_PRICING, QUOTE, JOBS, DUMP_LOG, EXPENSES, INVOICES, ANNUAL</li>
+      <li>Works in Google Sheets and Microsoft Excel — no macros, no subscription</li>
+      <li>Instant download: .xlsx + plain-English PDF guide, with ClearHaul Junk Removal's July sample month filled in</li>
+    </ul>
+    <div class="btnrow">
+      <a class="btn primary" id="cta-gumroad" href="https://ledgerkitdesign.gumroad.com/l/junk-removal-hauling-profit-os/LAUNCH30" target="_blank" rel="noopener">Get it on Gumroad — $12.60</a>
+    </div>
+    <p class="fine"><s>$18</s> <b>$12.60</b> with 30% off code <code>LAUNCH30</code> on Gumroad · Instant digital download.</p>
+  </aside>
+
+  <p class="upsell" id="upsell-bundle"><b>Want the whole spreadsheet library?</b> The <a href="https://ledgerkitdesign.gumroad.com/l/complete-28-spreadsheet-all-access-vault/LAUNCH30" target="_blank" rel="noopener">Complete 28-Spreadsheet All-Access Vault (28 spreadsheets)</a> covers every LedgerKit edition from cleaning to wedding budgets (A1–A28) — <s>$129</s> <b>$90.30</b> with code <code>LAUNCH30</code> (save 82% vs $504 separately). This junk-removal spreadsheet is sold separately and is not part of that vault.</p>
+
+  <section class="section" aria-labelledby="how-h">
+    <h2 id="how-h">How the junk removal pricing calculator works</h2>
+    <div class="explain">
+      <div><b>1 · Load, material and list price</b><span>LIST PRICE = the load tier base price + the heavy / special material surcharge. 3/4 Load $520 + Concrete / brick / dirt $95 = $615.00. Each tier also has a default truck time: 1/8 Load 1 h, 1/4 Load 1.5 h, 1/2 Load 2.5 h, 3/4 Load 3.5 h, Full Load 4.5 h.</span></div>
+      <div><b>2 · What the haul costs</b><span>Crew hours = truck hours × crew size (3.5 × 2 = 7.0 h × $24 = $168.00). Truck &amp; fuel = miles × $0.70 (42 mi = $29.40). Dump fee (est.) = tons × the facility rate per ton + the heavy material's extra dump cost (2.4 × $68 + $60 = $223.20). Card fees = your quote × 2.6% ($19.76). BREAK-EVEN COST = crew labor + truck &amp; fuel + dump fee + card fees.</span></div>
+      <div><b>3 · Profit, recommended quote and the dump alert</b><span>TOTAL REVENUE = quote + scrap recovery. PROFIT = total revenue − break-even; profit per truck-hour = profit ÷ truck hours. RECOMMENDED QUOTE = break-even ÷ (1 − target margin), rounded up to the next $5. Dump fee % = dump fee ÷ your quote — over the 20% alert line the verdict is Dump fee alert.</span></div>
+    </div>
+    <pre class="formula">LIST PRICE            = load tier base price + heavy / special surcharge
+Crew hours            = truck hours × crew size
+Crew labor cost       = ROUND(crew hours × SETUP crew $/hr, 2)
+Truck &amp; fuel          = ROUND(miles × SETUP mileage rate, 2)
+Dump fee (est.)       = ROUND(dump tons × facility rate per ton + heavy extra dump cost, 2)
+Card fees             = ROUND(your quote × SETUP card %, 2)
+BREAK-EVEN COST       = crew labor + truck &amp; fuel + dump fee + card fees
+TOTAL REVENUE         = your quote + scrap / recycling recovery
+PROFIT                = TOTAL REVENUE − BREAK-EVEN COST
+Profit per truck-hour = PROFIT ÷ truck hours
+Profit margin         = PROFIT ÷ TOTAL REVENUE
+RECOMMENDED QUOTE     = ROUNDUP(BREAK-EVEN COST ÷ (1 − target margin) ÷ 5, 0) × 5
+Dump fee % of quote   = dump fee (est.) ÷ your quote
+Deposit due now       = ROUND(your quote × SETUP deposit %, 2)
+Verdict               = Below break-even if profit ≤ 0 · Below target margin if margin &lt; target · Dump fee alert if dump fee % &gt; alert % · otherwise At or above target</pre>
+    <p class="note">Estimates only. Landfill and transfer-station rates, disposal rules and your own crew and truck costs vary — use your own numbers. The defaults reproduce the QUOTE, LOAD_PRICING and SETUP tabs of the Junk Removal &amp; Hauling Profit OS (ClearHaul Junk Removal): 3/4 Load, Concrete / brick / dirt, 3.5 truck hours, 2 crew, 42 miles, 2.4 tons, Landfill $68 a ton, $0 recovery, a $760 quote, $24/hr crew, $0.70 a mile, a 40% target margin, 2.6% card fees, 30% deposit, 25% tax set-aside, a $65 minimum per truck-hour and a 20% dump-fee alert line.</p>
+  </section>
+
+  <section class="section" aria-labelledby="example-h">
+    <h2 id="example-h">Worked example: a 3/4 load concrete cleanout at $760</h2>
+    <p>Take the calculator's default haul: a 3/4 Load of Concrete / brick / dirt, 3.5 truck hours with a 2-person crew, 42 round-trip miles, 2.4 tons at the landfill and a $760 quote.</p>
+    <table class="breakdown">
+      <caption>ClearHaul Junk Removal — the QUOTE tab, line by line</caption>
+      <tbody>
+        <tr><td><b>Line</b></td><td><b>Math</b></td><td><b>Amount</b></td></tr>
+        <tr><td>Base haul price (3/4 Load)</td><td>load tier base price</td><td>$520.00</td></tr>
+        <tr><td>Heavy / special surcharge</td><td>Concrete / brick / dirt</td><td>+$95.00</td></tr>
+        <tr class="sum"><td><b>LIST PRICE</b></td><td>$520.00 + $95.00</td><td><b>$615.00</b></td></tr>
+        <tr><td>Crew hours</td><td>3.5 truck h × 2 crew</td><td>7.0 h</td></tr>
+        <tr><td>Crew labor cost</td><td>7.0 h × $24.00/hr</td><td>$168.00</td></tr>
+        <tr><td>Truck &amp; fuel</td><td>42 mi × $0.70</td><td>$29.40</td></tr>
+        <tr><td>Dump fee (est.)</td><td>2.4 t × $68 + $60 extra</td><td>$223.20</td></tr>
+        <tr><td>Card fees</td><td>$760.00 × 2.6%</td><td>$19.76</td></tr>
+        <tr class="floor"><td><b>BREAK-EVEN COST</b></td><td>$168.00 + $29.40 + $223.20 + $19.76</td><td><b>$440.36</b></td></tr>
+        <tr><td>Total revenue (quote + recovery)</td><td>$760.00 + $0.00</td><td>$760.00</td></tr>
+        <tr class="sum"><td><b>PROFIT ON YOUR QUOTE</b></td><td>$760.00 − $440.36</td><td><b>$319.64</b></td></tr>
+        <tr><td>Profit per truck-hour</td><td>$319.64 ÷ 3.5 h</td><td>$91.33</td></tr>
+        <tr><td>Profit margin</td><td>$319.64 ÷ $760.00</td><td>42.1%</td></tr>
+        <tr><td>Recommended quote (40% target)</td><td>$440.36 ÷ 0.60 = $733.93 → $735</td><td>$735</td></tr>
+        <tr><td>Gap: your quote vs recommended</td><td>$760.00 − $735.00</td><td>+$25.00</td></tr>
+        <tr><td>Dump fee % of quote</td><td>$223.20 ÷ $760.00</td><td>29.4%</td></tr>
+        <tr><td>Deposit due now (30%)</td><td>$760.00 × 30%</td><td>$228.00</td></tr>
+        <tr><td>Balance due at completion</td><td>$760.00 − $228.00</td><td>$532.00</td></tr>
+        <tr><td>Tax set-aside (25%)</td><td>$319.64 × 25%</td><td>$79.91</td></tr>
+        <tr class="sum"><td><b>Quote verdict</b></td><td>$223.20 dump fee = 29.4% of the quote (alert line 20%)</td><td><b>Dump fee alert</b></td></tr>
+      </tbody>
+    </table>
+    <p>The quote clears the 40% target (42.1%) and sits $25 above the $735 recommendation, but the dump fee is 29.4% of the quote — over the 20% alert line. That is the warning that a heavy load was quoted too cheap: 2.4 tons of concrete at $68 a ton plus the $60 heavy extra comes to $223.20, far more than the $95 surcharge covers. Raising the quote to $850 drops the dump fee to 26.3%; at $1,000 it is 22.3%. Picking Recycling / C&amp;D at $42 a ton cuts the estimate to $160.80 — 21.2% of $760, still a hair over the line; at 2.1 tons on the same quote it falls to $148.20 (19.5%), break-even $365.36, profit $394.64, and the verdict moves to At or above target.</p>
+  </section>
+
+  <section class="section" aria-labelledby="load-h">
+    <h2 id="load-h">Load size pricing — what each truck fill buys</h2>
+    <p>The five load tiers, their default truck hours and the base price per truck-hour, plus the list price with the default Concrete / brick / dirt surcharge ($95):</p>
+    <table class="breakdown">
+      <caption>Load tiers — base price, default truck hours, price per truck-hour and list price + $95 heavy surcharge</caption>
+      <tbody>
+        <tr><td><b>Load size</b></td><td><b>Truck fill</b></td><td><b>Base price</b></td><td><b>Default truck hours</b></td><td><b>Base price / truck-hour</b></td><td><b>List price (+ current heavy surcharge)</b></td><td><b>What fits</b></td></tr>
+          <tr><td>1/8 Load</td><td>12.5%</td><td>$125</td><td>1.0 h</td><td>$125.00</td><td>$220.00</td><td>Single item - couch, fridge, mattress</td></tr>
+          <tr><td>1/4 Load</td><td>25.0%</td><td>$210</td><td>1.5 h</td><td>$140.00</td><td>$305.00</td><td>Studio apartment or small cleanout</td></tr>
+          <tr><td>1/2 Load</td><td>50.0%</td><td>$375</td><td>2.5 h</td><td>$150.00</td><td>$470.00</td><td>1-bedroom apartment, garage corner</td></tr>
+          <tr><td>3/4 Load</td><td>75.0%</td><td>$520</td><td>3.5 h</td><td>$148.57</td><td>$615.00</td><td>2-bedroom apartment, basement cleanout</td></tr>
+          <tr><td>Full Load</td><td>100.0%</td><td>$650</td><td>4.5 h</td><td>$144.44</td><td>$745.00</td><td>Full truck - 3-bedroom house or shed</td></tr>
+      </tbody>
+    </table>
+    <p class="note">Price per truck-hour = base price ÷ default truck hours (from LOAD_PRICING). The 3/4 Load at $520 for 3.5 hours is $148.57 a truck-hour as a list price — cheap only if the crew hours, miles and dump fee around it are small. The Full Load at $650 for 4.5 hours is $144.44 a truck-hour.</p>
+  </section>
+
+  <section class="section" aria-labelledby="heavy-h">
+    <h2 id="heavy-h">Heavy &amp; special material surcharges — list price and dump fee</h2>
+    <p>Each heavy material adds its surcharge to the load tier base price and its extra dump cost to the tonnage fee. Here is every option on the default 3/4 Load ($520), 2.4 tons at the Landfill ($68 a ton) and the $760 quote:</p>
+    <table class="breakdown">
+      <caption>Heavy / special material — surcharge, extra dump cost, list price, dump fee, dump fee % and verdict (3/4 Load · 2.4 t · Landfill · $760 quote)</caption>
+      <tbody>
+        <tr><td><b>Material</b></td><td><b>Surcharge</b></td><td><b>Extra dump</b></td><td><b>List price</b></td><td><b>Dump fee (est.)</b></td><td><b>Dump fee % of $760</b></td><td><b>Verdict</b></td></tr>
+          <tr><td>None</td><td>$0.00</td><td>$0.00</td><td>$520.00</td><td>$163.20</td><td>21.5%</td><td>Dump fee alert</td></tr>
+          <tr><td>Concrete / brick / dirt</td><td>$95.00</td><td>$60.00</td><td>$615.00</td><td>$223.20</td><td>29.4%</td><td>Dump fee alert</td></tr>
+          <tr><td>Tires (set of 4)</td><td>$60.00</td><td>$32.00</td><td>$580.00</td><td>$195.20</td><td>25.7%</td><td>Dump fee alert</td></tr>
+          <tr><td>Appliances - freon (fridge / AC)</td><td>$45.00</td><td>$24.00</td><td>$565.00</td><td>$187.20</td><td>24.6%</td><td>Dump fee alert</td></tr>
+          <tr><td>Mattresses & box springs</td><td>$35.00</td><td>$20.00</td><td>$555.00</td><td>$183.20</td><td>24.1%</td><td>Dump fee alert</td></tr>
+          <tr><td>Construction debris (heavy)</td><td>$110.00</td><td>$75.00</td><td>$630.00</td><td>$238.20</td><td>31.3%</td><td>Dump fee alert</td></tr>
+          <tr><td>E-waste / TV & monitors</td><td>$40.00</td><td>$18.00</td><td>$560.00</td><td>$181.20</td><td>23.8%</td><td>Dump fee alert</td></tr>
+      </tbody>
+    </table>
+    <p>With the default 2.4 tons at the landfill, every material on this list lands over the 20% alert line — even None at 21.5% ($163.20). The heavy extra dump cost is what widens the gap: Concrete / brick / dirt is 29.4% and Construction debris (heavy) 31.3%. A lighter load, a cheaper facility or a higher quote brings the percentage back down: at 1.6 tons, None is 14.3% ($108.80, 57.1% margin, At or above target) and Concrete / brick / dirt is 22.2% ($168.80, still a Dump fee alert).</p>
+  </section>
+
+  <section class="section" aria-labelledby="facility-h">
+    <h2 id="facility-h">Dump facility — rate per ton, wait and what it does to the job</h2>
+    <p>The same 2.4-ton concrete load (heavy extra $60) and $760 quote priced at each facility:</p>
+    <table class="breakdown">
+      <caption>Dump facility vs dump fee, break-even, profit and verdict (2.4 t + $60 heavy extra · $760 quote)</caption>
+      <tbody>
+        <tr><td><b>Facility</b></td><td><b>Rate per ton</b></td><td><b>Typical wait</b></td><td><b>Dump fee (est.)</b></td><td><b>Break-even cost</b></td><td><b>Profit</b></td><td><b>Dump fee %</b></td><td><b>Verdict</b></td></tr>
+          <tr><td>Landfill</td><td>$68.00</td><td>25 min</td><td>$223.20</td><td>$440.36</td><td>$319.64</td><td>29.4%</td><td>Dump fee alert</td></tr>
+          <tr><td>Transfer station</td><td>$85.00</td><td>15 min</td><td>$264.00</td><td>$481.16</td><td>$278.84</td><td>34.7%</td><td>Below target margin</td></tr>
+          <tr><td>Recycling / C&D</td><td>$42.00</td><td>20 min</td><td>$160.80</td><td>$377.96</td><td>$382.04</td><td>21.2%</td><td>Dump fee alert</td></tr>
+          <tr><td>Scrap yard</td><td>$0.00</td><td>10 min</td><td>$60.00</td><td>$277.16</td><td>$482.84</td><td>7.9%</td><td>At or above target</td></tr>
+      </tbody>
+    </table>
+    <p>The landfill at $68 a ton is the middle of the three priced facilities. The transfer station at $85 adds $40.80 to the dump fee (34.7% of the quote) and pulls the margin down to 36.7% — under the 40% target, so the verdict reads Below target margin. Recycling / C&amp;D at $42 a ton cuts the fee to $160.80: 21.2% is still just over the 20% alert line, so the verdict stays Dump fee alert (at 2.1 tons it drops to 19.5% and At or above target). The scrap yard charges $0 a ton but pays you for metal: log the recovery check and it is added to total revenue, not to the customer's quote.</p>
+  </section>
+
+  <section class="section" aria-labelledby="quote-h">
+    <h2 id="quote-h">Quote sensitivity and target margin — what should you charge?</h2>
+    <p>Hold the costs at the default and change only your quote. Card fees are 2.6% of the quote, so the break-even moves slightly with the price:</p>
+    <table class="breakdown">
+      <caption>Your quote vs card fees, break-even, profit, margin, profit per truck-hour and verdict</caption>
+      <tbody>
+        <tr><td><b>Your quote</b></td><td><b>Card fees</b></td><td><b>Break-even cost</b></td><td><b>Profit</b></td><td><b>Margin</b></td><td><b>Profit / truck-hour</b></td><td><b>Verdict</b></td></tr>
+          <tr><td>$500.00</td><td>$13.00</td><td>$433.60</td><td>$66.40</td><td>13.3%</td><td>$18.97</td><td>Below target margin</td></tr>
+          <tr><td>$615.00</td><td>$15.99</td><td>$436.59</td><td>$178.41</td><td>29.0%</td><td>$50.97</td><td>Below target margin</td></tr>
+          <tr><td>$700.00</td><td>$18.20</td><td>$438.80</td><td>$261.20</td><td>37.3%</td><td>$74.63</td><td>Below target margin</td></tr>
+          <tr><td>$760.00</td><td>$19.76</td><td>$440.36</td><td>$319.64</td><td>42.1%</td><td>$91.33</td><td>Dump fee alert</td></tr>
+          <tr><td>$850.00</td><td>$22.10</td><td>$442.70</td><td>$407.30</td><td>47.9%</td><td>$116.37</td><td>Dump fee alert</td></tr>
+          <tr><td>$950.00</td><td>$24.70</td><td>$445.30</td><td>$504.70</td><td>53.1%</td><td>$144.20</td><td>Dump fee alert</td></tr>
+      </tbody>
+    </table>
+    <p>And change only the target profit margin — the recommended quote is break-even ÷ (1 − target margin) rounded up to the next $5:</p>
+    <table class="breakdown">
+      <caption>Target margin vs recommended quote, gap to your $760 quote and verdict</caption>
+      <tbody>
+        <tr><td><b>Target margin</b></td><td><b>Recommended quote</b></td><td><b>Gap vs $760 quote</b></td><td><b>Margin at $760</b></td><td><b>Verdict at $760</b></td></tr>
+          <tr><td>25%</td><td>$590</td><td>+$170.00</td><td>42.1%</td><td>Dump fee alert</td></tr>
+          <tr><td>30%</td><td>$630</td><td>+$130.00</td><td>42.1%</td><td>Dump fee alert</td></tr>
+          <tr><td>35%</td><td>$680</td><td>+$80.00</td><td>42.1%</td><td>Dump fee alert</td></tr>
+          <tr><td>40%</td><td>$735</td><td>+$25.00</td><td>42.1%</td><td>Dump fee alert</td></tr>
+          <tr><td>45%</td><td>$805</td><td>−$45.00</td><td>42.1%</td><td>Below target margin</td></tr>
+          <tr><td>50%</td><td>$885</td><td>−$125.00</td><td>42.1%</td><td>Below target margin</td></tr>
+      </tbody>
+    </table>
+    <p>The default 40% target gives $735 — the $760 quote is $25 above it. At a 30% target the recommendation is $630; at 50% it is $885. Your margin at the $760 quote stays 42.1% whatever target you pick; the verdict compares it with the target (if you raise the target above 42.1% before raising the quote, the verdict reads Below target margin).</p>
+  </section>
+
+  <section class="section" aria-labelledby="hours-h">
+    <h2 id="hours-h">Crew hours and truck hours — the other lever on profit per truck-hour</h2>
+    <p>Truck hours drive both the cost (crew hours = truck hours × crew) and the denominator of profit per truck-hour. Hold everything else at the default:</p>
+    <table class="breakdown">
+      <caption>Truck hours vs crew hours, crew labor, break-even, profit, profit per truck-hour and verdict ($760 quote)</caption>
+      <tbody>
+        <tr><td><b>Truck hours</b></td><td><b>Crew hours</b></td><td><b>Crew labor</b></td><td><b>Break-even cost</b></td><td><b>Profit</b></td><td><b>Profit / truck-hour</b></td><td><b>Verdict</b></td></tr>
+          <tr><td>2.0 h</td><td>4.0</td><td>$96.00</td><td>$368.36</td><td>$391.64</td><td>$195.82</td><td>Dump fee alert</td></tr>
+          <tr><td>2.5 h</td><td>5.0</td><td>$120.00</td><td>$392.36</td><td>$367.64</td><td>$147.06</td><td>Dump fee alert</td></tr>
+          <tr><td>3.0 h</td><td>6.0</td><td>$144.00</td><td>$416.36</td><td>$343.64</td><td>$114.55</td><td>Dump fee alert</td></tr>
+          <tr><td>3.5 h</td><td>7.0</td><td>$168.00</td><td>$440.36</td><td>$319.64</td><td>$91.33</td><td>Dump fee alert</td></tr>
+          <tr><td>4.5 h</td><td>9.0</td><td>$216.00</td><td>$488.36</td><td>$271.64</td><td>$60.36</td><td>Below target margin</td></tr>
+          <tr><td>5.5 h</td><td>11.0</td><td>$264.00</td><td>$536.36</td><td>$223.64</td><td>$40.66</td><td>Below target margin</td></tr>
+      </tbody>
+    </table>
+    <p>A long day at the dump is expensive twice: more crew hours in the cost, and fewer truck hours left to earn against. At 4.5 truck hours (9.0 crew hours, $216.00 in crew labor) the same $760 quote earns $60.36 a truck-hour — under the $65 minimum — and the margin falls to 35.7%, so the verdict reads Below target margin. At 5.5 hours it is $40.66 a truck-hour and a 29.4% margin. A faster, tighter haul is worth more than a higher price on a slow one.</p>
+  </section>
+
+  <section class="section" aria-labelledby="faq-h">
+    <h2 id="faq-h">Junk removal pricing and dump fee FAQ</h2>
+    <details>
+      <summary>How do I price a junk removal job by load size?</summary>
+      <p>Start with the load tier base price and add the heavy-material surcharge. On the default ClearHaul quote, a 3/4 Load is $520 and Concrete / brick / dirt adds $95, so the LIST PRICE is $615.00. Then check the real cost: 3.5 truck hours x 2 crew = 7.0 crew hours x $24/hr = $168.00; 42 miles x $0.70 = $29.40; 2.4 tons x $68 at the landfill + $60 heavy extra = $223.20; card fees $760 x 2.6% = $19.76. BREAK-EVEN COST is $440.36, so the $760 quote earns $319.64 — $91.33 per truck-hour and a 42.1% margin.</p>
+    </details>
+    <details>
+      <summary>How is the dump fee calculated?</summary>
+      <p>Dump fee (est.) = dump tons x the facility's rate per ton + the heavy material's extra dump cost. At the landfill ($68 a ton) with 2.4 tons and Concrete / brick / dirt (+$60 extra) the estimate is 2.4 x $68 + $60 = $223.20. The same load at the transfer station ($85 a ton) is $264.00; at Recycling / C&D ($42) it is $160.80. Once you have the real receipt, the workbook's DUMP_LOG replaces the estimate for that job.</p>
+    </details>
+    <details>
+      <summary>What is the dump-fee alert and why does my quote show it?</summary>
+      <p>When the estimated dump fee is more than your SETUP alert % of the quote (20% by default) the verdict reads Dump fee alert. On the default $760 quote the $223.20 dump fee is 29.4% of the quote — over the 20% line — even though the margin is 42.1%, above the 40% target. A dump fee of 20% of $760 is $152.00. Quote heavy loads higher, sort the load or pick a cheaper facility.</p>
+    </details>
+    <details>
+      <summary>What is the recommended quote and how is it rounded?</summary>
+      <p>RECOMMENDED QUOTE = break-even cost / (1 - target margin), rounded up to the next $5. With a $440.36 break-even and a 40% target margin: $440.36 / 0.60 = $733.93, rounded up to $735. The default $760 quote is $25.00 above that. At a 30% target the recommendation is $630; at 50% it is $885. If your quote comes in under the recommendation, the verdict reads Below target margin (or Below break-even when profit is $0 or less).</p>
+    </details>
+    <details>
+      <summary>What counts as heavy or special material?</summary>
+      <p>Seven options: None; Concrete / brick / dirt (+$95, extra dump $60); Tires, set of 4 (+$60, +$32); Appliances with freon (+$45, +$24); Mattresses & box springs (+$35, +$20); Construction debris, heavy (+$110, +$75); and E-waste / TV & monitors (+$40, +$18). The surcharge is added to the load tier base price to make the LIST PRICE, and the extra dump cost is added to the tonnage dump fee.</p>
+    </details>
+    <details>
+      <summary>What are scrap and recycling recovery, and why are they not in the quote?</summary>
+      <p>Recovery is money you get back — for example a scrap-yard check for metal or appliances. It is added to total revenue (quote + recovery), not to the price the customer pays. With a $180 recovery on a $760 quote, total revenue is $940.00 and profit is $499.64 ($142.75 a truck-hour). The dump-fee % still compares the dump fee with the quote.</p>
+    </details>
+    <details>
+      <summary>Is this junk removal pricing calculator free?</summary>
+      <p>Yes, it is free and there is no sign-up. Everything runs in your browser; nothing you type is sent anywhere or stored on a server. It is a planning estimate — check your landfill and transfer-station rates, local disposal rules and your own crew and truck costs before you send a quote.</p>
+    </details>
+  </section>
+
+  <section class="section" aria-labelledby="rel-h">
+    <h2 id="rel-h">More free calculators</h2>
+    <div class="related">
+      <a href="tree-service-cost-calculator.html">Tree service job costing &amp; equipment rate calculator</a>
+      <a href="house-flipping-deal-calculator.html">House flipping deal analyzer &amp; 70% rule MAO calculator</a>
+      <a href="wedding-budget-calculator.html">Wedding budget &amp; catering cost per guest calculator</a>
+      <a href="mobile-dj-pricing-calculator.html">Mobile DJ &amp; event quote calculator</a>
+      <a href="pool-service-route-calculator.html">Pool service route &amp; monthly profit calculator</a>
+      <a href="food-truck-pricing-calculator.html">Food truck menu plate cost &amp; event profit calculator</a>
+      <a href="pet-sitting-pricing-calculator.html">Pet sitting &amp; dog walking pricing calculator</a>
+      <a href="cleaning-pricing-calculator.html">Cleaning quote calculator</a>
+      <a href="commercial-cleaning-contract-calculator.html">Commercial cleaning contract &amp; MRR calculator</a>
+      <a href="pet-grooming-pricing-calculator.html">Pet grooming pricing calculator</a>
+      <a href="mobile-beauty-pricing-calculator.html">Mobile beauty pricing calculator</a>
+      <a href="handyman-estimate-calculator.html">Handyman estimate calculator</a>
+      <a href="airbnb-profit-calculator.html">Airbnb profit calculator</a>
+      <a href="airbnb-str-profit-calculator.html">Airbnb STR payout &amp; NOI calculator</a>
+      <a href="lawn-care-pricing-calculator.html">Lawn care quote calculator</a>
+      <a href="landscaping-pricing-calculator.html">Landscaping quote &amp; MRR calculator</a>
+      <a href="mobile-detailing-pricing-calculator.html">Mobile detailing pricing calculator</a>
+      <a href="auto-detailing-pricing-calculator.html">Auto detailing &amp; ceramic coating pricing calculator</a>
+      <a href="painting-estimate-calculator.html">Painting estimate calculator</a>
+      <a href="painting-bid-calculator.html">Painting bid &amp; gallon cost calculator</a>
+      <a href="wedding-planner-pricing-calculator.html">Wedding planner fee calculator</a>
+      <a href="photographer-pricing-calculator.html">Photographer pricing calculator</a>
+      <a href="bakery-pricing-calculator.html">Bakery pricing calculator</a>
+      <a href="fitness-coach-pricing-calculator.html">Personal trainer pricing calculator</a>
+      <a href="quarterly-tax-calculator.html">Quarterly tax set-aside calculator</a>
+      <a href="realtor-commission-tax-calculator.html">Real estate commission &amp; tax calculator</a>
+      <a href="invoice-estimate-generator.html">Invoice &amp; estimate generator</a>
+      <a href="hvac-pricing-calculator.html">HVAC job costing calculator</a>
+      <a href="roofing-bid-calculator.html">Roofing bid calculator</a>
+      <a href="plumbing-pricing-calculator.html">Plumbing job costing calculator</a>
+      <a href="electrical-bid-calculator.html">Electrical bid calculator</a>
+      <a href="./">All calculators</a>
+    </div>
+  </section>
+</main>
+<footer class="site">
+  <div class="fwrap">
+    <p><b>Small Biz Pricing Tools</b> by <a href="https://ledgerkitdesign.gumroad.com" target="_blank" rel="noopener">LedgerKitDesign</a> · Free calculators for planning only — estimates, not tax, legal or accounting advice.</p>
+    <p>© 2026 LedgerKitDesign.</p>
+  </div>
+</footer>
+<script>
+(function(){
+  var $ = function(id){ return document.getElementById(id); };
+  var usd2 = function(n){ return (n < 0 ? '−$' : '$') + Math.abs(n).toLocaleString('en-US', {minimumFractionDigits:2, maximumFractionDigits:2}); };
+  var pctStr = function(x, d){ return (x * 100).toFixed(d === undefined ? 1 : d).replace('-', '−') + '%'; };
+  var trimNum = function(n){ return (Math.round(n * 100) / 100).toLocaleString('en-US'); };
+  var signed = function(n){ return (n < 0 ? '−$' : '+$') + Math.abs(n).toLocaleString('en-US', {minimumFractionDigits:2, maximumFractionDigits:2}); };
+
+  /* ==CALC-START== */
+  var JUNK_LOADS = {
+    '1/8 Load': { base: 125, hours: 1, fill: 0.125 },
+    '1/4 Load': { base: 210, hours: 1.5, fill: 0.25 },
+    '1/2 Load': { base: 375, hours: 2.5, fill: 0.5 },
+    '3/4 Load': { base: 520, hours: 3.5, fill: 0.75 },
+    'Full Load': { base: 650, hours: 4.5, fill: 1 }
+  };
+  var JUNK_HEAVY = {
+    'None': { surcharge: 0, extra: 0 },
+    'Concrete / brick / dirt': { surcharge: 95, extra: 60 },
+    'Tires (set of 4)': { surcharge: 60, extra: 32 },
+    'Appliances - freon (fridge / AC)': { surcharge: 45, extra: 24 },
+    'Mattresses & box springs': { surcharge: 35, extra: 20 },
+    'Construction debris (heavy)': { surcharge: 110, extra: 75 },
+    'E-waste / TV & monitors': { surcharge: 40, extra: 18 }
+  };
+  var JUNK_FACILITIES = {
+    'Landfill': { rate: 68, wait: 25 },
+    'Transfer station': { rate: 85, wait: 15 },
+    'Recycling / C&D': { rate: 42, wait: 20 },
+    'Scrap yard': { rate: 0, wait: 10 }
+  };
+  var JUNK_DEFAULTS = { load: '3/4 Load', heavy: 'Concrete / brick / dirt', facility: 'Landfill', truckHours: 3.5, crew: 2, miles: 42, tons: 2.4, recovery: 0, quote: 760, crewRate: 24, mileageRate: 0.7, targetMarginPct: 40, cardPct: 2.6, depositPct: 30, taxPct: 25, minPerTruckHour: 65, dumpAlertPct: 20 };
+
+  function round2(n){ return Math.round((n + Number.EPSILON) * 100) / 100; }
+  function clampNum(v, lo, hi){ v = Number(v); if (!isFinite(v)) { v = 0; } return Math.min(hi, Math.max(lo, v)); }
+
+  function calcJunkQuote(p) {
+    p = p || {};
+    var load = (p.load === undefined) ? JUNK_DEFAULTS.load : String(p.load);
+    var heavy = (p.heavy === undefined) ? JUNK_DEFAULTS.heavy : String(p.heavy);
+    var facility = (p.facility === undefined) ? JUNK_DEFAULTS.facility : String(p.facility);
+    if (!JUNK_LOADS[load]) { load = JUNK_DEFAULTS.load; }
+    if (!JUNK_HEAVY[heavy]) { heavy = JUNK_DEFAULTS.heavy; }
+    if (!JUNK_FACILITIES[facility]) { facility = JUNK_DEFAULTS.facility; }
+
+    var truckHours = clampNum(p.truckHours === undefined ? JUNK_DEFAULTS.truckHours : p.truckHours, 0, 24);
+    var crew = clampNum(p.crew === undefined ? JUNK_DEFAULTS.crew : p.crew, 0, 10);
+    var miles = clampNum(p.miles === undefined ? JUNK_DEFAULTS.miles : p.miles, 0, 1000);
+    var tons = clampNum(p.tons === undefined ? JUNK_DEFAULTS.tons : p.tons, 0, 100);
+    var recovery = clampNum(p.recovery === undefined ? JUNK_DEFAULTS.recovery : p.recovery, 0, 10000);
+    var quote = clampNum(p.quote === undefined ? JUNK_DEFAULTS.quote : p.quote, 0, 100000);
+    var crewRate = clampNum(p.crewRate === undefined ? JUNK_DEFAULTS.crewRate : p.crewRate, 0, 200);
+    var mileageRate = clampNum(p.mileageRate === undefined ? JUNK_DEFAULTS.mileageRate : p.mileageRate, 0, 5);
+    var targetMarginPct = clampNum(p.targetMarginPct === undefined ? JUNK_DEFAULTS.targetMarginPct : p.targetMarginPct, 0, 90);
+    var cardPct = clampNum(p.cardPct === undefined ? JUNK_DEFAULTS.cardPct : p.cardPct, 0, 20);
+    var depositPct = clampNum(p.depositPct === undefined ? JUNK_DEFAULTS.depositPct : p.depositPct, 0, 100);
+    var taxPct = clampNum(p.taxPct === undefined ? JUNK_DEFAULTS.taxPct : p.taxPct, 0, 60);
+    var minPerTruckHour = clampNum(p.minPerTruckHour === undefined ? JUNK_DEFAULTS.minPerTruckHour : p.minPerTruckHour, 0, 1000);
+    var dumpAlertPct = clampNum(p.dumpAlertPct === undefined ? JUNK_DEFAULTS.dumpAlertPct : p.dumpAlertPct, 0, 100);
+
+    var tier = JUNK_LOADS[load];
+    var mat = JUNK_HEAVY[heavy];
+    var fac = JUNK_FACILITIES[facility];
+    var basePrice = tier.base;
+    var defaultHours = tier.hours;
+    var heavySurcharge = mat.surcharge;
+    var extraDump = mat.extra;
+    var dumpRate = fac.rate;
+
+    var listPrice = round2(basePrice + heavySurcharge);
+    var crewHours = round2(truckHours * crew);
+    var crewLabor = round2(crewHours * crewRate);
+    var truckFuel = round2(miles * mileageRate);
+    var dumpFee = round2(tons * dumpRate + extraDump);
+    var cardFees = round2(quote * cardPct / 100);
+    var breakEven = round2(crewLabor + truckFuel + dumpFee + cardFees);
+    var totalRevenue = round2(quote + recovery);
+    var profit = round2(totalRevenue - breakEven);
+    var profitPerTruckHour = truckHours > 0 ? profit / truckHours : 0;
+    var margin = totalRevenue > 0 ? profit / totalRevenue : 0;
+    var denom = 1 - targetMarginPct / 100;
+    var recommended = denom > 0 ? Math.ceil(breakEven / denom / 5 - 1e-9) * 5 : 0;
+    var gap = round2(quote - recommended);
+    var dumpFeePct = quote > 0 ? dumpFee / quote : 0;
+    var deposit = round2(quote * depositPct / 100);
+    var balance = round2(quote - deposit);
+    var taxSetAside = round2(Math.max(0, profit) * taxPct / 100);
+    var afterTax = round2(profit - taxSetAside);
+    var lowTruckHour = profit > 0 && profitPerTruckHour < minPerTruckHour;
+    var verdict = profit <= 0 ? 'Below break-even' : (margin < targetMarginPct / 100 ? 'Below target margin' : (dumpFeePct > dumpAlertPct / 100 ? 'Dump fee alert' : 'At or above target'));
+
+    return {
+      load: load, heavy: heavy, facility: facility, basePrice: basePrice, defaultHours: defaultHours,
+      heavySurcharge: heavySurcharge, extraDump: extraDump, listPrice: listPrice,
+      truckHours: truckHours, crew: crew, crewHours: crewHours, crewRate: crewRate, crewLabor: crewLabor,
+      miles: miles, mileageRate: mileageRate, truckFuel: truckFuel, tons: tons, dumpRate: dumpRate,
+      dumpFee: dumpFee, quote: quote, recovery: recovery, cardPct: cardPct, cardFees: cardFees,
+      breakEven: breakEven, totalRevenue: totalRevenue, profit: profit, profitPerTruckHour: profitPerTruckHour,
+      margin: margin, targetMarginPct: targetMarginPct, targetMargin: targetMarginPct / 100,
+      recommended: recommended, gap: gap, dumpFeePct: dumpFeePct, dumpAlertPct: dumpAlertPct,
+      depositPct: depositPct, deposit: deposit, balance: balance, taxPct: taxPct, taxSetAside: taxSetAside,
+      afterTax: afterTax, minPerTruckHour: minPerTruckHour, lowTruckHour: lowTruckHour, verdict: verdict,
+      listPerTruckHour: round2(basePrice / defaultHours)
+    };
+  }
+  /* ==CALC-END== */
+
+  function read() {
+    return {
+      load: $('load').value, heavy: $('heavy').value, facility: $('facility').value,
+      truckHours: $('truckHours').value, crew: $('crew').value, miles: $('miles').value, tons: $('tons').value,
+      recovery: $('recovery').value, quote: $('quote').value, crewRate: $('crewRate').value,
+      mileageRate: $('mileageRate').value, targetMarginPct: $('targetMarginPct').value, cardPct: $('cardPct').value,
+      depositPct: $('depositPct').value, taxPct: $('taxPct').value, minPerTruckHour: $('minPerTruckHour').value,
+      dumpAlertPct: $('dumpAlertPct').value
+    };
+  }
+
+  function render() {
+    var p = read();
+    var r = calcJunkQuote(p);
+
+    $('pph').textContent = usd2(r.profitPerTruckHour);
+    $('pphNote').textContent = usd2(r.profit) + ' profit ÷ ' + trimNum(r.truckHours) + ' truck hours — ' + pctStr(r.margin, 1) + ' margin on your ' + usd2(r.quote) + ' quote.';
+    $('statusPill').textContent = r.verdict;
+
+    $('dBase').textContent = r.load;
+    $('rBase').textContent = usd2(r.basePrice);
+    $('dHeavy').textContent = r.heavy;
+    $('rHeavy').textContent = usd2(r.heavySurcharge);
+    $('rList').textContent = usd2(r.listPrice);
+    $('dCrewHours').textContent = trimNum(r.truckHours) + ' h × ' + trimNum(r.crew) + ' crew';
+    $('rCrewHours').textContent = r.crewHours.toFixed(1) + ' h';
+    $('dCrewLabor').textContent = r.crewHours.toFixed(1) + ' crew hours × ' + usd2(r.crewRate) + '/hr';
+    $('rCrewLabor').textContent = usd2(r.crewLabor);
+    $('dTruckFuel').textContent = trimNum(r.miles) + ' mi × ' + usd2(r.mileageRate);
+    $('rTruckFuel').textContent = usd2(r.truckFuel);
+    $('dDumpRate').textContent = r.facility;
+    $('rDumpRate').textContent = usd2(r.dumpRate);
+    $('dDumpFee').textContent = trimNum(r.tons) + ' t × ' + usd2(r.dumpRate) + (r.extraDump > 0 ? ' + ' + usd2(r.extraDump) + ' extra' : '');
+    $('rDumpFee').textContent = usd2(r.dumpFee);
+    $('dCardFees').textContent = usd2(r.quote) + ' × ' + trimNum(r.cardPct) + '%';
+    $('rCardFees').textContent = usd2(r.cardFees);
+    $('rBreakEven').textContent = usd2(r.breakEven);
+    $('dTotalRevenue').textContent = usd2(r.quote) + ' + ' + usd2(r.recovery) + ' recovery';
+    $('rTotalRevenue').textContent = usd2(r.totalRevenue);
+    $('rProfit').textContent = usd2(r.profit);
+    $('rProfit').className = r.profit >= 0 ? 'pos' : 'neg';
+    $('dPph').textContent = usd2(r.profit) + ' ÷ ' + trimNum(r.truckHours) + ' h';
+    $('rPph').textContent = usd2(r.profitPerTruckHour);
+    $('rMargin').textContent = r.totalRevenue > 0 ? pctStr(r.margin, 1) : '—';
+    $('dRecommended').textContent = 'break-even ÷ (1 − ' + trimNum(r.targetMarginPct) + '%), rounded up to $5';
+    $('rRecommended').textContent = usd2(r.recommended);
+    $('rGap').textContent = signed(r.gap);
+    $('rGap').className = r.gap >= 0 ? 'pos' : 'neg';
+    $('dDumpAlert').textContent = 'alert line ' + trimNum(r.dumpAlertPct) + '% of the quote';
+    $('rDumpPct').textContent = r.quote > 0 ? pctStr(r.dumpFeePct, 1) : '—';
+    $('rDumpPct').className = r.dumpFeePct > r.dumpAlertPct / 100 ? 'neg' : 'pos';
+    $('dDeposit').textContent = trimNum(r.depositPct) + '% of the quote';
+    $('rDeposit').textContent = usd2(r.deposit);
+    $('rBalance').textContent = usd2(r.balance);
+    $('dTax').textContent = trimNum(r.taxPct) + '% of profit';
+    $('rTax').textContent = usd2(r.taxSetAside);
+    $('dMinPph').textContent = r.lowTruckHour ? 'below your ' + usd2(r.minPerTruckHour) + '/truck-hr minimum' : 'above your ' + usd2(r.minPerTruckHour) + '/truck-hr minimum';
+    $('rAfterTax').textContent = usd2(r.afterTax);
+
+    var v = $('verdict');
+    var detail = 'Break-even ' + usd2(r.breakEven) + ', profit ' + usd2(r.profit) + ' (' + pctStr(r.margin, 1) + ', ' + usd2(r.profitPerTruckHour) + ' a truck-hour). Dump fee ' + usd2(r.dumpFee) + ' is ' + (r.quote > 0 ? pctStr(r.dumpFeePct, 1) : '—') + ' of the quote. Recommended quote ' + usd2(r.recommended) + ' (' + signed(r.gap) + ' vs your quote).';
+    if (r.verdict === 'Below break-even') {
+      v.className = 'verdict bad';
+      v.textContent = 'Below break-even — ' + detail;
+    } else if (r.verdict === 'Below target margin') {
+      v.className = 'verdict warn';
+      v.textContent = 'Below target margin — margin ' + pctStr(r.margin, 1) + ' is under your ' + trimNum(r.targetMarginPct) + '% target. ' + detail;
+    } else if (r.verdict === 'Dump fee alert') {
+      v.className = 'verdict warn';
+      v.textContent = 'Dump fee alert — the estimated dump fee is ' + (r.quote > 0 ? pctStr(r.dumpFeePct, 1) : '—') + ' of your quote, over the ' + trimNum(r.dumpAlertPct) + '% alert line (a ' + usd2(r.dumpAlertPct / 100 * r.quote) + ' fee on this quote). Quote heavy loads higher, sort the load or pick a cheaper facility. ' + detail;
+    } else {
+      v.className = 'verdict ok';
+      v.textContent = 'At or above target — ' + detail;
+    }
+    if (r.lowTruckHour) {
+      v.textContent += ' Low $/truck-hr: ' + usd2(r.profitPerTruckHour) + ' is under your ' + usd2(r.minPerTruckHour) + ' minimum.';
+    }
+  }
+
+  ['load','heavy','facility','truckHours','crew','miles','tons','recovery','quote','crewRate','mileageRate','targetMarginPct','cardPct','depositPct','taxPct','minPerTruckHour','dumpAlertPct'].forEach(function(id){
+    $(id).addEventListener('input', render);
+    $(id).addEventListener('change', render);
+  });
+  render();
+})();
+</script>
+</body>
+</html>
