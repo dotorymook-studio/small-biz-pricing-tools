@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Electrical Contractor Bid &amp; Wire Cost Calculator (Free)</title>
+<meta name="description" content="Free electrical bid and wire cost calculator: electrician and helper hours, wire per ft, devices, panel, permit, drive and overhead give break-even, suggested bid and profit per crew hour.">
+<link rel="canonical" href="https://dotorymook-studio.github.io/small-biz-pricing-tools/electrical-bid-calculator.html">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#1B3A5C">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Small Biz Pricing Tools">
+<meta property="og:title" content="Electrical Contractor Bid &amp; Wire Cost Calculator (Free)">
+<meta property="og:description" content="Turn electrician and helper hours, wire per foot, devices, panel, permit, drive miles and overhead into direct cost, break-even bid, a suggested bid rounded to $25, profit and profit per crew hour.">
+<meta property="og:url" content="https://dotorymook-studio.github.io/small-biz-pricing-tools/electrical-bid-calculator.html">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://dotorymook-studio.github.io/small-biz-pricing-tools/og_image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Electrical Contractor Bid &amp; Wire Cost Calculator (Free)">
+<meta name="twitter:description" content="Price an EV charger install, panel upgrade or rewire from electrician hours, wire per foot, devices, panel, permit, drive and overhead — break-even bid, suggested bid and profit per crew hour. Free, no sign-up.">
+<meta name="twitter:image" content="https://dotorymook-studio.github.io/small-biz-pricing-tools/og_image.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231B3A5C'/%3E%3Ctext x='32' y='45' font-size='38' font-family='Arial,sans-serif' font-weight='700' text-anchor='middle' fill='%23fff'%3E%24%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareApplication", "@id": "https://dotorymook-studio.github.io/small-biz-pricing-tools/electrical-bid-calculator.html#app", "name": "Electrical Contractor Bid & Wire Cost Calculator", "url": "https://dotorymook-studio.github.io/small-biz-pricing-tools/electrical-bid-calculator.html", "description": "Free electrical contractor bid calculator for electricians. Enter electrician and helper hours and rates, wire feet × cost per foot, devices and boxes, panel / equipment, permit and inspection, drive miles, overhead and target margin to get direct job cost, overhead, break-even bid, a suggested bid rounded to $25, profit and profit per crew hour.", "applicationCategory": "BusinessApplication", "applicationSubCategory": "Bid Calculator", "operatingSystem": "Web browser (desktop and mobile)", "browserRequirements": "Requires JavaScript", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "featureList": ["Electrician and helper hours × hourly cost", "Wire feet × cost per foot", "Devices and boxes, panel / equipment, permit and inspection", "Round-trip drive cost at your mileage rate", "Overhead % of job cost and target net margin", "Break-even bid, suggested bid rounded to $25, profit and profit per crew hour"], "inLanguage": "en-US", "publisher": {"@type": "Organization", "name": "LedgerKitDesign", "url": "https://ledgerkitdesign.gumroad.com"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I price an electrical job or bid?", "acceptedAnswer": {"@type": "Answer", "text": "Start with what the job costs you: electrician hours × electrician cost per hour, helper hours × helper rate, wire feet × cost per foot, devices and boxes, panel / equipment, permit and inspection, and the round-trip drive cost. Add overhead as a percentage of the direct job cost to get the break-even bid, then divide by 1 minus your target margin % and round to the nearest $25. On the default EV charger install — 4.5 electrician hours at $54/h ($243.00), 45 ft of wire at $2.10/ft ($94.50), $85 of devices, a $450 charger and $125 permit ($660.00) and 22 miles each way at $0.75/mi ($33.00) — the direct job cost is $1,030.50, overhead at 12% is $123.66, the break-even bid is $1,154.16 and the suggested bid at a 30% target margin is $1,650."}}, {"@type": "Question", "name": "What is the difference between the break-even bid and the suggested bid?", "acceptedAnswer": {"@type": "Answer", "text": "The break-even bid is the direct job cost plus overhead — the point where profit is $0. The suggested bid divides the break-even bid by 1 minus your target margin % and rounds to the nearest $25, so the bid carries the profit you want to keep. On the default EV charger install the break-even bid is $1,154.16 and the suggested bid at a 30% target margin is $1,650 ($1,154.16 ÷ 0.70 = $1,648.80, rounded to $1,650)."}}, {"@type": "Question", "name": "Why is wire costed per foot instead of as a lump sum?", "acceptedAnswer": {"@type": "Answer", "text": "Wire is one of the biggest cost swings on an electrical job: 45 ft of 6/3 copper on the EV charger job is $94.50 at $2.10 per foot, and a 1,400 ft whole-house rewire at $1.75 per foot is $2,450.00. Costing it per foot ties the bid directly to what your supplier invoices and what the run actually needs. Enter your own wire price per foot — and if a run uses a mix of sizes, enter the blended cost per foot."}}, {"@type": "Question", "name": "How is profit per crew hour worked out?", "acceptedAnswer": {"@type": "Answer", "text": "Divide the profit on your bid by your crew hours — electrician hours plus helper hours. On the default EV charger install, 4.5 electrician hours and no helper hours make 4.50 crew hours, and the $295.84 profit on a $1,450 bid is $65.74 per crew hour. A bid that looks healthy can still pay little per crew hour once wire, devices, panel and overhead are counted, so check profit per crew hour before you send the next bid."}}, {"@type": "Question", "name": "What does the bid per electrician hour tell me?", "acceptedAnswer": {"@type": "Answer", "text": "It is your contract price divided by the electrician hours on the job — on the default EV charger install $1,450 ÷ 4.5 h = $322 per electrician hour. It lets you compare bids of different sizes at a glance. Compare it with your profit per crew hour: a bid priced per hour too low for your market shows up here before the job is signed."}}, {"@type": "Question", "name": "What overhead and target margin should an electrical contractor use?", "acceptedAnswer": {"@type": "Answer", "text": "The calculator starts with 12% overhead of job cost and a 30% target net margin, the same SETUP values as the Electrical Contractor Finance & Bid OS. Overhead covers everything that is not tied to one job — insurance, shop rent, truck payment and fuel, tools, software, marketing, phone and licensing. Enter the percentages that match your own last year of expenses rather than copying the defaults."}}, {"@type": "Question", "name": "Is this electrical bid calculator free, and is my data private?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, it is free and there is no sign-up. Everything runs in your browser; nothing you type is sent anywhere or stored on a server."}}]}]}
+</script>
+</head>
+<body>
+<header class="site">
+  <div class="hwrap">
+    <a class="brand" href="./">Small Biz Pricing Tools</a>
+    <span class="byline">by LedgerKitDesign</span>
+    <nav aria-label="Calculators">
+      <a href="./">All calculators</a>
+      <a href="cleaning-pricing-calculator.html">Cleaning</a>
+      <a href="pet-grooming-pricing-calculator.html">Pet grooming</a>
+      <a href="mobile-beauty-pricing-calculator.html">Mobile beauty</a>
+      <a href="handyman-estimate-calculator.html">Handyman</a>
+      <a href="airbnb-profit-calculator.html">Airbnb</a>
+      <a href="lawn-care-pricing-calculator.html">Lawn care</a>
+      <a href="mobile-detailing-pricing-calculator.html">Detailing</a>
+      <a href="painting-estimate-calculator.html">Painting</a>
+      <a href="wedding-planner-pricing-calculator.html">Wedding</a>
+      <a href="photographer-pricing-calculator.html">Photography</a>
+      <a href="bakery-pricing-calculator.html">Bakery</a>
+      <a href="fitness-coach-pricing-calculator.html">Fitness</a>
+      <a href="quarterly-tax-calculator.html">Quarterly tax</a>
+      <a href="invoice-estimate-generator.html">Invoice</a>
+      <a href="hvac-pricing-calculator.html">HVAC</a>
+      <a href="roofing-bid-calculator.html">Roofing</a>
+      <a href="plumbing-pricing-calculator.html">Plumbing</a>
+      <a href="electrical-bid-calculator.html">Electrical</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <p class="crumb"><a href="./">← All free calculators</a></p>
+  <div class="kicker">Electrical contractor &amp; electrician · Free calculator</div>
+  <h1>Electrical Contractor Bid &amp; Wire Cost Calculator</h1>
+  <p class="lead">Bid an EV charger install, panel upgrade, rewire or service call from what it really costs — electrician and helper hours, wire by the foot, devices and boxes, the panel or equipment, permit and inspection, and the round-trip drive. See direct job cost, overhead, break-even bid, a suggested bid at your target margin rounded to $25, profit and profit per crew hour. No sign-up; everything runs in your browser.</p>
+
+  <div class="calc-grid">
+    <section class="card" aria-labelledby="inputs-h">
+      <h2 id="inputs-h">This electrical job</h2>
+      <fieldset>
+        <legend>Job &amp; labour</legend>
+        <div class="grid2">
+          <div class="field">
+            <label for="jobType">Job type</label>
+            <select id="jobType">
+              <option>Troubleshooting</option>
+              <option>Outlet / circuit add</option>
+              <option>Lighting install</option>
+              <option>Ceiling fan / fixture</option>
+              <option>Panel upgrade</option>
+              <option>Service upgrade</option>
+              <option selected>EV charger install</option>
+              <option>Whole-house rewire</option>
+              <option>Generator hookup</option>
+              <option>Commercial fit-out</option>
+              <option>Inspection</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="electricianHours">Electrician hours</label>
+            <input id="electricianHours" type="number" inputmode="decimal" value="4.5" min="0" step="0.25">
+            <div class="hint">Hands-on hours for this job.</div>
+          </div>
+          <div class="field">
+            <label for="electricianRate">Electrician cost per hour ($ / hour)</label>
+            <input id="electricianRate" type="number" inputmode="decimal" value="54" min="0" step="1">
+            <div class="hint">What an electrician hour really costs you: wages + taxes + truck + insurance.</div>
+          </div>
+          <div class="field">
+            <label for="helperHours">Helper hours</label>
+            <input id="helperHours" type="number" inputmode="decimal" value="0" min="0" step="0.25">
+          </div>
+          <div class="field">
+            <label for="helperRate">Helper / apprentice cost per hour ($ / hour)</label>
+            <input id="helperRate" type="number" inputmode="decimal" value="32" min="0" step="1">
+            <div class="hint">What you pay an apprentice or helper on two-person jobs.</div>
+          </div>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Wire, devices &amp; equipment</legend>
+        <div class="grid2">
+          <div class="field">
+            <label for="wireFt">Wire (ft)</label>
+            <input id="wireFt" type="number" inputmode="decimal" value="45" min="0" step="1">
+            <div class="hint">Total wire run for this job, in feet.</div>
+          </div>
+          <div class="field">
+            <label for="wireCostPerFt">Wire cost per ft ($)</label>
+            <input id="wireCostPerFt" type="number" inputmode="decimal" value="2.10" min="0" step="0.01">
+            <div class="hint">Your cost per foot — 45 ft of 6/3 copper is $94.50 at $2.10/ft.</div>
+          </div>
+          <div class="field">
+            <label for="devicesBoxes">Devices &amp; boxes ($)</label>
+            <input id="devicesBoxes" type="number" inputmode="decimal" value="85" min="0" step="5">
+            <div class="hint">Receptacles, switches, boxes, breakers and plates — your cost.</div>
+          </div>
+          <div class="field">
+            <label for="panelEquipment">Panel / equipment cost ($)</label>
+            <input id="panelEquipment" type="number" inputmode="decimal" value="450" min="0" step="10">
+            <div class="hint">Charger, EVSE, panel, meter base, generator or fixture.</div>
+          </div>
+          <div class="field">
+            <label for="permitInspection">Permit &amp; inspection ($)</label>
+            <input id="permitInspection" type="number" inputmode="decimal" value="125" min="0" step="5">
+            <div class="hint">Building permit, inspection and utility fees.</div>
+          </div>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Travel</legend>
+        <div class="grid2">
+          <div class="field">
+            <label for="miles">Drive miles (one way)</label>
+            <input id="miles" type="number" inputmode="decimal" value="22" min="0" step="1">
+            <div class="hint">Round trip is costed at the mileage rate you enter.</div>
+          </div>
+          <div class="field">
+            <label for="mileageRate">Mileage rate ($ / mile)</label>
+            <input id="mileageRate" type="number" inputmode="decimal" value="0.75" min="0" step="0.01">
+            <div class="hint">$0.75 matches the Electrical Finance OS SETUP tab. The 2026 IRS business rate is 76¢/mile (Jul 1–Dec 31, 2026).</div>
+          </div>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Overhead &amp; margin</legend>
+        <div class="grid2">
+          <div class="field">
+            <label for="overheadPct">Overhead (% of job cost)</label>
+            <input id="overheadPct" type="number" inputmode="decimal" value="12" min="0" max="90" step="1">
+            <div class="hint">Office, insurance, truck, tools — spread across job cost.</div>
+          </div>
+          <div class="field">
+            <label for="marginPct">Target net margin (%)</label>
+            <input id="marginPct" type="number" inputmode="decimal" value="30" min="0" max="90" step="1">
+            <div class="hint">Profit you want to keep as a share of the bid, after overhead.</div>
+          </div>
+        </div>
+      </fieldset>
+    </section>
+
+    <section class="card result" aria-labelledby="result-h">
+      <div class="result-head">
+        <div>
+          <div class="kicker" id="result-h">Suggested bid — nearest $25</div>
+          <div class="big" id="suggested" aria-live="polite">$1,650</div>
+          <p class="sub" id="suggestedNote">Covers $1,030.50 direct job cost at 12% overhead and a 30% target margin.</p>
+        </div>
+        <span class="pill" id="bidPill">$322 / h</span>
+      </div>
+      <table class="breakdown">
+        <caption>Bid cost breakdown</caption>
+        <tbody>
+          <tr><td>Electrician labour <span class="det" id="dElectrician">4.5 h × $54.00/h</span></td><td id="rElectrician">$243.00</td></tr>
+          <tr><td>Helper <span class="det" id="dHelper">0 h × $32.00/h</span></td><td id="rHelper">$0.00</td></tr>
+          <tr><td>Wire cost <span class="det" id="dWire">45 ft × $2.10/ft</span></td><td id="rWire">$94.50</td></tr>
+          <tr><td>Devices, panel &amp; permit <span class="det" id="dDevices">$85.00 + $450.00 + $125.00</span></td><td id="rDevices">$660.00</td></tr>
+          <tr><td>Drive cost <span class="det" id="dDrive">22 mi one way × 2 × $0.75/mi</span></td><td id="rDrive">$33.00</td></tr>
+          <tr class="sum"><td>Direct job cost</td><td id="rDirect">$1,030.50</td></tr>
+          <tr><td>Overhead <span class="det" id="dOverhead">12% of job cost</span></td><td id="rOverhead">$123.66</td></tr>
+          <tr class="floor"><td>Break-even bid — $0 profit</td><td id="rBreakEven">$1,154.16</td></tr>
+          <tr class="minor"><td>Suggested bid per electrician hour</td><td id="rSugPerHour">$366.67</td></tr>
+          <tr class="minor"><td>Crew hours (electrician + helper)</td><td id="rCrewHours">4.50 h</td></tr>
+        </tbody>
+      </table>
+      <p class="note" id="suggestedFormulaNote">Suggested bid = break-even bid ÷ (1 − target margin %), rounded to the nearest $25.</p>
+      <div class="check">
+        <label for="bid">Check a bid you have in mind ($)</label>
+        <div class="inline">
+          <input id="bid" type="number" inputmode="decimal" value="1450" min="0" step="25" aria-describedby="verdict">
+          <button type="button" class="ghost" id="useSuggested">Use suggested</button>
+        </div>
+        <div class="verdict warn" id="verdict" aria-live="polite">Above break-even, but under your 30.0% target — at $1,450 you keep $295.84 (20.4% margin, $65.74 per crew hour).</div>
+        <table class="breakdown">
+          <caption>At your bid</caption>
+          <tbody>
+            <tr><td>Bid per electrician hour <span class="det" id="dBidPerHour">$1,450 ÷ 4.5 h</span></td><td id="rBidPerHour">$322</td></tr>
+            <tr><td>Crew hours <span class="det" id="dCrewHours">4.5 h electrician + 0 h helper</span></td><td id="rCrewHoursAt">4.50 h</td></tr>
+            <tr><td>Profit on your bid</td><td id="rProfit" class="pos">$295.84</td></tr>
+            <tr><td>Profit margin</td><td id="rMargin">20.4%</td></tr>
+            <tr><td>Profit per crew hour</td><td id="rProfitCrewHour">$65.74/h</td></tr>
+            <tr><td>Gap vs suggested bid</td><td id="rGap">−$200.00</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+
+  <aside class="cta" aria-labelledby="cta-h">
+    <div class="kicker">Full spreadsheet · Google Sheets &amp; Excel</div>
+    <h2 id="cta-h">Want the full 10-tab Google Sheets &amp; Excel OS (Client Tracker, Invoices &amp; Annual Tax Summary)?</h2>
+    <p>This calculator bids one job. The <b>Electrical Contractor Finance &amp; Bid OS</b> keeps every client, bid, job, change order, expense, invoice and month in one file — with the same wire-per-foot, panel, overhead and target-margin logic built in.</p>
+    <ul class="ticks">
+      <li>10 linked tabs: Clients, Quote, Jobs (with change orders), Expenses, Invoices, Dashboard, Annual, Tax</li>
+      <li>Works in Google Sheets and Microsoft Excel — no macros, no subscription</li>
+      <li>Instant download: .xlsx + plain-English PDF guide, with example rows filled in</li>
+    </ul>
+    <div class="btnrow">
+      <a class="btn primary" id="cta-gumroad" href="https://ledgerkitdesign.gumroad.com/l/electrical-contractor-finance-os/LAUNCH30" target="_blank" rel="noopener">Get it on Gumroad — $12.60</a>
+    </div>
+    <p class="fine"><s>$18</s> <b>$12.60</b> with 30% off code <code>LAUNCH30</code> on Gumroad · Instant digital download.</p>
+  </aside>
+
+  <p class="upsell" id="upsell-bundle"><b>Want the whole library?</b> Get all 12 profession editions in the <a href="https://ledgerkitdesign.gumroad.com/l/complete-small-business-finance-bundle/LAUNCH30" target="_blank" rel="noopener">Complete Small Business Mega Bundle (12 spreadsheets)</a> — <s>$79</s> <b>$55.30</b> with code <code>LAUNCH30</code> (save 63% vs $216 separately).</p>
+
+  <section class="section" aria-labelledby="how-h">
+    <h2 id="how-h">How the electrical bid calculator works</h2>
+    <div class="explain">
+      <div><b>1 · Cost the job</b><span>Electrician hours × electrician cost per hour, helper hours × helper rate, wire feet × cost per foot, devices &amp; boxes, panel / equipment, permit &amp; inspection, and the round-trip drive at your mileage rate.</span></div>
+      <div><b>2 · Find the break-even bid</b><span>Overhead is a percentage of the direct job cost. Break-even bid = direct job cost + overhead — the bid where profit is $0.</span></div>
+      <div><b>3 · Set the bid</b><span>Suggested bid = break-even bid ÷ (1 − target margin %), rounded to the nearest $25. Check any bid to see profit, margin, bid per electrician hour and profit per crew hour.</span></div>
+    </div>
+    <pre class="formula">Electrician labour  = electrician hours × electrician cost per hour
+Helper cost         = helper hours × helper rate
+Wire cost           = wire feet × wire cost per foot
+Devices, panel &amp; permit = devices &amp; boxes + panel / equipment + permit &amp; inspection
+Drive cost          = 2 × one-way miles × mileage rate
+Direct job cost     = electrician labour + helper + wire + devices, panel &amp; permit + drive cost
+Overhead            = direct job cost × overhead %
+Break-even bid      = direct job cost + overhead
+Suggested bid       = break-even bid ÷ (1 − target margin %), rounded to the nearest $25
+Bid per electrician hour = bid ÷ electrician hours
+Crew hours          = electrician hours + helper hours
+Profit on your bid  = bid − break-even bid
+Profit margin       = profit ÷ bid
+Profit per crew hour = profit ÷ crew hours</pre>
+    <p class="note">Estimates only. Wire and equipment prices, labour costs, permit fees and local electrical code vary — use your own numbers. The mileage rate is editable: $0.75 matches the Electrical Contractor Finance &amp; Bid OS SETUP tab, and the 2026 IRS business rate is 76¢/mile from July 1 to December 31, 2026 (72.5¢/mile January 1 to June 30, 2026).</p>
+  </section>
+
+  <section class="section" aria-labelledby="faq-h">
+    <h2 id="faq-h">Electrical bid pricing FAQ</h2>
+    <details>
+      <summary>How do I price an electrical job or bid?</summary>
+      <p>Start with what the job costs you: electrician hours × electrician cost per hour, helper hours × helper rate, wire feet × cost per foot, devices and boxes, panel / equipment, permit and inspection, and the round-trip drive cost. Add overhead as a percentage of the direct job cost to get the break-even bid, then divide by 1 minus your target margin % and round to the nearest $25. On the default EV charger install — 4.5 electrician hours at $54/h ($243.00), 45 ft of wire at $2.10/ft ($94.50), $85 of devices, a $450 charger and $125 permit ($660.00) and 22 miles each way at $0.75/mi ($33.00) — the direct job cost is $1,030.50, overhead at 12% is $123.66, the break-even bid is $1,154.16 and the suggested bid at a 30% target margin is $1,650.</p>
+    </details>
+    <details>
+      <summary>What is the difference between the break-even bid and the suggested bid?</summary>
+      <p>The break-even bid is the direct job cost plus overhead — the point where profit is $0. The suggested bid divides the break-even bid by 1 minus your target margin % and rounds to the nearest $25, so the bid carries the profit you want to keep. On the default EV charger install the break-even bid is $1,154.16 and the suggested bid at a 30% target margin is $1,650 ($1,154.16 ÷ 0.70 = $1,648.80, rounded to $1,650).</p>
+    </details>
+    <details>
+      <summary>Why is wire costed per foot instead of as a lump sum?</summary>
+      <p>Wire is one of the biggest cost swings on an electrical job: 45 ft of 6/3 copper on the EV charger job is $94.50 at $2.10 per foot, and a 1,400 ft whole-house rewire at $1.75 per foot is $2,450.00. Costing it per foot ties the bid directly to what your supplier invoices and what the run actually needs. Enter your own wire price per foot — and if a run uses a mix of sizes, enter the blended cost per foot.</p>
+    </details>
+    <details>
+      <summary>How is profit per crew hour worked out?</summary>
+      <p>Divide the profit on your bid by your crew hours — electrician hours plus helper hours. On the default EV charger install, 4.5 electrician hours and no helper hours make 4.50 crew hours, and the $295.84 profit on a $1,450 bid is $65.74 per crew hour. A bid that looks healthy can still pay little per crew hour once wire, devices, panel and overhead are counted, so check profit per crew hour before you send the next bid.</p>
+    </details>
+    <details>
+      <summary>What does the bid per electrician hour tell me?</summary>
+      <p>It is your contract price divided by the electrician hours on the job — on the default EV charger install $1,450 ÷ 4.5 h = $322 per electrician hour. It lets you compare bids of different sizes at a glance. Compare it with your profit per crew hour: a bid priced per hour too low for your market shows up here before the job is signed.</p>
+    </details>
+    <details>
+      <summary>What overhead and target margin should an electrical contractor use?</summary>
+      <p>The calculator starts with 12% overhead of job cost and a 30% target net margin, the same SETUP values as the Electrical Contractor Finance & Bid OS. Overhead covers everything that is not tied to one job — insurance, shop rent, truck payment and fuel, tools, software, marketing, phone and licensing. Enter the percentages that match your own last year of expenses rather than copying the defaults.</p>
+    </details>
+    <details>
+      <summary>Is this electrical bid calculator free, and is my data private?</summary>
+      <p>Yes, it is free and there is no sign-up. Everything runs in your browser; nothing you type is sent anywhere or stored on a server.</p>
+    </details>
+  </section>
+
+  <section class="section" aria-labelledby="rel-h">
+    <h2 id="rel-h">More free calculators</h2>
+    <div class="related">
+      <a href="cleaning-pricing-calculator.html">Cleaning quote calculator</a>
+      <a href="pet-grooming-pricing-calculator.html">Pet grooming pricing calculator</a>
+      <a href="mobile-beauty-pricing-calculator.html">Mobile beauty pricing calculator</a>
+      <a href="handyman-estimate-calculator.html">Handyman estimate calculator</a>
+      <a href="airbnb-profit-calculator.html">Airbnb profit calculator</a>
+      <a href="lawn-care-pricing-calculator.html">Lawn care quote calculator</a>
+      <a href="mobile-detailing-pricing-calculator.html">Mobile detailing pricing calculator</a>
+      <a href="painting-estimate-calculator.html">Painting estimate calculator</a>
+      <a href="wedding-planner-pricing-calculator.html">Wedding planner fee calculator</a>
+      <a href="photographer-pricing-calculator.html">Photographer pricing calculator</a>
+      <a href="bakery-pricing-calculator.html">Bakery pricing calculator</a>
+      <a href="fitness-coach-pricing-calculator.html">Personal trainer pricing calculator</a>
+      <a href="quarterly-tax-calculator.html">Quarterly tax set-aside calculator</a>
+      <a href="invoice-estimate-generator.html">Invoice &amp; estimate generator</a>
+      <a href="hvac-pricing-calculator.html">HVAC job costing calculator</a>
+      <a href="roofing-bid-calculator.html">Roofing bid calculator</a>
+      <a href="plumbing-pricing-calculator.html">Plumbing job costing calculator</a>
+      <a href="./">All calculators</a>
+    </div>
+  </section>
+</main>
+<footer class="site">
+  <div class="fwrap">
+    <p><b>Small Biz Pricing Tools</b> by <a href="https://ledgerkitdesign.gumroad.com" target="_blank" rel="noopener">LedgerKitDesign</a> · Free calculators for planning only — estimates, not tax, legal or accounting advice.</p>
+    <p>© 2026 LedgerKitDesign.</p>
+  </div>
+</footer>
+<script>
+(function(){
+  var $ = function(id){ return document.getElementById(id); };
+  var usd = function(n){ return (n < 0 ? '−$' : '$') + Math.round(Math.abs(n)).toLocaleString('en-US'); };
+  var usd2 = function(n){ return (n < 0 ? '−$' : '$') + Math.abs(n).toLocaleString('en-US', {minimumFractionDigits:2, maximumFractionDigits:2}); };
+  var pctStr = function(x, d){ return (x * 100).toFixed(d === undefined ? 1 : d).replace('-', '−') + '%'; };
+  var signedUsd2 = function(n){ return (n >= 0 ? '+$' : '−$') + Math.abs(n).toLocaleString('en-US', {minimumFractionDigits:2, maximumFractionDigits:2}); };
+  var trimNum = function(n){ return (Math.round(n * 100) / 100).toLocaleString('en-US'); };
+
+  /* ==CALC-START== */
+  var ELEC_JOB_TYPES = ['Troubleshooting', 'Outlet / circuit add', 'Lighting install', 'Ceiling fan / fixture', 'Panel upgrade', 'Service upgrade', 'EV charger install', 'Whole-house rewire', 'Generator hookup', 'Commercial fit-out', 'Inspection'];
+
+  function round2(n){ return Math.round((n + Number.EPSILON) * 100) / 100; }
+  function round25(n){ return Math.round(n / 25) * 25; }
+
+  function calcElectrical(p) {
+    p = p || {};
+    var jobType = ELEC_JOB_TYPES.indexOf(p.jobType) >= 0 ? p.jobType : 'EV charger install';
+    var electricianHours = Math.max(0, Number(p.electricianHours) || 0);
+    var electricianRate = Math.max(0, Number(p.electricianRate) || 0);
+    var helperHours = Math.max(0, Number(p.helperHours) || 0);
+    var helperRate = Math.max(0, Number(p.helperRate) || 0);
+    var wireFt = Math.max(0, Number(p.wireFt) || 0);
+    var wireCostPerFt = Math.max(0, Number(p.wireCostPerFt) || 0);
+    var devicesBoxes = Math.max(0, Number(p.devicesBoxes) || 0);
+    var panelEquipment = Math.max(0, Number(p.panelEquipment) || 0);
+    var permitInspection = Math.max(0, Number(p.permitInspection) || 0);
+    var miles = Math.max(0, Number(p.miles) || 0);
+    var mileageRate = Math.max(0, Number(p.mileageRate) || 0);
+    var bid = Math.max(0, Number(p.bid) || 0);
+    var ovh = Math.min(0.9, Math.max(0, (Number(p.overheadPct) || 0) / 100));
+    var margin = Math.min(0.9, Math.max(0, (Number(p.marginPct) || 0) / 100));
+
+    var electricianLabor = round2(electricianHours * electricianRate);
+    var helperCost = round2(helperHours * helperRate);
+    var wireCost = round2(wireFt * wireCostPerFt);
+    var devicesPanelPermit = round2(devicesBoxes + panelEquipment + permitInspection);
+    var driveCost = round2(2 * miles * mileageRate);
+    var directCost = round2(electricianLabor + helperCost + wireCost + devicesPanelPermit + driveCost);
+    var overhead = round2(directCost * ovh);
+    var breakEven = round2(directCost + overhead);
+    var denom = Math.max(0.05, 1 - margin);
+    var suggestedRaw = breakEven / denom;
+    var suggested = round25(suggestedRaw);
+    var bidPerHour = electricianHours > 0 ? Math.round(bid / electricianHours) : 0;
+    var suggestedPerHour = electricianHours > 0 ? suggested / electricianHours : 0;
+    var profit = round2(bid - breakEven);
+    var crewHours = round2(electricianHours + helperHours);
+    var profitPerCrewHour = crewHours > 0 ? round2(profit / crewHours) : 0;
+    var profitMargin = bid > 0 ? profit / bid : 0;
+    var gap = round2(bid - suggested);
+    var marginAtSuggested = suggested > 0 ? (suggested - breakEven) / suggested : 0;
+
+    return {
+      jobType: jobType,
+      electricianHours: electricianHours, electricianRate: electricianRate, electricianLabor: electricianLabor,
+      helperHours: helperHours, helperRate: helperRate, helperCost: helperCost,
+      wireFt: wireFt, wireCostPerFt: wireCostPerFt, wireCost: wireCost,
+      devicesBoxes: devicesBoxes, panelEquipment: panelEquipment, permitInspection: permitInspection,
+      devicesPanelPermit: devicesPanelPermit,
+      miles: miles, mileageRate: mileageRate, driveCost: driveCost,
+      directCost: directCost, overheadPct: ovh * 100, overhead: overhead,
+      breakEven: breakEven, marginPct: margin * 100,
+      suggestedRaw: suggestedRaw, suggested: suggested, suggestedPerHour: suggestedPerHour,
+      bid: bid, bidPerHour: bidPerHour, crewHours: crewHours,
+      profit: profit, profitPerCrewHour: profitPerCrewHour, profitMargin: profitMargin,
+      gap: gap, marginAtSuggested: marginAtSuggested,
+      belowBreakEven: bid > 0 && bid < breakEven - 1e-9,
+      belowTarget: bid > 0 && bid >= breakEven - 1e-9 && profitMargin < margin - 1e-9
+    };
+  }
+  /* ==CALC-END== */
+
+  function read() {
+    return {
+      jobType: $('jobType').value,
+      electricianHours: $('electricianHours').value, electricianRate: $('electricianRate').value,
+      helperHours: $('helperHours').value, helperRate: $('helperRate').value,
+      wireFt: $('wireFt').value, wireCostPerFt: $('wireCostPerFt').value,
+      devicesBoxes: $('devicesBoxes').value, panelEquipment: $('panelEquipment').value,
+      permitInspection: $('permitInspection').value,
+      miles: $('miles').value, mileageRate: $('mileageRate').value,
+      bid: $('bid').value, overheadPct: $('overheadPct').value, marginPct: $('marginPct').value
+    };
+  }
+
+  function render() {
+    var p = read();
+    var r = calcElectrical(p);
+
+    $('suggested').textContent = usd(r.suggested);
+    $('suggestedNote').textContent = 'Covers ' + usd2(r.directCost) + ' direct job cost at ' + pctStr(r.overheadPct / 100, 0) + ' overhead and a ' + pctStr(r.marginPct / 100, 0) + ' target margin.';
+    $('bidPill').textContent = r.electricianHours > 0 ? usd(r.bidPerHour) + ' / h' : '— / h';
+
+    $('dElectrician').textContent = trimNum(r.electricianHours) + ' h × ' + usd2(r.electricianRate) + '/h';
+    $('rElectrician').textContent = usd2(r.electricianLabor);
+    $('dHelper').textContent = trimNum(r.helperHours) + ' h × ' + usd2(r.helperRate) + '/h';
+    $('rHelper').textContent = usd2(r.helperCost);
+    $('dWire').textContent = trimNum(r.wireFt) + ' ft × ' + usd2(r.wireCostPerFt) + '/ft';
+    $('rWire').textContent = usd2(r.wireCost);
+    $('dDevices').textContent = usd2(r.devicesBoxes) + ' + ' + usd2(r.panelEquipment) + ' + ' + usd2(r.permitInspection);
+    $('rDevices').textContent = usd2(r.devicesPanelPermit);
+    $('dDrive').textContent = trimNum(r.miles) + ' mi one way × 2 × $' + r.mileageRate.toFixed(2) + '/mi';
+    $('rDrive').textContent = usd2(r.driveCost);
+    $('rDirect').textContent = usd2(r.directCost);
+    $('dOverhead').textContent = pctStr(r.overheadPct / 100, 0) + ' of job cost';
+    $('rOverhead').textContent = usd2(r.overhead);
+    $('rBreakEven').textContent = usd2(r.breakEven);
+    $('rSugPerHour').textContent = r.electricianHours > 0 ? usd2(r.suggestedPerHour) : '—';
+    $('rCrewHours').textContent = r.crewHours.toFixed(2) + ' h';
+    $('suggestedFormulaNote').textContent = 'Suggested bid = ' + usd2(r.breakEven) + ' break-even bid ÷ (1 − ' + pctStr(r.marginPct / 100, 0) + ' target margin) = ' + usd2(r.suggestedRaw) + ', rounded to the nearest $25 → ' + usd(r.suggested) + '.';
+
+    $('dBidPerHour').textContent = usd(r.bid) + ' ÷ ' + trimNum(r.electricianHours) + ' h';
+    $('rBidPerHour').textContent = r.electricianHours > 0 ? usd(r.bidPerHour) : '—';
+    $('dCrewHours').textContent = trimNum(r.electricianHours) + ' h electrician + ' + trimNum(r.helperHours) + ' h helper';
+    $('rCrewHoursAt').textContent = r.crewHours.toFixed(2) + ' h';
+    $('rProfit').textContent = usd2(r.profit);
+    $('rProfit').className = r.profit >= 0 ? 'pos' : 'neg';
+    $('rMargin').textContent = pctStr(r.profitMargin, 1);
+    $('rProfitCrewHour').textContent = r.crewHours > 0 ? usd2(r.profitPerCrewHour) + '/h' : '—';
+    $('rGap').textContent = signedUsd2(r.gap);
+
+    var v = $('verdict');
+    if (r.bid <= 0) {
+      v.className = 'verdict neutral';
+      v.textContent = 'Enter a bid to see profit, margin, bid per electrician hour and profit per crew hour.';
+    } else if (r.belowBreakEven) {
+      v.className = 'verdict bad';
+      v.textContent = 'Below your break-even bid of ' + usd2(r.breakEven) + ' — at ' + usd2(r.bid) + ' this job ' + (r.profit < 0 ? 'loses ' + usd2(Math.abs(r.profit)) : 'keeps only ' + usd2(r.profit)) + ' after overhead.';
+    } else if (r.belowTarget) {
+      v.className = 'verdict warn';
+      v.textContent = 'Above break-even, but under your ' + pctStr(r.marginPct / 100, 1) + ' target — at ' + usd2(r.bid) + ' you keep ' + usd2(r.profit) + ' (' + pctStr(r.profitMargin, 1) + ' margin, ' + usd2(r.profitPerCrewHour) + ' per crew hour).';
+    } else {
+      v.className = 'verdict ok';
+      v.textContent = 'Meets your ' + pctStr(r.marginPct / 100, 1) + ' target — at ' + usd2(r.bid) + ' you keep ' + usd2(r.profit) + ' (' + pctStr(r.profitMargin, 1) + ' margin, ' + usd2(r.profitPerCrewHour) + ' per crew hour).';
+    }
+  }
+
+  $('useSuggested').addEventListener('click', function(){
+    var p = read();
+    var r = calcElectrical(p);
+    $('bid').value = r.suggested;
+    render();
+  });
+  ['jobType','electricianHours','electricianRate','helperHours','helperRate','wireFt','wireCostPerFt','devicesBoxes','panelEquipment','permitInspection','miles','mileageRate','bid','overheadPct','marginPct'].forEach(function(id){
+    $(id).addEventListener('input', render);
+    $(id).addEventListener('change', render);
+  });
+  render();
+})();
+</script>
+</body>
+</html>
