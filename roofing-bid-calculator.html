@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Roofing Estimate &amp; Bid Calculator — Squares &amp; Pitch (Free)</title>
+<meta name="description" content="Free roofing estimate and bid calculator: footprint and pitch become squares, then material, labor, tear-off, dumpster and permits give break-even, a suggested bid and profit per square.">
+<link rel="canonical" href="https://dotorymook-studio.github.io/small-biz-pricing-tools/roofing-bid-calculator.html">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#1B3A5C">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Small Biz Pricing Tools">
+<meta property="og:title" content="Roofing Estimate &amp; Bid Calculator — Squares &amp; Pitch (Free)">
+<meta property="og:description" content="Turn footprint and pitch into squares, cost material, labor, tear-off, dumpster and permits, then see break-even, a suggested bid at your target margin after commission, and profit per square.">
+<meta property="og:url" content="https://dotorymook-studio.github.io/small-biz-pricing-tools/roofing-bid-calculator.html">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://dotorymook-studio.github.io/small-biz-pricing-tools/og_image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Roofing Estimate &amp; Bid Calculator — Squares &amp; Pitch (Free)">
+<meta name="twitter:description" content="Footprint + pitch → squares → direct cost → break-even → suggested bid after sales commission and target margin → profit per square. Free, no sign-up.">
+<meta name="twitter:image" content="https://dotorymook-studio.github.io/small-biz-pricing-tools/og_image.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231B3A5C'/%3E%3Ctext x='32' y='45' font-size='38' font-family='Arial,sans-serif' font-weight='700' text-anchor='middle' fill='%23fff'%3E%24%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareApplication", "@id": "https://dotorymook-studio.github.io/small-biz-pricing-tools/roofing-bid-calculator.html#app", "name": "Roofing Estimate & Bid Calculator (Squares & Pitch)", "url": "https://dotorymook-studio.github.io/small-biz-pricing-tools/roofing-bid-calculator.html", "description": "Free roofing estimate and bid calculator for roofing contractors. Turn footprint and pitch into squares, add material, labor, tear-off, dumpster, permits and drive cost, then get direct cost, overhead, break-even, a suggested bid at your target margin after sales commission, and profit per square.", "applicationCategory": "BusinessApplication", "applicationSubCategory": "Estimating Calculator", "operatingSystem": "Web browser (desktop and mobile)", "browserRequirements": "Requires JavaScript", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "featureList": ["Pitch factor and sloped area from footprint and pitch", "Squares to install (billed) and squares to order with waste", "Material, labor, tear-off layers, extras, dumpster, permits and drive cost", "Overhead, break-even and a suggested bid rounded to $50 after sales commission", "Bid per square, profit, margin, profit per square and profit per crew-hour"], "inLanguage": "en-US", "publisher": {"@type": "Organization", "name": "LedgerKitDesign", "url": "https://ledgerkitdesign.gumroad.com"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I estimate a roofing job from the footprint and pitch?", "acceptedAnswer": {"@type": "Answer", "text": "Multiply the footprint by the pitch factor — the square root of (rise × rise + 144) divided by 12 — to get the sloped roof area. Divide by 100 for roofing squares. A 2,400 sq ft footprint at 6/12 pitch has a pitch factor of 1.118, so 2,683 sq ft of roof, or 26.8 squares. Add 10% waste and round up: 30 squares to order. Materials, labor, tear-off, dumpster / permits and drive give the direct job cost of $9,847; overhead at 12% makes the break-even $11,029; with an 8% sales commission and a 30% target margin the suggested bid is $17,800, rounded to the nearest $50."}}, {"@type": "Question", "name": "What is a roofing square?", "acceptedAnswer": {"@type": "Answer", "text": "A roofing square is 100 square feet of roof surface. The calculator bills the squares you install (26.8 on the default job), then adds your waste percentage and rounds up to whole squares for ordering (30). Material is costed on the order squares; labor and tear-off are costed on the squares you install."}}, {"@type": "Question", "name": "What pitch factor should I use for each roof pitch?", "acceptedAnswer": {"@type": "Answer", "text": "The pitch factor is the square root of (rise × rise + 144) divided by 12. Common values: flat 0/12 = 1.000, 3/12 = 1.031, 4/12 = 1.054, 5/12 = 1.083, 6/12 = 1.118, 7/12 = 1.158, 8/12 = 1.202, 9/12 = 1.250, 10/12 = 1.302 and 12/12 = 1.414. Enter the rise per 12 from your pitch gauge and the calculator does the rest."}}, {"@type": "Question", "name": "Why add waste and round up to whole squares?", "acceptedAnswer": {"@type": "Answer", "text": "Hips, valleys, starter strips, ridge caps and angled cuts all use more shingle than the flat roof area suggests. Ten percent is a common starting point for a simple gable roof. Squares to order = squares to install × (1 + waste %), rounded up to a whole square: 26.8 squares × 1.10 = 29.48, so 30 squares to order."}}, {"@type": "Question", "name": "How does sales commission change the suggested bid?", "acceptedAnswer": {"@type": "Answer", "text": "Commission is paid on the contract price, not out of your margin, so the suggested bid divides the break-even by 1 minus commission % minus target margin %. With an 8% commission and a 30% target margin the break-even of $11,029 is divided by 0.62, giving $17,789 and a suggested bid of $17,800. When you check your own bid, the calculator takes the commission off first: on a $14,500 bid the 8% commission is $1,160 and the profit is $2,311."}}, {"@type": "Question", "name": "What is a good profit margin for a roofing job?", "acceptedAnswer": {"@type": "Answer", "text": "Many roofing contractors start with a 30% target margin after commission and overhead. The calculator shows profit per square so you can compare jobs: the $14,500 bid on the default roof makes $2,311, or $86.23 per square (100 sq ft) and $72.22 per crew-hour. If profit per square is under what you need on a replacement, re-check the bid before you sign the next one at an old price."}}, {"@type": "Question", "name": "Is this roofing calculator free, and is my data private?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, it is free and there is no sign-up. Everything runs in your browser; nothing you type is sent anywhere or stored on a server."}}]}]}
+</script>
+</head>
+<body>
+<header class="site">
+  <div class="hwrap">
+    <a class="brand" href="./">Small Biz Pricing Tools</a>
+    <span class="byline">by LedgerKitDesign</span>
+    <nav aria-label="Calculators">
+      <a href="./">All calculators</a>
+      <a href="cleaning-pricing-calculator.html">Cleaning</a>
+      <a href="pet-grooming-pricing-calculator.html">Pet grooming</a>
+      <a href="mobile-beauty-pricing-calculator.html">Mobile beauty</a>
+      <a href="handyman-estimate-calculator.html">Handyman</a>
+      <a href="airbnb-profit-calculator.html">Airbnb</a>
+      <a href="lawn-care-pricing-calculator.html">Lawn care</a>
+      <a href="mobile-detailing-pricing-calculator.html">Detailing</a>
+      <a href="painting-estimate-calculator.html">Painting</a>
+      <a href="wedding-planner-pricing-calculator.html">Wedding</a>
+      <a href="photographer-pricing-calculator.html">Photography</a>
+      <a href="bakery-pricing-calculator.html">Bakery</a>
+      <a href="fitness-coach-pricing-calculator.html">Fitness</a>
+      <a href="quarterly-tax-calculator.html">Quarterly tax</a>
+      <a href="invoice-estimate-generator.html">Invoice</a>
+      <a href="hvac-pricing-calculator.html">HVAC</a>
+      <a href="roofing-bid-calculator.html">Roofing</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <p class="crumb"><a href="./">← All free calculators</a></p>
+  <div class="kicker">Roofing contractor &amp; sales rep · Free calculator</div>
+  <h1>Roofing Estimate &amp; Bid Calculator (Squares &amp; Pitch)</h1>
+  <p class="lead">Turn a roof's footprint and pitch into squares, cost material, labor, tear-off layers, dumpster, permits and the drive, then see direct job cost, overhead, break-even, a suggested bid at your target margin after sales commission, and what your own bid really makes per square. No sign-up; everything runs in your browser.</p>
+
+  <div class="calc-grid">
+    <section class="card" aria-labelledby="inputs-h">
+      <h2 id="inputs-h">This roof</h2>
+      <fieldset>
+        <legend>Takeoff</legend>
+        <div class="grid2">
+          <div class="field">
+            <label for="roofType">Roof type</label>
+            <select id="roofType">
+              <option selected>Roof replacement</option>
+              <option>Roof repair</option>
+              <option>Storm / insurance claim</option>
+              <option>Inspection</option>
+              <option>Gutter &amp; soffit</option>
+              <option>Flat roof</option>
+              <option>Metal roof</option>
+              <option>Skylight / vent</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="footprint">Footprint area (sq ft)</label>
+            <input id="footprint" type="number" inputmode="decimal" value="2400" min="0" step="100">
+            <div class="hint">The building's flat footprint — length × width.</div>
+          </div>
+          <div class="field">
+            <label for="pitch">Roof pitch — rise per 12 (6 = 6/12)</label>
+            <input id="pitch" type="number" inputmode="decimal" value="6" min="0" max="24" step="0.5">
+            <div class="hint">Pitch factor = √(rise² + 144) ÷ 12. 6/12 gives 1.118.</div>
+          </div>
+          <div class="field">
+            <label for="wastePct">Waste % (hips, valleys, cuts)</label>
+            <input id="wastePct" type="number" inputmode="decimal" value="10" min="0" max="90" step="1">
+            <div class="hint">Squares to order = squares to install × (1 + waste), rounded up.</div>
+          </div>
+          <div class="field">
+            <label for="tearOffLayers">Tear-off layers</label>
+            <input id="tearOffLayers" type="number" inputmode="decimal" value="1" min="0" max="10" step="1">
+            <div class="hint">Existing roof layers to strip — enter 0 for new construction.</div>
+          </div>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Material &amp; labor</legend>
+        <div class="grid2">
+          <div class="field">
+            <label for="materialPerSquare">Material cost per square ($)</label>
+            <input id="materialPerSquare" type="number" inputmode="decimal" value="135" min="0" step="5">
+            <div class="hint">Shingles, underlayment, ice guard — your cost per 100 sq ft.</div>
+          </div>
+          <div class="field">
+            <label for="laborPerSquare">Labor cost per square ($)</label>
+            <input id="laborPerSquare" type="number" inputmode="decimal" value="120" min="0" step="5">
+            <div class="hint">Crew pay per square on the squares you install.</div>
+          </div>
+          <div class="field">
+            <label for="tearOffPerSquare">Tear-off cost per square, per layer ($)</label>
+            <input id="tearOffPerSquare" type="number" inputmode="decimal" value="55" min="0" step="5">
+            <div class="hint">Stripping and disposal pay for each existing layer.</div>
+          </div>
+          <div class="field">
+            <label for="extras">Extra materials — ridge, vents, flashing ($)</label>
+            <input id="extras" type="number" inputmode="decimal" value="380" min="0" step="10">
+            <div class="hint">Ridge cap, vents, pipe boots, flashing and starter.</div>
+          </div>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Dumpster, permits &amp; drive</legend>
+        <div class="grid2">
+          <div class="field">
+            <label for="dumpsterPermits">Dumpster, permits &amp; fees ($)</label>
+            <input id="dumpsterPermits" type="number" inputmode="decimal" value="700" min="0" step="25">
+            <div class="hint">Dumpster rental, disposal fees, building permit and inspections.</div>
+          </div>
+          <div class="field">
+            <label for="miles">Drive miles (one way)</label>
+            <input id="miles" type="number" inputmode="decimal" value="18" min="0" step="1">
+            <div class="hint">Round trip is costed at the mileage rate you enter.</div>
+          </div>
+          <div class="field">
+            <label for="mileageRate">Mileage rate ($ / mile)</label>
+            <input id="mileageRate" type="number" inputmode="decimal" value="0.75" min="0" step="0.01">
+            <div class="hint">$0.75 matches the Roofing Finance OS SETUP tab. The 2026 IRS business rate is 76¢/mile (Jul 1–Dec 31, 2026).</div>
+          </div>
+          <div class="field">
+            <label for="crewHours">Crew hours on site</label>
+            <input id="crewHours" type="number" inputmode="decimal" value="32" min="0" step="1">
+            <div class="hint">Crew size × hours — used for profit per crew-hour.</div>
+          </div>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Overhead, commission &amp; margin</legend>
+        <div class="grid2">
+          <div class="field">
+            <label for="overheadPct">Overhead (% of job cost)</label>
+            <input id="overheadPct" type="number" inputmode="decimal" value="12" min="0" max="90" step="1">
+            <div class="hint">Office, insurance, trucks, equipment — spread across job cost.</div>
+          </div>
+          <div class="field">
+            <label for="commissionPct">Sales commission (% of contract)</label>
+            <input id="commissionPct" type="number" inputmode="decimal" value="8" min="0" max="90" step="1">
+            <div class="hint">Paid to a sales rep (or your own sales cost) on every contract.</div>
+          </div>
+          <div class="field">
+            <label for="marginPct">Target profit margin (%)</label>
+            <input id="marginPct" type="number" inputmode="decimal" value="30" min="0" max="90" step="1">
+            <div class="hint">Share of the contract price you keep after overhead and commission.</div>
+          </div>
+        </div>
+      </fieldset>
+    </section>
+
+    <section class="card result" aria-labelledby="result-h">
+      <div class="result-head">
+        <div>
+          <div class="kicker" id="result-h">Suggested bid — nearest $50</div>
+          <div class="big" id="suggested" aria-live="polite">$17,800</div>
+          <p class="sub" id="suggestedNote">Covers $9,847 direct job cost + $1,182 overhead at a 30% target margin after 8% sales commission.</p>
+        </div>
+        <span class="pill" id="bidPill">$541 / sq</span>
+      </div>
+      <table class="breakdown">
+        <caption>Takeoff &amp; job cost breakdown</caption>
+        <tbody>
+          <tr><td>Pitch factor <span class="det" id="dPitch">rise 6 per 12 → √(6² + 144) ÷ 12</span></td><td id="rPitch">1.118</td></tr>
+          <tr><td>Sloped area <span class="det" id="dSloped">2,400 sq ft footprint × 1.118</span></td><td id="rSloped">2,683 sq ft</td></tr>
+          <tr><td>Squares to install (billed)</td><td id="rSquares">26.8</td></tr>
+          <tr><td>Squares to order <span class="det" id="dOrder">26.8 sq × (1 + 10% waste), rounded up</span></td><td id="rOrder">30</td></tr>
+          <tr><td>Material cost <span class="det" id="dMaterial">30 sq × $135.00 + $380.00 extras</span></td><td id="rMaterial">$4,430</td></tr>
+          <tr><td>Labor cost <span class="det" id="dLabor">26.8 sq × $120.00</span></td><td id="rLabor">$3,216</td></tr>
+          <tr><td>Tear-off cost <span class="det" id="dTearOff">26.8 sq × 1 layer × $55.00</span></td><td id="rTearOff">$1,474</td></tr>
+          <tr><td>Dumpster, permits &amp; drive <span class="det" id="dDumpster">$700.00 dumpster &amp; permits + 18 mi × 2 × $0.75/mi</span></td><td id="rDumpsterDrive">$727</td></tr>
+          <tr class="sum"><td>Direct job cost</td><td id="rDirect">$9,847</td></tr>
+          <tr><td>Overhead <span class="det" id="dOverhead">12% of job cost</span></td><td id="rOverhead">$1,182</td></tr>
+          <tr class="floor"><td>Break-even bid — $0 profit before commission</td><td id="rBreakEven">$11,029</td></tr>
+          <tr class="minor"><td>Suggested bid per square</td><td id="rSugPerSquare">$664.18</td></tr>
+          <tr class="minor"><td>Sales commission at suggested bid</td><td id="rSugCommission">$1,424</td></tr>
+        </tbody>
+      </table>
+      <p class="note" id="suggestedFormulaNote">Suggested bid = break-even ÷ (1 − sales commission % − target margin %), rounded to the nearest $50.</p>
+      <div class="check">
+        <label for="bid">Check a bid you have in mind ($)</label>
+        <div class="inline">
+          <input id="bid" type="number" inputmode="decimal" value="14500" min="0" step="100" aria-describedby="verdict">
+          <button type="button" class="ghost" id="useSuggested">Use suggested</button>
+        </div>
+        <div class="verdict warn" id="verdict" aria-live="polite">Above break-even, but under your 30.0% target — at $14,500 you keep $2,311 (15.9% margin, $86.23 per square).</div>
+        <table class="breakdown">
+          <caption>At your bid</caption>
+          <tbody>
+            <tr><td>Bid per square <span class="det" id="dBidPerSquare">$14,500 ÷ 26.8 sq</span></td><td id="rBidPerSquare">$541</td></tr>
+            <tr><td>Sales commission <span class="det" id="dCommission">8% of contract</span></td><td id="rCommission">$1,160</td></tr>
+            <tr><td>Profit on your bid</td><td id="rProfit" class="pos">$2,311</td></tr>
+            <tr><td>Profit margin</td><td id="rMargin">15.9%</td></tr>
+            <tr><td>Profit per square (100 sq ft)</td><td id="rProfitPerSquare">$86.23</td></tr>
+            <tr><td>Profit per sq ft of roof</td><td id="rProfitPerSqft">$0.86</td></tr>
+            <tr><td>Profit per crew-hour <span class="det" id="dCrewHours">32 crew-hours on site</span></td><td id="rProfitCrewHour">$72.22/h</td></tr>
+            <tr><td>Gap vs suggested bid</td><td id="rGap">−$3,300</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+
+  <aside class="cta" aria-labelledby="cta-h">
+    <div class="kicker">Full spreadsheet · Google Sheets &amp; Excel</div>
+    <h2 id="cta-h">Want the full 10-tab Google Sheets &amp; Excel OS (Client Tracker, Invoices &amp; Annual Tax Summary)?</h2>
+    <p>This calculator bids one roof. The <b>Roofing Contractor Finance &amp; Bid OS</b> keeps every client, quote, job, insurance supplement, expense, invoice and month in one file — with the same footprint-to-squares takeoff, commission and target-margin logic built in.</p>
+    <ul class="ticks">
+      <li>10 linked tabs: Clients, Quote, Jobs (with insurance supplements), Expenses, Invoices, Dashboard, Annual, Mileage</li>
+      <li>Works in Google Sheets and Microsoft Excel — no macros, no subscription</li>
+      <li>Instant download: .xlsx + plain-English PDF guide, with example rows filled in</li>
+    </ul>
+    <div class="btnrow">
+      <a class="btn primary" id="cta-gumroad" href="https://ledgerkitdesign.gumroad.com/l/roofing-contractor-finance-os/LAUNCH30" target="_blank" rel="noopener">Get it on Gumroad — $12.60</a>
+    </div>
+    <p class="fine"><s>$18</s> <b>$12.60</b> with 30% off code <code>LAUNCH30</code> on Gumroad · Instant digital download.</p>
+  </aside>
+
+  <p class="upsell" id="upsell-bundle"><b>Want the whole library?</b> Get all 12 profession editions in the <a href="https://ledgerkitdesign.gumroad.com/l/complete-small-business-finance-bundle/LAUNCH30" target="_blank" rel="noopener">Complete Small Business Mega Bundle (12 spreadsheets)</a> — <s>$79</s> <b>$55.30</b> with code <code>LAUNCH30</code> (save 63% vs $216 separately).</p>
+
+  <section class="section" aria-labelledby="how-h">
+    <h2 id="how-h">How the roofing estimate &amp; bid calculator works</h2>
+    <div class="explain">
+      <div><b>1 · Footprint + pitch → squares</b><span>Pitch factor = √(rise² + 144) ÷ 12. Sloped area = footprint × pitch factor. Squares = sloped area ÷ 100; squares to order = squares × (1 + waste), rounded up.</span></div>
+      <div><b>2 · Build the job cost</b><span>Material on the order squares + extras, labor and tear-off on the squares you install, plus dumpster / permits and the round-trip drive. Overhead is added as a % of job cost.</span></div>
+      <div><b>3 · Set the bid</b><span>Suggested bid = break-even ÷ (1 − sales commission % − target margin %), rounded to the nearest $50. Check any bid to see profit, margin, profit per square and profit per crew-hour.</span></div>
+    </div>
+    <pre class="formula">Pitch factor        = √(rise² + 144) ÷ 12
+Sloped area         = round(footprint × pitch factor)
+Squares to install  = sloped area ÷ 100
+Squares to order    = round_up(squares to install × (1 + waste %))
+Material cost       = order squares × material per square + extras
+Labor cost          = squares to install × labor per square
+Tear-off cost       = squares to install × tear-off layers × tear-off per square
+Drive cost          = 2 × one-way miles × mileage rate
+Direct job cost     = material + labor + tear-off + dumpster &amp; permits + drive cost
+Overhead            = direct job cost × overhead %
+Break-even bid      = direct job cost + overhead
+Suggested bid       = break-even ÷ (1 − sales commission % − target margin %), rounded to the nearest $50
+Bid per square      = bid ÷ squares to install
+Sales commission    = bid × sales commission %
+Profit on your bid  = bid − break-even − sales commission
+Profit per square   = profit ÷ squares to install</pre>
+    <p class="note">Estimates only. Shingle prices, labor rates, pitch access and local permit rules vary — use your own numbers. The mileage rate is editable: $0.75 matches the Roofing Contractor Finance &amp; Bid OS SETUP tab, and the 2026 IRS business rate is 76¢/mile from July 1 to December 31, 2026 (72.5¢/mile January 1 to June 30, 2026).</p>
+  </section>
+
+  <section class="section" aria-labelledby="faq-h">
+    <h2 id="faq-h">Roofing estimate &amp; bid FAQ</h2>
+    <details>
+      <summary>How do I estimate a roofing job from the footprint and pitch?</summary>
+      <p>Multiply the footprint by the pitch factor — the square root of (rise × rise + 144) divided by 12 — to get the sloped roof area. Divide by 100 for roofing squares. A 2,400 sq ft footprint at 6/12 pitch has a pitch factor of 1.118, so 2,683 sq ft of roof, or 26.8 squares. Add 10% waste and round up: 30 squares to order. Materials, labor, tear-off, dumpster / permits and drive give the direct job cost of $9,847; overhead at 12% makes the break-even $11,029; with an 8% sales commission and a 30% target margin the suggested bid is $17,800, rounded to the nearest $50.</p>
+    </details>
+    <details>
+      <summary>What is a roofing square?</summary>
+      <p>A roofing square is 100 square feet of roof surface. The calculator bills the squares you install (26.8 on the default job), then adds your waste percentage and rounds up to whole squares for ordering (30). Material is costed on the order squares; labor and tear-off are costed on the squares you install.</p>
+    </details>
+    <details>
+      <summary>What pitch factor should I use for each roof pitch?</summary>
+      <p>The pitch factor is the square root of (rise × rise + 144) divided by 12. Common values: flat 0/12 = 1.000, 3/12 = 1.031, 4/12 = 1.054, 5/12 = 1.083, 6/12 = 1.118, 7/12 = 1.158, 8/12 = 1.202, 9/12 = 1.250, 10/12 = 1.302 and 12/12 = 1.414. Enter the rise per 12 from your pitch gauge and the calculator does the rest.</p>
+    </details>
+    <details>
+      <summary>Why add waste and round up to whole squares?</summary>
+      <p>Hips, valleys, starter strips, ridge caps and angled cuts all use more shingle than the flat roof area suggests. Ten percent is a common starting point for a simple gable roof. Squares to order = squares to install × (1 + waste %), rounded up to a whole square: 26.8 squares × 1.10 = 29.48, so 30 squares to order.</p>
+    </details>
+    <details>
+      <summary>How does sales commission change the suggested bid?</summary>
+      <p>Commission is paid on the contract price, not out of your margin, so the suggested bid divides the break-even by 1 minus commission % minus target margin %. With an 8% commission and a 30% target margin the break-even of $11,029 is divided by 0.62, giving $17,789 and a suggested bid of $17,800. When you check your own bid, the calculator takes the commission off first: on a $14,500 bid the 8% commission is $1,160 and the profit is $2,311.</p>
+    </details>
+    <details>
+      <summary>What is a good profit margin for a roofing job?</summary>
+      <p>Many roofing contractors start with a 30% target margin after commission and overhead. The calculator shows profit per square so you can compare jobs: the $14,500 bid on the default roof makes $2,311, or $86.23 per square (100 sq ft) and $72.22 per crew-hour. If profit per square is under what you need on a replacement, re-check the bid before you sign the next one at an old price.</p>
+    </details>
+    <details>
+      <summary>Is this roofing calculator free, and is my data private?</summary>
+      <p>Yes, it is free and there is no sign-up. Everything runs in your browser; nothing you type is sent anywhere or stored on a server.</p>
+    </details>
+  </section>
+
+  <section class="section" aria-labelledby="rel-h">
+    <h2 id="rel-h">More free calculators</h2>
+    <div class="related">
+      <a href="cleaning-pricing-calculator.html">Cleaning quote calculator</a>
+      <a href="pet-grooming-pricing-calculator.html">Pet grooming pricing calculator</a>
+      <a href="mobile-beauty-pricing-calculator.html">Mobile beauty pricing calculator</a>
+      <a href="handyman-estimate-calculator.html">Handyman estimate calculator</a>
+      <a href="airbnb-profit-calculator.html">Airbnb profit calculator</a>
+      <a href="lawn-care-pricing-calculator.html">Lawn care quote calculator</a>
+      <a href="mobile-detailing-pricing-calculator.html">Mobile detailing pricing calculator</a>
+      <a href="painting-estimate-calculator.html">Painting estimate calculator</a>
+      <a href="wedding-planner-pricing-calculator.html">Wedding planner fee calculator</a>
+      <a href="photographer-pricing-calculator.html">Photographer pricing calculator</a>
+      <a href="bakery-pricing-calculator.html">Bakery pricing calculator</a>
+      <a href="fitness-coach-pricing-calculator.html">Personal trainer pricing calculator</a>
+      <a href="quarterly-tax-calculator.html">Quarterly tax set-aside calculator</a>
+      <a href="invoice-estimate-generator.html">Invoice &amp; estimate generator</a>
+      <a href="hvac-pricing-calculator.html">HVAC job costing calculator</a>
+      <a href="./">All calculators</a>
+    </div>
+  </section>
+</main>
+<footer class="site">
+  <div class="fwrap">
+    <p><b>Small Biz Pricing Tools</b> by <a href="https://ledgerkitdesign.gumroad.com" target="_blank" rel="noopener">LedgerKitDesign</a> · Free calculators for planning only — estimates, not tax, legal or accounting advice.</p>
+    <p>© 2026 LedgerKitDesign.</p>
+  </div>
+</footer>
+<script>
+(function(){
+  var $ = function(id){ return document.getElementById(id); };
+  var usd = function(n){ return (n < 0 ? '−$' : '$') + Math.round(Math.abs(n)).toLocaleString('en-US'); };
+  var usd2 = function(n){ return (n < 0 ? '−$' : '$') + Math.abs(n).toLocaleString('en-US', {minimumFractionDigits:2, maximumFractionDigits:2}); };
+  var pctStr = function(x, d){ return (x * 100).toFixed(d === undefined ? 1 : d).replace('-', '−') + '%'; };
+  var signedUsd = function(n){ return (n >= 0 ? '+$' : '−$') + Math.abs(Math.round(n)).toLocaleString('en-US'); };
+  var trimNum = function(n){ return (Math.round(n * 100) / 100).toLocaleString('en-US'); };
+
+  /* ==CALC-START== */
+  var ROOF_TYPES = ['Roof replacement', 'Roof repair', 'Storm / insurance claim', 'Inspection', 'Gutter & soffit', 'Flat roof', 'Metal roof', 'Skylight / vent'];
+
+  function round2(n){ return Math.round((n + Number.EPSILON) * 100) / 100; }
+  function round4(n){ return Math.round((n + Number.EPSILON) * 10000) / 10000; }
+  function round1(n){ return Math.round((n + Number.EPSILON) * 10) / 10; }
+
+  function calcRoofing(p) {
+    p = p || {};
+    var roofType = ROOF_TYPES.indexOf(p.roofType) >= 0 ? p.roofType : 'Roof replacement';
+    var footprint = Math.max(0, Number(p.footprint) || 0);
+    var pitch = Math.max(0, Number(p.pitch) || 0);
+    var waste = Math.min(0.9, Math.max(0, (Number(p.wastePct) || 0) / 100));
+    var tearOffLayers = Math.min(10, Math.max(0, Number(p.tearOffLayers) || 0));
+    var materialPerSquare = Math.max(0, Number(p.materialPerSquare) || 0);
+    var laborPerSquare = Math.max(0, Number(p.laborPerSquare) || 0);
+    var tearOffPerSquare = Math.max(0, Number(p.tearOffPerSquare) || 0);
+    var extras = Math.max(0, Number(p.extras) || 0);
+    var dumpsterPermits = Math.max(0, Number(p.dumpsterPermits) || 0);
+    var miles = Math.max(0, Number(p.miles) || 0);
+    var mileageRate = Math.max(0, Number(p.mileageRate) || 0);
+    var crewHours = Math.max(0, Number(p.crewHours) || 0);
+    var ovh = Math.min(0.9, Math.max(0, (Number(p.overheadPct) || 0) / 100));
+    var commissionPct = Math.min(0.9, Math.max(0, (Number(p.commissionPct) || 0) / 100));
+    var margin = Math.min(0.9, Math.max(0, (Number(p.marginPct) || 0) / 100));
+    var bid = Math.max(0, Number(p.bid) || 0);
+
+    var pitchFactor = round4(Math.sqrt(pitch * pitch + 144) / 12);
+    var slopedArea = Math.round(footprint * pitchFactor);
+    var squares = round1(slopedArea / 100);
+    var orderSquares = squares > 0 ? Math.ceil(squares * (1 + waste) - 1e-9) : 0;
+    var materialCost = Math.round(orderSquares * materialPerSquare + extras);
+    var laborCost = Math.round(squares * laborPerSquare);
+    var tearOffCost = Math.round(squares * tearOffLayers * tearOffPerSquare);
+    var laborTearOff = laborCost + tearOffCost;
+    var driveCost = round2(2 * miles * mileageRate);
+    var dumpsterDrive = round2(dumpsterPermits + driveCost);
+    var directCost = Math.round(materialCost + laborTearOff + dumpsterDrive);
+    var overhead = Math.round(directCost * ovh);
+    var breakEven = directCost + overhead;
+    var denom = Math.max(0.05, 1 - commissionPct - margin);
+    var suggestedRaw = breakEven / denom;
+    var suggested = Math.round(suggestedRaw / 50) * 50;
+    var bidPerSquare = squares > 0 ? Math.round(bid / squares) : 0;
+    var suggestedPerSquare = squares > 0 ? suggested / squares : 0;
+    var commission = Math.round(bid * commissionPct);
+    var suggestedCommission = Math.round(suggested * commissionPct);
+    var profit = bid - breakEven - commission;
+    var profitMargin = bid > 0 ? profit / bid : 0;
+    var profitPerSquare = squares > 0 ? profit / squares : 0;
+    var profitPerSqft = slopedArea > 0 ? profit / slopedArea : 0;
+    var profitPerCrewHour = crewHours > 0 ? profit / crewHours : 0;
+    var gap = bid - suggested;
+
+    return {
+      roofType: roofType, footprint: footprint, pitch: pitch, pitchFactor: pitchFactor,
+      slopedArea: slopedArea, squares: squares, wastePct: waste * 100, orderSquares: orderSquares,
+      tearOffLayers: tearOffLayers, materialPerSquare: materialPerSquare, laborPerSquare: laborPerSquare,
+      tearOffPerSquare: tearOffPerSquare, extras: extras, materialCost: materialCost,
+      laborCost: laborCost, tearOffCost: tearOffCost, laborTearOff: laborTearOff,
+      dumpsterPermits: dumpsterPermits, miles: miles, mileageRate: mileageRate, driveCost: driveCost,
+      dumpsterDrive: dumpsterDrive, directCost: directCost, overheadPct: ovh * 100, overhead: overhead,
+      breakEven: breakEven, commissionPct: commissionPct * 100, marginPct: margin * 100,
+      suggestedRaw: suggestedRaw, suggested: suggested, suggestedPerSquare: suggestedPerSquare,
+      suggestedCommission: suggestedCommission, bid: bid, bidPerSquare: bidPerSquare,
+      commission: commission, profit: profit, profitMargin: profitMargin,
+      profitPerSquare: profitPerSquare, profitPerSqft: profitPerSqft,
+      crewHours: crewHours, profitPerCrewHour: profitPerCrewHour, gap: gap,
+      belowBreakEven: bid > 0 && bid < breakEven - 1e-9,
+      belowTarget: bid > 0 && bid >= breakEven - 1e-9 && profitMargin < margin - 1e-9
+    };
+  }
+  /* ==CALC-END== */
+
+  function read() {
+    return {
+      roofType: $('roofType').value,
+      footprint: $('footprint').value, pitch: $('pitch').value, wastePct: $('wastePct').value,
+      tearOffLayers: $('tearOffLayers').value, materialPerSquare: $('materialPerSquare').value,
+      laborPerSquare: $('laborPerSquare').value, tearOffPerSquare: $('tearOffPerSquare').value,
+      extras: $('extras').value, dumpsterPermits: $('dumpsterPermits').value,
+      miles: $('miles').value, mileageRate: $('mileageRate').value, crewHours: $('crewHours').value,
+      overheadPct: $('overheadPct').value, commissionPct: $('commissionPct').value, marginPct: $('marginPct').value,
+      bid: $('bid').value
+    };
+  }
+
+  function render() {
+    var p = read();
+    var r = calcRoofing(p);
+
+    $('suggested').textContent = usd(r.suggested);
+    $('suggestedNote').textContent = 'Covers ' + usd(r.directCost) + ' direct job cost + ' + usd(r.overhead) + ' overhead at a ' + pctStr(r.marginPct / 100, 0) + ' target margin after ' + pctStr(r.commissionPct / 100, 0) + ' sales commission.';
+    $('bidPill').textContent = r.squares > 0 ? usd(r.bidPerSquare) + ' / sq' : '— / sq';
+
+    $('dPitch').textContent = 'rise ' + trimNum(r.pitch) + ' per 12 → √(' + trimNum(r.pitch) + '² + 144) ÷ 12';
+    $('rPitch').textContent = r.pitchFactor.toFixed(3);
+    $('dSloped').textContent = trimNum(r.footprint) + ' sq ft footprint × ' + r.pitchFactor.toFixed(3);
+    $('rSloped').textContent = trimNum(r.slopedArea) + ' sq ft';
+    $('rSquares').textContent = r.squares.toFixed(1);
+    $('dOrder').textContent = r.squares.toFixed(1) + ' sq × (1 + ' + pctStr(r.wastePct / 100, 0) + ' waste), rounded up';
+    $('rOrder').textContent = String(r.orderSquares);
+    $('dMaterial').textContent = r.orderSquares + ' sq × ' + usd2(r.materialPerSquare) + ' + ' + usd2(r.extras) + ' extras';
+    $('rMaterial').textContent = usd(r.materialCost);
+    $('dLabor').textContent = r.squares.toFixed(1) + ' sq × ' + usd2(r.laborPerSquare);
+    $('rLabor').textContent = usd(r.laborCost);
+    $('dTearOff').textContent = r.squares.toFixed(1) + ' sq × ' + trimNum(r.tearOffLayers) + ' layer' + (r.tearOffLayers === 1 ? '' : 's') + ' × ' + usd2(r.tearOffPerSquare);
+    $('rTearOff').textContent = usd(r.tearOffCost);
+    $('dDumpster').textContent = usd2(r.dumpsterPermits) + ' dumpster & permits + ' + trimNum(r.miles) + ' mi × 2 × $' + r.mileageRate.toFixed(2) + '/mi';
+    $('rDumpsterDrive').textContent = usd(r.dumpsterDrive);
+    $('rDirect').textContent = usd(r.directCost);
+    $('dOverhead').textContent = pctStr(r.overheadPct / 100, 0) + ' of job cost';
+    $('rOverhead').textContent = usd(r.overhead);
+    $('rBreakEven').textContent = usd(r.breakEven);
+    $('rSugPerSquare').textContent = r.squares > 0 ? usd2(r.suggestedPerSquare) : '—';
+    $('rSugCommission').textContent = usd(r.suggestedCommission);
+    $('suggestedFormulaNote').textContent = 'Suggested bid = ' + usd(r.breakEven) + ' break-even ÷ (1 − ' + pctStr(r.commissionPct / 100, 0) + ' sales commission − ' + pctStr(r.marginPct / 100, 0) + ' target margin) = ' + usd2(r.suggestedRaw) + ', rounded to the nearest $50 → ' + usd(r.suggested) + '.';
+
+    $('dBidPerSquare').textContent = usd(r.bid) + ' ÷ ' + r.squares.toFixed(1) + ' sq';
+    $('rBidPerSquare').textContent = usd(r.bidPerSquare);
+    $('dCommission').textContent = pctStr(r.commissionPct / 100, 0) + ' of contract';
+    $('rCommission').textContent = usd(r.commission);
+    $('rProfit').textContent = usd(r.profit);
+    $('rProfit').className = r.profit >= 0 ? 'pos' : 'neg';
+    $('rMargin').textContent = pctStr(r.profitMargin, 1);
+    $('rProfitPerSquare').textContent = r.squares > 0 ? usd2(r.profitPerSquare) : '—';
+    $('rProfitPerSqft').textContent = r.slopedArea > 0 ? usd2(r.profitPerSqft) : '—';
+    $('dCrewHours').textContent = trimNum(r.crewHours) + ' crew-hours on site';
+    $('rProfitCrewHour').textContent = r.crewHours > 0 ? usd2(r.profitPerCrewHour) + '/h' : '—';
+    $('rGap').textContent = signedUsd(r.gap);
+
+    var v = $('verdict');
+    if (r.bid <= 0) {
+      v.className = 'verdict neutral';
+      v.textContent = 'Enter a bid to check profit, margin, profit per square and profit per crew-hour.';
+    } else if (r.belowBreakEven) {
+      v.className = 'verdict bad';
+      v.textContent = 'Below your break-even bid of ' + usd(r.breakEven) + ' — at ' + usd(r.bid) + ' this job ' + (r.profit < 0 ? 'loses ' + usd(Math.abs(r.profit)) : 'keeps only ' + usd(r.profit)) + ' after overhead and commission.';
+    } else if (r.belowTarget) {
+      v.className = 'verdict warn';
+      v.textContent = 'Above break-even, but under your ' + pctStr(r.marginPct / 100, 1) + ' target — at ' + usd(r.bid) + ' you keep ' + usd(r.profit) + ' (' + pctStr(r.profitMargin, 1) + ' margin, ' + usd2(r.profitPerSquare) + ' per square).';
+    } else {
+      v.className = 'verdict ok';
+      v.textContent = 'Meets your ' + pctStr(r.marginPct / 100, 1) + ' target — at ' + usd(r.bid) + ' you keep ' + usd(r.profit) + ' (' + pctStr(r.profitMargin, 1) + ' margin, ' + usd2(r.profitPerSquare) + ' per square).';
+    }
+  }
+
+  $('useSuggested').addEventListener('click', function(){
+    var p = read();
+    var r = calcRoofing(p);
+    $('bid').value = r.suggested;
+    render();
+  });
+  ['roofType','footprint','pitch','wastePct','tearOffLayers','materialPerSquare','laborPerSquare','tearOffPerSquare','extras','dumpsterPermits','miles','mileageRate','crewHours','overheadPct','commissionPct','marginPct','bid'].forEach(function(id){
+    $(id).addEventListener('input', render);
+    $(id).addEventListener('change', render);
+  });
+  render();
+})();
+</script>
+</body>
+</html>
