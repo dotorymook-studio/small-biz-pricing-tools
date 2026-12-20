@@ -1,0 +1,832 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Solar Panel Cleaning Pricing Calculator (Free)</title>
+<meta name="description" content="Free solar panel cleaning pricing calculator: per panel, kW or array rates, height, roof pitch and soiling multipliers, DI water cost, break-even, profit per hour and contract MRR.">
+<link rel="canonical" href="https://dotorymook-studio.github.io/small-biz-pricing-tools/solar-panel-cleaning-calculator.html">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#1B3A5C">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Small Biz Pricing Tools">
+<meta property="og:title" content="Solar Panel Cleaning Pricing Calculator (Free)">
+<meta property="og:description" content="Per panel, per kW or per array rate × access height × roof pitch × soiling multiplier + DI water cost + $199 minimum charge → list price, break-even, recommended quote, profit per hour and contract MRR.">
+<meta property="og:url" content="https://dotorymook-studio.github.io/small-biz-pricing-tools/solar-panel-cleaning-calculator.html">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://dotorymook-studio.github.io/small-biz-pricing-tools/og_image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Solar Panel Cleaning Pricing Calculator (Free)">
+<meta name="twitter:description" content="20 panels × $10 = $200 × 1.15 height × 1.10 low pitch × 1.35 bird droppings = list $341.55 · 1.93 h × $40 = $77.20 + drive $10.40 + DI $0.96 + card $8.58 → break-even $97.14; recommended $165; profit $232.86 ($120.65/h, 70.6%). Free, no sign-up.">
+<meta name="twitter:image" content="https://dotorymook-studio.github.io/small-biz-pricing-tools/og_image.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231B3A5C'/%3E%3Ctext x='32' y='45' font-size='38' font-family='Arial,sans-serif' font-weight='700' text-anchor='middle' fill='%23fff'%3E%24%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareApplication", "@id": "https://dotorymook-studio.github.io/small-biz-pricing-tools/solar-panel-cleaning-calculator.html#app", "name": "Solar Panel Cleaning Pricing Calculator", "url": "https://dotorymook-studio.github.io/small-biz-pricing-tools/solar-panel-cleaning-calculator.html", "description": "Free solar panel cleaning pricing calculator. Pick the pricing basis (per panel, per kW or per array), enter units, access height, roof pitch and soiling level, drive miles, setup & travel hours, extra hours and your quote with technician cost, equipment cost, drive cost per mile, target margin, card fee, deposit, tax set-aside, DI water price, minimum charge and minimum profit per hour to get the base charge, combined multiplier, list charge, list price, DI water gallons and cost, labor hours, labor + equipment cost, drive cost, card fees, break-even, recommended quote, profit, profit per hour, margin and a verdict.", "applicationCategory": "BusinessApplication", "applicationSubCategory": "Solar Panel Cleaning Pricing Calculator", "operatingSystem": "Web browser (desktop and mobile)", "browserRequirements": "Requires JavaScript", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "featureList": ["7 pricing bases: residential and commercial per panel or per kW, ground mount per kW, carport per panel and inspection per array", "3 height multipliers, 4 roof pitch multipliers and 5 soiling multipliers combined into one multiplier", "DI water gallons and cost, labor hours, labor + equipment cost, drive cost, card fees and BREAK-EVEN COST", "List price with $199 minimum charge, recommended quote at the target margin, profit, profit per hour and a verdict", "Recurring contract book: Twice a year / Tri-annual / Quarterly / Monthly plans, MRR and annual contract value", "Sample July–August 2027 job log with recurring revenue and net profit per hour"], "inLanguage": "en-US", "publisher": {"@type": "Organization", "name": "LedgerKitDesign", "url": "https://ledgerkitdesign.gumroad.com"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I price a solar panel cleaning job?", "acceptedAnswer": {"@type": "Answer", "text": "Pick the pricing basis on the rate table — Residential per panel $10.00, Residential per kW (DC) $25.00, Commercial rooftop per panel $8.50, Commercial rooftop per kW $21.25, Ground mount per kW $15.00, Carport per panel $8.00 or Inspection & panel report $99.00 per array. Base charge = units × price per unit: 20 panels × $10.00 = $200.00. Then multiply by the height, pitch and soiling multipliers: 1.15 × 1.10 × 1.35 = 1.70775, so $200.00 × 1.70775 = $341.55 of list charge and list price."}}, {"@type": "Question", "name": "How do the height, pitch and soiling multipliers work?", "acceptedAnswer": {"@type": "Answer", "text": "Height: 1 storey ×1.00, 2 storeys ×1.15, 3 storeys ×1.35. Roof pitch: flat (0-10 deg) ×1.00, low pitch (11-25 deg) ×1.10, steep (26-40 deg) ×1.25, very steep (41+ deg) ×1.40. Soiling: light dust / pollen ×1.00, medium dust ×1.10, heavy dust ×1.20, bird droppings ×1.35, moss / lichen ×1.50. The combined multiplier is height × pitch × soiling rounded to 6 decimals — on the default job 1.15 × 1.10 × 1.35 = 1.70775."}}, {"@type": "Question", "name": "How are labor hours, DI water and break-even calculated?", "acceptedAnswer": {"@type": "Answer", "text": "Labor hours = units ÷ production + setup & travel + extra hours: 20 ÷ 14 + 0.50 = 1.93 h. DI water = units × water per unit: 20 × 0.8 = 16.0 gal, and DI water & filter cost = 16.0 gal × $0.06 = $0.96. Labor + equipment = 1.93 h × ($26 + $14 = $40) = $77.20; drive = 16 mi × $0.65 = $10.40; card fees = $330.00 × 2.6% = $8.58 → BREAK-EVEN COST $97.14."}}, {"@type": "Question", "name": "How are the recommended quote, profit per hour and verdict calculated?", "acceptedAnswer": {"@type": "Answer", "text": "RECOMMENDED QUOTE = break-even ÷ (1 − 40% target), rounded up to $5 = $165. PROFIT = $330.00 − $97.14 = $232.86; PROFIT PER HOUR = $232.86 ÷ 1.93 h = $120.65; margin = 70.6%. Deposit 30% = $99.00, balance $231.00, 25% tax set-aside $58.22 and $174.64 after tax. The verdict reads Below break-even when profit ≤ 0, then Low profit per hour under the $50 minimum, then Below target margin under 40%, otherwise At or above target."}}, {"@type": "Question", "name": "How does the minimum charge change the list price?", "acceptedAnswer": {"@type": "Answer", "text": "LIST PRICE is the greater of the list charge (base × combined multiplier) and the $199 minimum charge. On the default job the $341.55 list charge is above the minimum, so the list price is $341.55 — the $330.00 quote sits $11.55 below it. Small jobs land on the minimum: a 12-panel carport at $8.00 on 1 storey, flat, light dust is $96.00 of base charge and list charge and lists at $199.00."}}, {"@type": "Question", "name": "How do recurring solar contracts (MRR and annual value) work?", "acceptedAnswer": {"@type": "Answer", "text": "The CONTRACTS tab lists each recurring contract with its service plan — Twice a year (2 visits), Tri-annual (3 visits), Quarterly (4 visits) or Monthly (12 visits). MRR = price per visit × visits per year ÷ 12; annual contract value = price per visit × visits per year. Only Active contracts count: the sample book has 10 active contracts — 6 Quarterly, 2 Tri-annual, 1 Twice a year and 1 Monthly — carrying $1,312.75 a month and $15,753.00 a year. The top contract is Green Valley Farm at $243.00 a month ($972.00 a visit, tri-annual)."}}, {"@type": "Question", "name": "What do the sample months show?", "acceptedAnswer": {"@type": "Answer", "text": "SkyClear Solar Wash's sample year: July earned $1,715.30 (29.0%, $40.00 a labor hour) on $5,909.54 of revenue with $3,776.40 from contract visits; August earned $914.93 (19.1%, $23.03/h) — J-626 at $46.14 an hour after a $250 volume discount and J-625 a free re-clean at −$98.00. Year to date: $10,698.81 of revenue, $7,302.80 from recurring contracts, $2,630.23 of net profit (24.6%, $31.84/h), a 25% tax set-aside of $657.56 and $1,972.67 after tax."}}, {"@type": "Question", "name": "Is this solar panel cleaning pricing calculator free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, it is free and there is no sign-up. Everything runs in your browser; nothing you type is sent anywhere or stored on a server. It is a planning estimate — check your own rooftop safety rules, insurance, water access and local tax before you hand a customer a quote."}}]}]}
+</script>
+</head>
+<body>
+<header class="site">
+  <div class="hwrap">
+    <a class="brand" href="./">Small Biz Pricing Tools</a>
+    <span class="byline">by LedgerKitDesign</span>
+    <nav aria-label="Calculators">
+      <a href="./">All calculators</a>
+      <a href="cleaning-pricing-calculator.html">Cleaning</a>
+      <a href="commercial-cleaning-contract-calculator.html">Commercial cleaning</a>
+      <a href="pet-grooming-pricing-calculator.html">Pet grooming</a>
+      <a href="mobile-beauty-pricing-calculator.html">Mobile beauty</a>
+      <a href="handyman-estimate-calculator.html">Handyman</a>
+      <a href="airbnb-profit-calculator.html">Airbnb</a>
+      <a href="airbnb-str-profit-calculator.html">STR payout</a>
+      <a href="lawn-care-pricing-calculator.html">Lawn care</a>
+      <a href="landscaping-pricing-calculator.html">Landscaping</a>
+      <a href="mobile-detailing-pricing-calculator.html">Detailing</a>
+      <a href="auto-detailing-pricing-calculator.html">Auto detailing</a>
+      <a href="painting-estimate-calculator.html">Painting</a>
+      <a href="painting-bid-calculator.html">Painting bid</a>
+      <a href="wedding-planner-pricing-calculator.html">Wedding</a>
+      <a href="photographer-pricing-calculator.html">Photography</a>
+      <a href="bakery-pricing-calculator.html">Bakery</a>
+      <a href="fitness-coach-pricing-calculator.html">Fitness</a>
+      <a href="quarterly-tax-calculator.html">Quarterly tax</a>
+      <a href="realtor-commission-tax-calculator.html">Realtor commission</a>
+      <a href="invoice-estimate-generator.html">Invoice</a>
+      <a href="hvac-pricing-calculator.html">HVAC</a>
+      <a href="roofing-bid-calculator.html">Roofing</a>
+      <a href="plumbing-pricing-calculator.html">Plumbing</a>
+      <a href="electrical-bid-calculator.html">Electrical</a>
+      <a href="food-truck-pricing-calculator.html">Food truck</a>
+      <a href="pet-sitting-pricing-calculator.html">Pet sitting</a>
+      <a href="mobile-dj-pricing-calculator.html">Mobile DJ</a>
+      <a href="pool-service-route-calculator.html">Pool service</a>
+      <a href="house-flipping-deal-calculator.html">House flipping</a>
+      <a href="wedding-budget-calculator.html">Wedding budget</a>
+      <a href="junk-removal-pricing-calculator.html">Junk removal</a>
+      <a href="tree-service-cost-calculator.html">Tree service</a>
+      <a href="auto-repair-estimate-calculator.html">Auto repair</a>
+      <a href="moving-cost-estimate-calculator.html">Moving</a>
+      <a href="pressure-washing-pricing-calculator.html">Pressure washing</a>
+      <a href="window-cleaning-gutter-calculator.html">Window cleaning</a>
+      <a href="carpet-cleaning-pricing-calculator.html">Carpet cleaning</a>
+      <a href="solar-panel-cleaning-calculator.html" aria-current="page">Solar panel cleaning</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <p class="crumb"><a href="./">← All free calculators</a></p>
+  <div class="kicker">Solar panel cleaning · Free per-panel, per-kW &amp; multiplier pricing calculator</div>
+  <h1>Solar Panel Cleaning Pricing Calculator</h1>
+  <p class="lead">Price a solar panel cleaning the way a solar wash crew quotes it: pick the pricing basis (per panel, per kW DC or per array) for its price, production and water per unit, type the units (panels, kW or arrays), set the access height, roof pitch and soiling level multipliers, then drive miles, setup and extra hours and your quote. The calculator multiplies the base charge by the combined height × pitch × soiling multiplier, applies the $199 minimum charge, adds DI water gallons and cost, labor hours, labor + equipment, drive and card fees, then shows list price, break-even, the recommended quote at your target margin, profit, profit per hour, margin and a verdict. No sign-up; everything runs in your browser.</p>
+
+  <div class="calc-grid">
+    <section class="card" aria-labelledby="inputs-h">
+      <h2 id="inputs-h">This solar panel cleaning job</h2>
+      <fieldset>
+        <legend>Job — pricing basis, multipliers &amp; units (RATE_TABLE)</legend>
+        <div class="grid2">
+          <div class="field">
+            <label for="pricingBasis">Pricing basis</label>
+            <select id="pricingBasis">
+              <option value="Residential - per panel" selected>Residential - per panel — Per panel · $10.00 · 14.0/hr · 0.8 gal/unit</option>
+              <option value="Residential - per kW (DC)">Residential - per kW (DC) — Per kW · $25.00 · 5.6/hr · 2.0 gal/unit</option>
+              <option value="Commercial rooftop - per panel">Commercial rooftop - per panel — Per panel · $8.50 · 18.0/hr · 0.6 gal/unit</option>
+              <option value="Commercial rooftop - per kW (DC)">Commercial rooftop - per kW (DC) — Per kW · $21.25 · 7.2/hr · 1.5 gal/unit</option>
+              <option value="Ground mount / solar farm - per kW">Ground mount / solar farm - per kW — Per kW · $15.00 · 9.0/hr · 1.2 gal/unit</option>
+              <option value="Carport / patio canopy - per panel">Carport / patio canopy - per panel — Per panel · $8.00 · 20.0/hr · 0.6 gal/unit</option>
+              <option value="Inspection & panel report - per array">Inspection & panel report - per array — Per array · $99.00 · 1.0/hr · 0.0 gal/unit</option>
+            </select>
+            <div class="hint">The basis sets the unit, price, production and water per unit — default Residential - per panel ($10.00 · 14/hr · 0.8 gal).</div>
+          </div>
+          <div class="field">
+            <label for="units">Units (panels / kW / arrays)</label>
+            <input id="units" type="number" inputmode="decimal" value="20" min="0" max="5000" step="1">
+            <div class="hint">Number of panels, kW DC or arrays for the basis you picked — default 20.</div>
+          </div>
+          <div class="field">
+            <label for="height">Access height (storey)</label>
+            <select id="height">
+              <option value="1 storey (up to 12 ft)">1 storey (up to 12 ft) — ×1.00</option>
+              <option value="2 storeys (13-24 ft)" selected>2 storeys (13-24 ft) — ×1.15</option>
+              <option value="3 storeys (25 ft+)">3 storeys (25 ft+) — ×1.35</option>
+            </select>
+            <div class="hint">Height multiplier — default 2 storeys (13-24 ft) ×1.15.</div>
+          </div>
+          <div class="field">
+            <label for="pitch">Roof pitch / slope</label>
+            <select id="pitch">
+              <option value="Flat (0-10 deg)">Flat (0-10 deg) — ×1.00</option>
+              <option value="Low pitch (11-25 deg)" selected>Low pitch (11-25 deg) — ×1.10</option>
+              <option value="Steep (26-40 deg)">Steep (26-40 deg) — ×1.25</option>
+              <option value="Very steep (41+ deg)">Very steep (41+ deg) — ×1.40</option>
+            </select>
+            <div class="hint">Roof pitch multiplier — default Low pitch (11-25 deg) ×1.10.</div>
+          </div>
+          <div class="field">
+            <label for="soiling">Soiling / contamination level</label>
+            <select id="soiling">
+              <option value="Light dust / pollen">Light dust / pollen — ×1.00</option>
+              <option value="Medium dust">Medium dust — ×1.10</option>
+              <option value="Heavy dust">Heavy dust — ×1.20</option>
+              <option value="Bird droppings" selected>Bird droppings — ×1.35</option>
+              <option value="Moss / lichen">Moss / lichen — ×1.50</option>
+            </select>
+            <div class="hint">Soiling multiplier — default Bird droppings ×1.35.</div>
+          </div>
+          <div class="field">
+            <label for="miles">Drive miles (round trip)</label>
+            <input id="miles" type="number" inputmode="decimal" value="16" min="0" max="5000" step="1">
+            <div class="hint">Round-trip miles to and from the job — SETUP drive cost $0.65/mi.</div>
+          </div>
+          <div class="field">
+            <label for="setupHours">Setup &amp; travel hours (on clock)</label>
+            <input id="setupHours" type="number" inputmode="decimal" value="0.5" min="0" max="24" step="0.25">
+            <div class="hint">Ladder or harness setup, water hookup, travel — default 0.5 h.</div>
+          </div>
+          <div class="field">
+            <label for="extraHours">Extra on-site hours</label>
+            <input id="extraHours" type="number" inputmode="decimal" value="0" min="0" max="24" step="0.25">
+            <div class="hint">Scraping moss, hard-water spots, second passes — default 0 h.</div>
+          </div>
+          <div class="field">
+            <label for="quote">Your quote ($)</label>
+            <input id="quote" type="number" inputmode="decimal" value="330" min="0" max="100000" step="10">
+            <div class="hint">What you plan to charge the customer — default $330.</div>
+          </div>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Costs &amp; targets (SETUP)</legend>
+        <div class="grid2">
+          <div class="field">
+            <label for="techCost">Technician labor cost per hour ($/hr)</label>
+            <input id="techCost" type="number" inputmode="decimal" value="26" min="0" max="500" step="1">
+            <div class="hint">Wages + payroll taxes — what one clock hour on site really costs you (default $26).</div>
+          </div>
+          <div class="field">
+            <label for="equipCost">Equipment &amp; van cost per hour ($/hr)</label>
+            <input id="equipCost" type="number" inputmode="decimal" value="14" min="0" max="500" step="1">
+            <div class="hint">Van wear, water-fed brush, pole, hoses and gear per working hour — default $14.</div>
+          </div>
+          <div class="field">
+            <label for="driveMi">Drive cost per mile ($/mi)</label>
+            <input id="driveMi" type="number" inputmode="decimal" value="0.65" min="0" max="50" step="0.05">
+            <div class="hint">Fuel + wear per mile driven — SETUP default $0.65.</div>
+          </div>
+          <div class="field">
+            <label for="targetMarginPct">Target profit margin % (pricing)</label>
+            <input id="targetMarginPct" type="number" inputmode="decimal" value="40" min="0" max="90" step="1">
+            <div class="hint">Profit you want to keep as a share of the quote — SETUP default 40%.</div>
+          </div>
+          <div class="field">
+            <label for="cardPct">Card processing fee % of sales</label>
+            <input id="cardPct" type="number" inputmode="decimal" value="2.6" min="0" max="20" step="0.1">
+            <div class="hint">Square / Stripe-style rate charged on card payments — SETUP default 2.6%.</div>
+          </div>
+          <div class="field">
+            <label for="depositPct">Deposit % of estimate</label>
+            <input id="depositPct" type="number" inputmode="decimal" value="30" min="0" max="100" step="5">
+            <div class="hint">The deposit you ask for at booking — SETUP default 30%.</div>
+          </div>
+          <div class="field">
+            <label for="taxPct">Tax set-aside % of profit</label>
+            <input id="taxPct" type="number" inputmode="decimal" value="25" min="0" max="60" step="1">
+            <div class="hint">Share of net profit to move aside for income tax — SETUP default 25%.</div>
+          </div>
+          <div class="field">
+            <label for="diPrice">DI water &amp; resin cost per gallon ($/gal)</label>
+            <input id="diPrice" type="number" inputmode="decimal" value="0.06" min="0" max="5" step="0.01">
+            <div class="hint">Deionized water and mixed-bed resin cost per gallon — SETUP default $0.06.</div>
+          </div>
+          <div class="field">
+            <label for="minCharge">Minimum job charge ($)</label>
+            <input id="minCharge" type="number" inputmode="decimal" value="199" min="0" max="5000" step="5">
+            <div class="hint">The smallest invoice you will send — list price never goes under this (default $199).</div>
+          </div>
+          <div class="field">
+            <label for="minPph">Minimum profit per hour ($/hr)</label>
+            <input id="minPph" type="number" inputmode="decimal" value="50" min="0" max="2000" step="5">
+            <div class="hint">Profit per labor hour under this is flagged Low profit per hour — default $50.</div>
+          </div>
+        </div>
+      </fieldset>
+    </section>
+
+    <section class="card result" aria-labelledby="result-h">
+      <div class="result-head">
+        <div>
+          <div class="kicker" id="result-h">Profit per hour</div>
+          <div class="big" id="pph" aria-live="polite">$120.65</div>
+          <p class="sub" id="pphNote">$232.86 profit ÷ 1.93 labor hours — 70.6% margin on your $330.00 quote.</p>
+        </div>
+        <span class="pill" id="statusPill">At or above target</span>
+      </div>
+      <table class="breakdown">
+        <caption>From the pricing basis and three multipliers to profit per hour</caption>
+        <tbody>
+          <tr class="minor"><td>Pricing basis (RATE_TABLE) <span class="det" id="dBasisCode">S-01 · from RATE_TABLE</span></td><td id="rPricingBasis">Residential - per panel</td></tr>
+          <tr class="minor"><td>Unit (per panel / per kW / per array) <span class="det" id="dUnit">from the pricing basis</span></td><td id="rUnit">Per panel</td></tr>
+          <tr><td>Price per unit <span class="det" id="dPrice">from the pricing basis</span></td><td id="rPrice">$10.00</td></tr>
+          <tr class="minor"><td>Production (units/hr) <span class="det" id="dProd">and water gal per unit below</span></td><td id="rProd">14.0</td></tr>
+          <tr class="minor"><td>Water (gal per unit) <span class="det" id="dWater">DI water per panel, kW or array</span></td><td id="rWater">0.8</td></tr>
+          <tr><td>BASE CHARGE (units × price) <span class="det" id="dBase">20 × $10.00</span></td><td id="rBase">$200.00</td></tr>
+          <tr class="minor"><td>Height multiplier (storey) <span class="det" id="dHeight">H-02 · 2 storeys (13-24 ft)</span></td><td id="rHeight">×1.15</td></tr>
+          <tr class="minor"><td>Roof pitch multiplier <span class="det" id="dPitch">P-02 · Low pitch (11-25 deg)</span></td><td id="rPitch">×1.10</td></tr>
+          <tr class="minor"><td>Soiling multiplier <span class="det" id="dSoil">D-04 · Bird droppings</span></td><td id="rSoil">×1.35</td></tr>
+          <tr><td>COMBINED MULTIPLIER (height × pitch × soiling) <span class="det" id="dCombined">1.15 × 1.10 × 1.35</span></td><td id="rCombined">1.7078</td></tr>
+          <tr><td>LIST CHARGE (base × combined multiplier) <span class="det" id="dListCharge">$200.00 × 1.7078</span></td><td id="rListCharge">$341.55</td></tr>
+          <tr class="minor"><td>Minimum charge applied? <span class="det" id="dMinCharge">SETUP minimum $199.00</span></td><td id="rMinCharge">No - list charge</td></tr>
+          <tr class="sum"><td>LIST PRICE (charges or minimum charge)</td><td id="rList">$341.55</td></tr>
+          <tr class="minor"><td>DI water (gal) <span class="det" id="dGal">20 × 0.8 gal</span></td><td id="rGal">16.0</td></tr>
+          <tr class="minor"><td>DI water &amp; filter cost (gal × SETUP $/gal) <span class="det" id="dDiCost">16.0 gal × $0.06</span></td><td id="rDiCost">$0.96</td></tr>
+          <tr><td>Labor hours (units ÷ production + setup + extra) <span class="det" id="dLaborHours">20 ÷ 14.0 + 0.5 h + 0 h</span></td><td id="rLaborHours">1.93 h</td></tr>
+          <tr><td>Labor + equipment cost (hours × SETUP tech + equipment) <span class="det" id="dLaborEquip">1.93 h × $40.00</span></td><td id="rLaborEquip">$77.20</td></tr>
+          <tr class="minor"><td>Drive cost (miles × SETUP $/mi) <span class="det" id="dDrive">16 mi × $0.65</span></td><td id="rDrive">$10.40</td></tr>
+          <tr class="minor"><td>Card fees (your quote × SETUP %) <span class="det" id="dCard">$330.00 × 2.6%</span></td><td id="rCard">$8.58</td></tr>
+          <tr class="floor"><td>BREAK-EVEN COST (profit = $0)</td><td id="rBreakEven">$97.14</td></tr>
+          <tr><td>RECOMMENDED QUOTE (target margin, rounded up to $5) <span class="det" id="dRec">break-even ÷ (1 − 40%), rounded up to $5</span></td><td id="rRec">$165.00</td></tr>
+          <tr class="sum"><td>PROFIT ON YOUR QUOTE</td><td id="rProfit">$232.86</td></tr>
+          <tr><td>PROFIT PER HOUR <span class="det" id="dPph">$232.86 ÷ 1.93 labor h</span></td><td id="rPph">$120.65</td></tr>
+          <tr class="minor"><td>Profit margin on your quote</td><td id="rMargin">70.6%</td></tr>
+          <tr class="minor"><td>Quote vs recommended (gap)</td><td id="rGap">+$165.00</td></tr>
+          <tr class="minor"><td>Quote vs list price (gap)</td><td id="rGapList">−$11.55</td></tr>
+          <tr class="minor"><td>DEPOSIT DUE NOW (SETUP %) <span class="det" id="dDeposit">30% of the quote</span></td><td id="rDeposit">$99.00</td></tr>
+          <tr class="minor"><td>Balance due at job completion</td><td id="rBalance">$231.00</td></tr>
+          <tr class="minor"><td>Tax set-aside (SETUP % of profit) <span class="det" id="dTax">25% of profit</span></td><td id="rTax">$58.22</td></tr>
+          <tr class="minor"><td>Profit after tax set-aside <span class="det" id="dMinPph">vs your $50/hr minimum profit</span></td><td id="rAfterTax">$174.64</td></tr>
+        </tbody>
+      </table>
+      <div class="check">
+        <div class="verdict warn" id="verdict" aria-live="polite">At or above target — Break-even $97.14, profit $232.86 (70.6%, $120.65 a labor hour). Recommended quote $165.00 (+$165.00 vs your quote). List price $341.55 (−$11.55). Base $200.00 × 1.7 = list charge $341.55. DI 16.0 gal $0.96.</div>
+      </div>
+    </section>
+  </div>
+
+  <aside class="cta" aria-labelledby="cta-h">
+    <div class="kicker">Full spreadsheet · Google Sheets &amp; Excel</div>
+    <h2 id="cta-h">Want the full 10-tab Google Sheets &amp; Excel OS (Rate Table, Estimate, Jobs, Contracts &amp; Annual)?</h2>
+    <p>This calculator prices one job. The <b>Solar Panel Cleaning Business OS</b> runs the whole business: per-panel, per-kW and per-array rates, height, pitch and soiling multipliers, DI water cost, a job log with net profit per hour and an alert, a recurring contract book with MRR and annual contract value, expenses, invoices with overdue alerts and an annual profit and tax set-aside summary.</p>
+    <ul class="ticks">
+      <li>10 linked tabs: START HERE, DASHBOARD, SETUP, RATE_TABLE, ESTIMATE, JOBS, CONTRACTS, EXPENSES, INVOICES, ANNUAL</li>
+      <li>Works in Google Sheets and Microsoft Excel — no macros, no subscription</li>
+      <li>Instant download: .xlsx + plain-English PDF guide, with SkyClear Solar Wash's July sample month filled in</li>
+    </ul>
+    <div class="btnrow">
+      <a class="btn primary" id="cta-gumroad" href="https://ledgerkitdesign.gumroad.com/l/solar-panel-cleaning-business-os/LAUNCH30" target="_blank" rel="noopener">Get it on Gumroad — $12.60</a>
+    </div>
+    <p class="fine"><s>$18</s> <b>$12.60</b> with 30% off code <code>LAUNCH30</code> on Gumroad · Instant digital download.</p>
+  </aside>
+
+  <p class="upsell" id="upsell-bundle"><b>Want the whole spreadsheet library?</b> The <a href="https://ledgerkitdesign.gumroad.com/l/complete-28-spreadsheet-all-access-vault/LAUNCH30" target="_blank" rel="noopener">Complete 34-Spreadsheet All-Access Vault (34 spreadsheets · 340 tabs)</a> covers every included LedgerKit edition (A1–A34) — <s>$129</s> <b>$90.30</b> with code <code>LAUNCH30</code> (save 85% vs $612 separately). This solar panel cleaning spreadsheet (A36) is sold separately and is not part of the 34-spreadsheet vault yet.</p>
+
+  <section class="section" aria-labelledby="how-h">
+    <h2 id="how-h">How the solar panel cleaning pricing calculator works</h2>
+    <div class="explain">
+      <div><b>1 · Pricing basis and the three multipliers</b><span>Pick the basis for its unit, price, production and water per unit: Residential - per panel is $10.00 a panel at 14 panels/hr and 0.8 gal each, so 20 panels × $10.00 = $200.00 base charge. Multiply by the access height (2 storeys ×1.15), roof pitch (low pitch ×1.10) and soiling (bird droppings ×1.35): 1.15 × 1.10 × 1.35 = 1.70775 → LIST CHARGE $200.00 × 1.70775 = $341.55, LIST PRICE $341.55 (the $199 minimum only takes over under $199 of list charge).</span></div>
+      <div><b>2 · DI water, labor hours, labor + equipment, drive and card fees</b><span>DI water = 20 × 0.8 = 16.0 gal × $0.06 = $0.96. Labor hours = 20 ÷ 14 + 0.50 setup = 1.93 h × ($26 + $14 = $40) = $77.20. Drive = 16 mi × $0.65 = $10.40; card fees = $330.00 × 2.6% = $8.58 → BREAK-EVEN COST $97.14.</span></div>
+      <div><b>3 · Recommended quote, profit per hour and the verdict</b><span>RECOMMENDED QUOTE = break-even ÷ (1 − 40% target), rounded up to $5 = $165. PROFIT = $330.00 − $97.14 = $232.86; PROFIT PER HOUR = $232.86 ÷ 1.93 h = $120.65; margin = 70.6%. The verdict reads Below break-even when profit ≤ 0, then Low profit per hour under the $50 minimum, then Below target margin under 40%, otherwise At or above target.</span></div>
+    </div>
+    <pre class="formula">Base charge                = ROUND(units × price per unit, 2)
+COMBINED MULTIPLIER        = ROUND(height × pitch × soiling, 6) — 1 storey ×1.00 / 2 storeys ×1.15 / 3 storeys ×1.35 · flat ×1.00 / low pitch ×1.10 / steep ×1.25 / very steep ×1.40 · light dust ×1.00 / medium dust ×1.10 / heavy dust ×1.20 / bird droppings ×1.35 / moss ×1.50
+LIST CHARGE                = ROUND(base charge × combined multiplier, 2)
+LIST PRICE                 = ROUND(MAX(list charge, SETUP minimum charge), 2)
+DI water (gal)             = ROUND(units × water gal per unit, 1)
+DI water &amp; filter cost     = ROUND(DI water gal × SETUP $/gal, 2)
+Labor hours                = ROUND(units ÷ production (units/hr) + setup &amp; travel h + extra h, 2)
+Labor + equipment cost     = ROUND(labor hours × (SETUP tech $/hr + equipment $/hr), 2)
+Drive cost                 = ROUND(miles × SETUP drive $/mi, 2)
+Card fees                  = ROUND(your quote × SETUP card %, 2)
+BREAK-EVEN COST            = labor + equipment + drive + DI water + card fees
+RECOMMENDED QUOTE          = ROUNDUP(BREAK-EVEN COST ÷ (1 − target margin) ÷ 5, 0) × 5
+PROFIT                     = your quote − BREAK-EVEN COST
+PROFIT PER HOUR            = PROFIT ÷ labor hours
+Profit margin              = PROFIT ÷ your quote
+MRR                        = price per visit × visits per year ÷ 12 · Annual contract value = price per visit × visits per year
+Verdict                    = Below break-even if profit ≤ 0 · Low profit per hour if profit per hour &lt; minimum · Below target margin if margin &lt; target · otherwise At or above target</pre>
+    <p class="note">Estimates only. Rooftop safety rules, insurance, water access and local tax vary — use your own numbers. The defaults reproduce the ESTIMATE, RATE_TABLE and SETUP tabs of the Solar Panel Cleaning Business OS (SkyClear Solar Wash): Residential - per panel, 20 units, 2 storeys (13-24 ft), Low pitch (11-25 deg), Bird droppings, 16 drive miles, 0.5 setup &amp; travel hours, a $330 quote, $26/hr technician cost, $14/hr equipment cost, $0.65/mi drive cost, a 40% target margin, 2.6% card fees, a 30% deposit, a 25% tax set-aside, $0.06/gal DI water &amp; resin, a $199 minimum charge and a $50/hr minimum profit.</p>
+  </section>
+
+  <section class="section" aria-labelledby="example-h">
+    <h2 id="example-h">Worked example: 20 panels on a 2-storey low-pitch roof with bird droppings at $330</h2>
+    <p>Take the calculator's default job: Residential - per panel, 20 panels, 2 storeys (13-24 ft), Low pitch (11-25 deg), Bird droppings, 16 drive miles, 0.5 setup &amp; travel hours and a $330 quote.</p>
+    <table class="breakdown">
+      <caption>SkyClear Solar Wash — the ESTIMATE tab, line by line</caption>
+      <tbody>
+        <tr><td><b>Line</b></td><td><b>Math</b></td><td><b>Amount</b></td></tr>
+        <tr><td>Pricing basis</td><td>S-01 Residential - per panel · $10.00/panel · 14/hr · 0.8 gal/panel</td><td>—</td></tr>
+        <tr><td>Base charge</td><td>20 panels × $10.00</td><td>$200.00</td></tr>
+        <tr><td>Height multiplier</td><td>H-02 2 storeys (13-24 ft)</td><td>×1.15</td></tr>
+        <tr><td>Roof pitch multiplier</td><td>P-02 Low pitch (11-25 deg)</td><td>×1.10</td></tr>
+        <tr><td>Soiling multiplier</td><td>D-04 Bird droppings</td><td>×1.35</td></tr>
+        <tr><td>Combined multiplier</td><td>1.15 × 1.10 × 1.35</td><td>1.70775</td></tr>
+        <tr><td>List charge</td><td>$200.00 × 1.70775</td><td>$341.55</td></tr>
+        <tr><td>Minimum charge applied?</td><td>$341.55 ≥ $199.00 minimum</td><td>No</td></tr>
+        <tr class="sum"><td><b>LIST PRICE (charges or minimum charge)</b></td><td>MAX($341.55, $199.00)</td><td><b>$341.55</b></td></tr>
+        <tr><td>DI water</td><td>20 × 0.8 gal</td><td>16.0 gal</td></tr>
+        <tr><td>DI water &amp; filter cost</td><td>16.0 gal × $0.06</td><td>$0.96</td></tr>
+        <tr><td>Labor hours</td><td>20 ÷ 14 + 0.50 setup</td><td>1.93 h</td></tr>
+        <tr><td>Labor + equipment cost</td><td>1.93 h × ($26.00 + $14.00)</td><td>$77.20</td></tr>
+        <tr><td>Drive cost</td><td>16 mi × $0.65</td><td>$10.40</td></tr>
+        <tr><td>Card fees</td><td>$330.00 × 2.6%</td><td>$8.58</td></tr>
+        <tr class="floor"><td><b>BREAK-EVEN COST</b></td><td>$77.20 + $10.40 + $0.96 + $8.58</td><td><b>$97.14</b></td></tr>
+        <tr><td>Recommended quote (40% target)</td><td>$97.14 ÷ 0.60 = $161.90 → $165</td><td>$165</td></tr>
+        <tr class="sum"><td><b>PROFIT ON YOUR QUOTE</b></td><td>$330.00 − $97.14</td><td><b>$232.86</b></td></tr>
+        <tr><td>Profit per hour</td><td>$232.86 ÷ 1.93 h</td><td>$120.65</td></tr>
+        <tr><td>Profit margin</td><td>$232.86 ÷ $330.00</td><td>70.6%</td></tr>
+        <tr><td>Quote vs recommended (gap)</td><td>$330.00 − $165.00</td><td>+$165.00</td></tr>
+        <tr><td>Quote vs list price (gap)</td><td>$330.00 − $341.55</td><td>−$11.55</td></tr>
+        <tr><td>Deposit due now (30%)</td><td>$330.00 × 30%</td><td>$99.00</td></tr>
+        <tr><td>Balance due at completion</td><td>$330.00 − $99.00</td><td>$231.00</td></tr>
+        <tr><td>Tax set-aside (25%)</td><td>$232.86 × 25%</td><td>$58.22</td></tr>
+        <tr><td>Profit after tax set-aside</td><td>$232.86 − $58.22</td><td>$174.64</td></tr>
+        <tr class="sum"><td><b>Quote verdict</b></td><td>profit per hour $120.65 ≥ $50 minimum · margin 70.6% ≥ 40%</td><td><b>At or above target</b></td></tr>
+      </tbody>
+    </table>
+    <p>The $330 quote clears the 40% target (70.6%), sits $165.00 above the $165 recommended quote and $11.55 below the $341.55 list price, and earns $120.65 per labor hour against a $50 minimum. The job is only 1.93 hours on site — the 1.35 bird-droppings multiplier and the 1.15 storey height are what lift a $200.00 base charge to a $341.55 list.</p>
+  </section>
+
+  <section class="section" aria-labelledby="matrix-h">
+    <h2 id="matrix-h">The rate table — pricing bases, height, pitch and soiling multipliers, and recurring plans</h2>
+    <h3>Pricing bases</h3>
+    <table class="breakdown">
+      <caption>RATE_TABLE (A36) — unit, price per unit, production units per hour, water gal per unit and typical job</caption>
+      <tbody>
+        <tr><td><b>Code</b></td><td><b>Pricing basis</b></td><td><b>Unit</b></td><td><b>Price per unit</b></td><td><b>Production (units/hr)</b></td><td><b>Water (gal/unit)</b></td><td><b>Typical job</b></td><td><b>Note</b></td></tr>
+          <tr><td>S-01</td><td>Residential - per panel</td><td>Per panel</td><td>$10.00</td><td>14.0</td><td>0.8</td><td>16 panels</td><td>Tilted roof array - brush, DI rinse; 1-2 storeys</td></tr>
+          <tr><td>S-02</td><td>Residential - per kW (DC)</td><td>Per kW</td><td>$25.00</td><td>5.6</td><td>2.0</td><td>6.4 kW</td><td>400 W panels - 2.5 panels per kW</td></tr>
+          <tr><td>S-03</td><td>Commercial rooftop - per panel</td><td>Per panel</td><td>$8.50</td><td>18.0</td><td>0.6</td><td>60 panels</td><td>Flat / low-pitch roof, walk-able</td></tr>
+          <tr><td>S-04</td><td>Commercial rooftop - per kW (DC)</td><td>Per kW</td><td>$21.25</td><td>7.2</td><td>1.5</td><td>24 kW</td><td>Same as per panel at 400 W panels</td></tr>
+          <tr><td>S-05</td><td>Ground mount / solar farm - per kW</td><td>Per kW</td><td>$15.00</td><td>9.0</td><td>1.2</td><td>100 kW</td><td>Water trailer, long rows</td></tr>
+          <tr><td>S-06</td><td>Carport / patio canopy - per panel</td><td>Per panel</td><td>$8.00</td><td>20.0</td><td>0.6</td><td>12 panels</td><td>Underside brushing, low access</td></tr>
+          <tr><td>S-07</td><td>Inspection & panel report - per array</td><td>Per array</td><td>$99.00</td><td>1.0</td><td>0.0</td><td>1 array</td><td>Thermal check + connection report</td></tr>
+      </tbody>
+    </table>
+    <h3>The typical job on every pricing basis</h3>
+    <table class="breakdown">
+      <caption>Typical units per basis at 1 storey, flat, light dust (×1.00), 0.5 h setup, 14 drive miles, quote = list price</caption>
+      <tbody>
+        <tr><td><b>Pricing basis</b></td><td><b>Unit</b></td><td><b>Units</b></td><td><b>Price / unit</b></td><td><b>Base charge</b></td><td><b>List price</b></td><td><b>Min. charged?</b></td><td><b>Hours</b></td><td><b>DI water (gal)</b></td><td><b>Break-even</b></td><td><b>Profit at list</b></td><td><b>Profit / hour</b></td><td><b>Margin · verdict</b></td></tr>
+          <tr><td>Residential - per panel</td><td>Per panel</td><td>16</td><td>$10.00</td><td>$160.00</td><td>$199.00</td><td>Yes</td><td>1.64</td><td>12.8</td><td>$80.64</td><td>$118.36</td><td>$72.17</td><td>59.5% · At or above target</td></tr>
+          <tr><td>Residential - per kW (DC)</td><td>Per kW</td><td>6.4</td><td>$25.00</td><td>$160.00</td><td>$199.00</td><td>Yes</td><td>1.64</td><td>12.8</td><td>$80.64</td><td>$118.36</td><td>$72.17</td><td>59.5% · At or above target</td></tr>
+          <tr><td>Commercial rooftop - per panel</td><td>Per panel</td><td>60</td><td>$8.50</td><td>$510.00</td><td>$510.00</td><td>No</td><td>3.83</td><td>36.0</td><td>$177.72</td><td>$332.28</td><td>$86.76</td><td>65.2% · At or above target</td></tr>
+          <tr><td>Commercial rooftop - per kW (DC)</td><td>Per kW</td><td>24</td><td>$21.25</td><td>$510.00</td><td>$510.00</td><td>No</td><td>3.83</td><td>36.0</td><td>$177.72</td><td>$332.28</td><td>$86.76</td><td>65.2% · At or above target</td></tr>
+          <tr><td>Ground mount / solar farm - per kW</td><td>Per kW</td><td>100</td><td>$15.00</td><td>$1,500.00</td><td>$1,500.00</td><td>No</td><td>11.61</td><td>120.0</td><td>$519.70</td><td>$980.30</td><td>$84.44</td><td>65.4% · At or above target</td></tr>
+          <tr><td>Carport / patio canopy - per panel</td><td>Per panel</td><td>12</td><td>$8.00</td><td>$96.00</td><td>$199.00</td><td>Yes</td><td>1.10</td><td>7.2</td><td>$58.70</td><td>$140.30</td><td>$127.55</td><td>70.5% · At or above target</td></tr>
+          <tr><td>Inspection & panel report - per array</td><td>Per array</td><td>1</td><td>$99.00</td><td>$99.00</td><td>$199.00</td><td>Yes</td><td>1.50</td><td>0.0</td><td>$74.27</td><td>$124.73</td><td>$83.15</td><td>62.7% · At or above target</td></tr>
+      </tbody>
+    </table>
+    <p>A 16-panel residential array at $10.00 is $160.00 of base charge and lists at the $199.00 minimum; 6.4 kW at $25.00 is also $160.00. The commercial rooftop 60-panel job is $510.00 for 3.83 h and the 100 kW ground mount is $1,500.00 for 11.61 h — every basis clears the $50/hr floor at list price (from $72.17 to $127.55 an hour).</p>
+    <h3>Access height (storey) multiplier</h3>
+    <table class="breakdown">
+      <caption>RATE_TABLE rows 15-17 — height multiplier</caption>
+      <tbody>
+        <tr><td><b>Code</b></td><td><b>Access height (storey)</b></td><td><b>Multiplier</b></td><td><b>Note</b></td></tr>
+          <tr><td>H-01</td><td>1 storey (up to 12 ft)</td><td>×1.00</td><td>Step ladder or reach pole only - no ladder work</td></tr>
+          <tr><td>H-02</td><td>2 storeys (13-24 ft)</td><td>×1.15</td><td>Ladder work - extra setup and spotter</td></tr>
+          <tr><td>H-03</td><td>3 storeys (25 ft+)</td><td>×1.35</td><td>Fall protection and roof anchor required</td></tr>
+      </tbody>
+    </table>
+    <h3>Roof pitch / slope multiplier</h3>
+    <table class="breakdown">
+      <caption>RATE_TABLE rows 21-24 — roof pitch multiplier</caption>
+      <tbody>
+        <tr><td><b>Code</b></td><td><b>Roof pitch / slope</b></td><td><b>Multiplier</b></td><td><b>Note</b></td></tr>
+          <tr><td>P-01</td><td>Flat (0-10 deg)</td><td>×1.00</td><td>Walk-able - no harness needed</td></tr>
+          <tr><td>P-02</td><td>Low pitch (11-25 deg)</td><td>×1.10</td><td>Careful walk - harness on 2nd storey and above</td></tr>
+          <tr><td>P-03</td><td>Steep (26-40 deg)</td><td>×1.25</td><td>Roof harness and anchor required</td></tr>
+          <tr><td>P-04</td><td>Very steep (41+ deg)</td><td>×1.40</td><td>Pro only - roof harness + fall plan</td></tr>
+      </tbody>
+    </table>
+    <h3>Soiling / contamination multiplier</h3>
+    <table class="breakdown">
+      <caption>RATE_TABLE rows 28-32 — soiling multiplier</caption>
+      <tbody>
+        <tr><td><b>Code</b></td><td><b>Soiling level</b></td><td><b>Multiplier</b></td><td><b>Note</b></td></tr>
+          <tr><td>D-01</td><td>Light dust / pollen</td><td>×1.00</td><td>Routine clean - dust film only</td></tr>
+          <tr><td>D-02</td><td>Medium dust</td><td>×1.10</td><td>Visible film, water beads poorly</td></tr>
+          <tr><td>D-03</td><td>Heavy dust</td><td>×1.20</td><td>Second rinse pass</td></tr>
+          <tr><td>D-04</td><td>Bird droppings</td><td>×1.35</td><td>Scrape off, spot treat and rinse</td></tr>
+          <tr><td>D-05</td><td>Moss / lichen</td><td>×1.50</td><td>Non-abrasive scrape and soak - never wire brush</td></tr>
+      </tbody>
+    </table>
+    <h3>Combined multiplier — height × pitch (light dust ×1.00)</h3>
+    <table class="breakdown">
+      <caption>Multiply the height and pitch multipliers, then the soiling multiplier; rounded to 4 decimals here</caption>
+      <tbody>
+        <tr><td><b>Height</b></td><td><b>Flat (0-10 deg) ×1.00</b></td><td><b>Low pitch (11-25 deg) ×1.10</b></td><td><b>Steep (26-40 deg) ×1.25</b></td><td><b>Very steep (41+ deg) ×1.40</b></td></tr>
+          <tr><td>1 storey (up to 12 ft)</td><td>1.0000</td><td>1.1000</td><td>1.2500</td><td>1.4000</td></tr>
+          <tr><td>2 storeys (13-24 ft)</td><td>1.1500</td><td>1.2650</td><td>1.4375</td><td>1.6100</td></tr>
+          <tr><td>3 storeys (25 ft+)</td><td>1.3500</td><td>1.4850</td><td>1.6875</td><td>1.8900</td></tr>
+      </tbody>
+    </table>
+    <p>The same 20 panels on 2 storeys with a low-pitch roof runs from 1.2650 (light dust → $253.00) to 1.8975 (moss / lichen → $379.50). Steep roofs and 3-storey access stack: 3 storeys × very steep is ×1.89 before soiling is even counted.</p>
+    <h3>The same 20 panels at every soiling level (2 storeys, low pitch, quote = list price)</h3>
+    <table class="breakdown">
+      <caption>Soiling level vs combined multiplier, list price, break-even, profit, profit per hour, margin and verdict</caption>
+      <tbody>
+        <tr><td><b>Code</b></td><td><b>Soiling level</b></td><td><b>Soiling multiplier</b></td><td><b>Combined multiplier</b></td><td><b>List price</b></td><td><b>Break-even</b></td><td><b>Profit at list</b></td><td><b>Profit / hour</b></td><td><b>Margin</b></td><td><b>Verdict</b></td><td><b>Note</b></td></tr>
+          <tr><td>D-01</td><td>Light dust / pollen</td><td>×1.00</td><td>1.2650</td><td>$253.00</td><td>$95.14</td><td>$157.86</td><td>$81.79</td><td>62.4%</td><td>At or above target</td><td>Routine clean - dust film only</td></tr>
+          <tr><td>D-02</td><td>Medium dust</td><td>×1.10</td><td>1.3915</td><td>$278.30</td><td>$95.80</td><td>$182.50</td><td>$94.56</td><td>65.6%</td><td>At or above target</td><td>Visible film, water beads poorly</td></tr>
+          <tr><td>D-03</td><td>Heavy dust</td><td>×1.20</td><td>1.5180</td><td>$303.60</td><td>$96.45</td><td>$207.15</td><td>$107.33</td><td>68.2%</td><td>At or above target</td><td>Second rinse pass</td></tr>
+          <tr><td>D-04</td><td>Bird droppings</td><td>×1.35</td><td>1.7078</td><td>$341.55</td><td>$97.44</td><td>$244.11</td><td>$126.48</td><td>71.5%</td><td>At or above target</td><td>Scrape off, spot treat and rinse</td></tr>
+          <tr><td>D-05</td><td>Moss / lichen</td><td>×1.50</td><td>1.8975</td><td>$379.50</td><td>$98.43</td><td>$281.07</td><td>$145.63</td><td>74.1%</td><td>At or above target</td><td>Non-abrasive scrape and soak - never wire brush</td></tr>
+      </tbody>
+    </table>
+    <p class="note">A soiling multiplier is not a discount to skip: bird droppings at ×1.35 add $88.55 to the list price of 20 panels ($341.55 vs $253.00 for light dust) and the same 1.93 labor hours. Moss / lichen at ×1.50 lists at $379.50.</p>
+  </section>
+
+  <section class="section" aria-labelledby="contracts-h">
+    <h2 id="contracts-h">Recurring contracts — Twice a year, Tri-annual, Quarterly and Monthly (MRR &amp; annual value)</h2>
+    <p>The CONTRACTS tab lists each recurring contract with its service plan. MRR = price per visit × visits per year ÷ 12; annual contract value = price per visit × visits per year. Only Active contracts count toward MRR — Paused and Lost contracts stay in the book.</p>
+    <table class="breakdown">
+      <caption>CONTRACTS (A36) — 12 contracts · Active 10 · Paused 1 · Lost 1 · MRR $1,312.75/mo · ARR $15,753.00</caption>
+      <tbody>
+        <tr><td><b>Contract #</b></td><td><b>Client</b></td><td><b>Type</b></td><td><b>Service plan</b></td><td><b>Visits / yr</b></td><td><b>Price / visit</b></td><td><b>MRR</b></td><td><b>Annual value</b></td><td><b>Next visit</b></td><td><b>Status</b></td></tr>
+          <tr><td>CT-201</td><td>Nguyen Family</td><td>Residential</td><td>Quarterly (4 visits)</td><td>4</td><td>$188.60</td><td>$62.87</td><td>$754.40</td><td>2027-11-03</td><td>Active</td></tr>
+          <tr><td>CT-202</td><td>Patel, Anika</td><td>Residential</td><td>Twice a year (2 visits)</td><td>2</td><td>$350.00</td><td>$58.33</td><td>$700.00</td><td>2028-01-07</td><td>Active</td></tr>
+          <tr><td>CT-203</td><td>Bayside Plaza</td><td>Commercial</td><td>Quarterly (4 visits)</td><td>4</td><td>$544.50</td><td>$181.50</td><td>$2,178.00</td><td>2027-11-02</td><td>Active</td></tr>
+          <tr><td>CT-204</td><td>Sterling, Marcus</td><td>Residential</td><td>Tri-annual (3 visits)</td><td>3</td><td>$323.40</td><td>$80.85</td><td>$970.20</td><td>2027-11-19</td><td>Active</td></tr>
+          <tr><td>CT-205</td><td>Summit Dental</td><td>Commercial</td><td>Monthly (12 visits)</td><td>12</td><td>$217.80</td><td>$217.80</td><td>$2,613.60</td><td>2027-09-05</td><td>Active</td></tr>
+          <tr><td>CT-206</td><td>Harbor View HOA</td><td>Commercial</td><td>Quarterly (4 visits)</td><td>4</td><td>$331.05</td><td>$110.35</td><td>$1,324.20</td><td>2027-11-09</td><td>Active</td></tr>
+          <tr><td>CT-207</td><td>Green Valley Farm</td><td>Commercial</td><td>Tri-annual (3 visits)</td><td>3</td><td>$972.00</td><td>$243.00</td><td>$2,916.00</td><td>2027-11-13</td><td>Active</td></tr>
+          <tr><td>CT-208</td><td>Willow Creek Bakery</td><td>Commercial</td><td>Quarterly (4 visits)</td><td>4</td><td>$92.40</td><td>$30.80</td><td>$369.60</td><td>2027-10-17</td><td>Active</td></tr>
+          <tr><td>CT-209</td><td>Oakwood Apartments</td><td>Commercial</td><td>Quarterly (4 visits)</td><td>4</td><td>$618.75</td><td>$206.25</td><td>$2,475.00</td><td>2027-11-21</td><td>Active</td></tr>
+          <tr><td>CT-210</td><td>Hilltop HOA</td><td>Commercial</td><td>Quarterly (4 visits)</td><td>4</td><td>$363.00</td><td>$121.00</td><td>$1,452.00</td><td>2027-11-25</td><td>Active</td></tr>
+          <tr><td>CT-211</td><td>Bayside Florist</td><td>Commercial</td><td>Quarterly (4 visits)</td><td>4</td><td>$110.00</td><td>—</td><td>—</td><td>2027-08-11</td><td>Paused</td></tr>
+          <tr><td>CT-212</td><td>Old Mill Storage</td><td>Commercial</td><td>Quarterly (4 visits)</td><td>4</td><td>$148.50</td><td>—</td><td>—</td><td>2027-10-15</td><td>Lost</td></tr>
+      </tbody>
+    </table>
+    <table class="breakdown">
+      <caption>Active contracts by plan — active contracts, visits per year, average price per visit and MRR</caption>
+      <tbody>
+        <tr><td><b>Code</b></td><td><b>Plan</b></td><td><b>Visits / yr</b></td><td><b>Spacing (months)</b></td><td><b>Active contracts</b></td><td><b>Avg price / visit</b></td><td><b>MRR</b></td></tr>
+          <tr><td>F-01</td><td>Twice a year (2 visits)</td><td>2</td><td>6</td><td>1</td><td>$350.00</td><td>$58.33</td></tr>
+          <tr><td>F-02</td><td>Tri-annual (3 visits)</td><td>3</td><td>4</td><td>2</td><td>$647.70</td><td>$323.85</td></tr>
+          <tr><td>F-03</td><td>Quarterly (4 visits)</td><td>4</td><td>3</td><td>6</td><td>$356.38</td><td>$712.77</td></tr>
+          <tr><td>F-04</td><td>Monthly (12 visits)</td><td>12</td><td>1</td><td>1</td><td>$217.80</td><td>$217.80</td></tr>
+      </tbody>
+    </table>
+    <p class="note">The example contract book: 10 active contracts — 6 Quarterly ($712.77 a month), 2 Tri-annual ($323.85), 1 Twice a year ($58.33) and 1 Monthly ($217.80) = <b>$1,312.75 a month and $15,753.00 a year</b>. The top contract is Green Valley Farm at $243.00 a month ($972.00 a visit, tri-annual). CT-211 Bayside Florist (Paused) and CT-212 Old Mill Storage (Lost) are kept in the book but add nothing to MRR.</p>
+  </section>
+
+  <section class="section" aria-labelledby="months-h">
+    <h2 id="months-h">Sample months — SkyClear Solar Wash, July–August 2027 (JOBS &amp; ANNUAL tabs)</h2>
+    <p>The JOBS tab logs one row per job — pricing basis, units, height, pitch, soiling, miles, hours, discount and status — and costs it with the same math. Recognized revenue counts a completed job at its job price and a cancelled-deposit-kept job at the deposit kept; costs count on completed jobs only. Overhead comes from the EXPENSES tab by month.</p>
+    <table class="breakdown">
+      <caption>ANNUAL — monthly P&amp;L: jobs completed, revenue, recurring revenue, labor + equipment, drive, DI water, card fees, overhead, net profit, margin, profit per hour and DI water gallons</caption>
+      <tbody>
+        <tr><td><b>Month</b></td><td><b>Jobs</b></td><td><b>Job revenue</b></td><td><b>Recurring revenue</b></td><td><b>Labor + equip</b></td><td><b>Drive</b></td><td><b>DI water</b></td><td><b>Card fees</b></td><td><b>Overhead</b></td><td><b>Net profit</b></td><td><b>Margin</b></td><td><b>Profit / hour</b></td><td><b>DI water (gal)</b></td></tr>
+          <tr><td>July 2027</td><td>15</td><td>$5,909.54</td><td>$3,776.40</td><td>$1,715.20</td><td>$148.20</td><td>$19.76</td><td>$152.08</td><td>$2,159.00</td><td>$1,715.30</td><td>29.0%</td><td>$40.00</td><td>329.6</td></tr>
+          <tr><td>August 2027</td><td>13</td><td>$4,789.27</td><td>$3,526.40</td><td>$1,589.20</td><td>$131.95</td><td>$19.68</td><td>$124.51</td><td>$2,009.00</td><td>$914.93</td><td>19.1%</td><td>$23.03</td><td>328.0</td></tr>
+          <tr><td><b>YTD</b></td><td><b>28</b></td><td><b>$10,698.81</b></td><td><b>$7,302.80</b></td><td><b>$3,304.40</b></td><td><b>$280.15</b></td><td><b>$39.44</b></td><td><b>$276.59</b></td><td><b>$4,168.00</b></td><td><b>$2,630.23</b></td><td><b>24.6%</b></td><td><b>$31.84</b></td><td><b>657.6</b></td></tr>
+      </tbody>
+    </table>
+    <p>July earned $1,715.30 on $5,909.54 of revenue (29.0%, $40.00 a labor hour) with $3,776.40 from contract visits; one job came in under the $50/hr floor — J-615 $38.72. August earned $914.93 (19.1%, $23.03/h) — J-626 at $46.14 an hour after a $250 volume discount and J-625 a free re-clean at −$98.00. Year to date: $10,698.81 of revenue ($7,302.80 from recurring contracts), $2,630.23 of net profit (24.6%, $31.84/h), a 25% tax set-aside of $657.56 and $1,972.67 after tax. 28 jobs were completed and 657.6 gal of DI water was used over the two months. The INVOICES tab shows 22 invoices billed at $9,128.74, $7,598.38 received and $1,530.36 still open.</p>
+  </section>
+
+  <section class="section" aria-labelledby="sens-h">
+    <h2 id="sens-h">Quote, units, extra hours and target margin sensitivity</h2>
+    <p>Hold the costs at the default and change only your quote. Card fees are 2.6% of the quote, so the break-even moves slightly with the price:</p>
+    <table class="breakdown">
+      <caption>Your quote vs card fees, break-even, profit, margin, profit per hour and verdict</caption>
+      <tbody>
+        <tr><td><b>Your quote</b></td><td><b>Card fees</b></td><td><b>Break-even cost</b></td><td><b>Profit</b></td><td><b>Margin</b></td><td><b>Profit / hour</b></td><td><b>Verdict</b></td></tr>
+          <tr><td>$150.00</td><td>$3.90</td><td>$92.46</td><td>$57.54</td><td>38.4%</td><td>$29.81</td><td>Low profit per hour</td></tr>
+          <tr><td>$199.00</td><td>$5.17</td><td>$93.73</td><td>$105.27</td><td>52.9%</td><td>$54.54</td><td>At or above target</td></tr>
+          <tr><td>$250.00</td><td>$6.50</td><td>$95.06</td><td>$154.94</td><td>62.0%</td><td>$80.28</td><td>At or above target</td></tr>
+          <tr><td>$330.00</td><td>$8.58</td><td>$97.14</td><td>$232.86</td><td>70.6%</td><td>$120.65</td><td>At or above target</td></tr>
+          <tr><td>$342.00</td><td>$8.89</td><td>$97.45</td><td>$244.55</td><td>71.5%</td><td>$126.71</td><td>At or above target</td></tr>
+          <tr><td>$420.00</td><td>$10.92</td><td>$99.48</td><td>$320.52</td><td>76.3%</td><td>$166.07</td><td>At or above target</td></tr>
+          <tr><td>$550.00</td><td>$14.30</td><td>$102.86</td><td>$447.14</td><td>81.3%</td><td>$231.68</td><td>At or above target</td></tr>
+      </tbody>
+    </table>
+    <p>A $150 quote earns $29.81 an hour — under the $50 minimum → Low profit per hour. At the $165 recommended quote the margin is 43.7% but profit per hour is $37.38 — under the $50 minimum → Low profit per hour. From the $199 minimum up the estimate reads At or above target: the $330 quote earns $232.86 and $120.65 an hour.</p>
+    <p>Now change only the units (Residential - per panel, default 2 storeys, low pitch, bird droppings, quote = list price):</p>
+    <table class="breakdown">
+      <caption>Units vs base charge, list charge, list price, minimum charged, labor hours, DI water, break-even, profit, profit per hour, margin and verdict</caption>
+      <tbody>
+        <tr><td><b>Units</b></td><td><b>Base charge</b></td><td><b>List charge</b></td><td><b>List price</b></td><td><b>Min. charged?</b></td><td><b>Hours</b></td><td><b>DI water (gal)</b></td><td><b>Break-even</b></td><td><b>Profit</b></td><td><b>Profit / hr</b></td><td><b>Margin · verdict</b></td></tr>
+          <tr><td>8</td><td>$80.00</td><td>$136.62</td><td>$199.00</td><td>Yes</td><td>1.07</td><td>6.4</td><td>$58.75</td><td>$140.25</td><td>$131.07</td><td>70.5% · At or above target</td></tr>
+          <tr><td>12</td><td>$120.00</td><td>$204.93</td><td>$204.93</td><td>No</td><td>1.36</td><td>9.6</td><td>$70.71</td><td>$134.22</td><td>$98.69</td><td>65.5% · At or above target</td></tr>
+          <tr><td>16</td><td>$160.00</td><td>$273.24</td><td>$273.24</td><td>No</td><td>1.64</td><td>12.8</td><td>$83.87</td><td>$189.37</td><td>$115.47</td><td>69.3% · At or above target</td></tr>
+          <tr><td>20</td><td>$200.00</td><td>$341.55</td><td>$341.55</td><td>No</td><td>1.93</td><td>16.0</td><td>$97.44</td><td>$244.11</td><td>$126.48</td><td>71.5% · At or above target</td></tr>
+          <tr><td>24</td><td>$240.00</td><td>$409.86</td><td>$409.86</td><td>No</td><td>2.21</td><td>19.2</td><td>$110.61</td><td>$299.25</td><td>$135.41</td><td>73.0% · At or above target</td></tr>
+          <tr><td>32</td><td>$320.00</td><td>$546.48</td><td>$546.48</td><td>No</td><td>2.79</td><td>25.6</td><td>$137.75</td><td>$408.73</td><td>$146.50</td><td>74.8% · At or above target</td></tr>
+      </tbody>
+    </table>
+    <p>Eight panels at $10.00 is $80.00 × 1.70775 = $136.62 of list charge and lands on the $199.00 minimum charge — and still earns $131.07 an hour. From 12 panels up the list charge clears the minimum; 32 panels list at $546.48 and earn $408.73 ($146.50/h).</p>
+    <p>Now change only the extra on-site hours on the default job:</p>
+    <table class="breakdown">
+      <caption>Extra on-site hours vs labor hours, labor + equipment, break-even, profit, profit per hour, margin and verdict ($330 quote)</caption>
+      <tbody>
+        <tr><td><b>Extra hours</b></td><td><b>Labor hours</b></td><td><b>Labor + equipment</b></td><td><b>Break-even cost</b></td><td><b>Profit</b></td><td><b>Profit / hour</b></td><td><b>Margin</b></td><td><b>Verdict</b></td></tr>
+          <tr><td>0.0 h</td><td>1.93</td><td>$77.20</td><td>$97.14</td><td>$232.86</td><td>$120.65</td><td>70.6%</td><td>At or above target</td></tr>
+          <tr><td>0.5 h</td><td>2.43</td><td>$97.20</td><td>$117.14</td><td>$212.86</td><td>$87.60</td><td>64.5%</td><td>At or above target</td></tr>
+          <tr><td>1.0 h</td><td>2.93</td><td>$117.20</td><td>$137.14</td><td>$192.86</td><td>$65.82</td><td>58.4%</td><td>At or above target</td></tr>
+          <tr><td>1.5 h</td><td>3.43</td><td>$137.20</td><td>$157.14</td><td>$172.86</td><td>$50.40</td><td>52.4%</td><td>At or above target</td></tr>
+          <tr><td>2.0 h</td><td>3.93</td><td>$157.20</td><td>$177.14</td><td>$152.86</td><td>$38.90</td><td>46.3%</td><td>Low profit per hour</td></tr>
+      </tbody>
+    </table>
+    <p>Each extra hour costs $40.00 of labor + equipment; at 1.5 extra hours the job still earns $50.40 an hour, and at 2.0 extra hours it drops to $38.90 — Low profit per hour. A solar job is short: a bird-droppings array that takes two extra hours needs a re-quote.</p>
+    <p>And change only the target profit margin:</p>
+    <table class="breakdown">
+      <caption>Target margin vs recommended quote, gap to your $330 quote, margin at $330, profit per hour and verdict</caption>
+      <tbody>
+        <tr><td><b>Target margin</b></td><td><b>Recommended quote</b></td><td><b>Gap vs $330 quote</b></td><td><b>Margin at $330</b></td><td><b>Profit / hour</b></td><td><b>Verdict at $330</b></td></tr>
+          <tr><td>25%</td><td>$130</td><td>+$200.00</td><td>70.6%</td><td>$120.65</td><td>At or above target</td></tr>
+          <tr><td>30%</td><td>$140</td><td>+$190.00</td><td>70.6%</td><td>$120.65</td><td>At or above target</td></tr>
+          <tr><td>35%</td><td>$150</td><td>+$180.00</td><td>70.6%</td><td>$120.65</td><td>At or above target</td></tr>
+          <tr><td>40%</td><td>$165</td><td>+$165.00</td><td>70.6%</td><td>$120.65</td><td>At or above target</td></tr>
+          <tr><td>45%</td><td>$180</td><td>+$150.00</td><td>70.6%</td><td>$120.65</td><td>At or above target</td></tr>
+          <tr><td>50%</td><td>$195</td><td>+$135.00</td><td>70.6%</td><td>$120.65</td><td>At or above target</td></tr>
+      </tbody>
+    </table>
+    <p class="note">The recommended quote uses the break-even at the quote shown; the margin and verdict columns hold your $330 quote. At a 25% target the floor is $130; at 50% it is $195 — still far under the $330 quote and a 70.6% margin.</p>
+  </section>
+
+  <section class="section" aria-labelledby="faq-h">
+    <h2 id="faq-h">Solar panel cleaning pricing, multipliers and contract MRR FAQ</h2>
+    <details>
+      <summary>How do I price a solar panel cleaning job?</summary>
+      <p>Pick the pricing basis on the rate table — Residential per panel $10.00, Residential per kW (DC) $25.00, Commercial rooftop per panel $8.50, Commercial rooftop per kW $21.25, Ground mount per kW $15.00, Carport per panel $8.00 or Inspection & panel report $99.00 per array. Base charge = units × price per unit: 20 panels × $10.00 = $200.00. Then multiply by the height, pitch and soiling multipliers: 1.15 × 1.10 × 1.35 = 1.70775, so $200.00 × 1.70775 = $341.55 of list charge and list price.</p>
+    </details>
+    <details>
+      <summary>How do the height, pitch and soiling multipliers work?</summary>
+      <p>Height: 1 storey ×1.00, 2 storeys ×1.15, 3 storeys ×1.35. Roof pitch: flat (0-10 deg) ×1.00, low pitch (11-25 deg) ×1.10, steep (26-40 deg) ×1.25, very steep (41+ deg) ×1.40. Soiling: light dust / pollen ×1.00, medium dust ×1.10, heavy dust ×1.20, bird droppings ×1.35, moss / lichen ×1.50. The combined multiplier is height × pitch × soiling rounded to 6 decimals — on the default job 1.15 × 1.10 × 1.35 = 1.70775.</p>
+    </details>
+    <details>
+      <summary>How are labor hours, DI water and break-even calculated?</summary>
+      <p>Labor hours = units ÷ production + setup & travel + extra hours: 20 ÷ 14 + 0.50 = 1.93 h. DI water = units × water per unit: 20 × 0.8 = 16.0 gal, and DI water & filter cost = 16.0 gal × $0.06 = $0.96. Labor + equipment = 1.93 h × ($26 + $14 = $40) = $77.20; drive = 16 mi × $0.65 = $10.40; card fees = $330.00 × 2.6% = $8.58 → BREAK-EVEN COST $97.14.</p>
+    </details>
+    <details>
+      <summary>How are the recommended quote, profit per hour and verdict calculated?</summary>
+      <p>RECOMMENDED QUOTE = break-even ÷ (1 − 40% target), rounded up to $5 = $165. PROFIT = $330.00 − $97.14 = $232.86; PROFIT PER HOUR = $232.86 ÷ 1.93 h = $120.65; margin = 70.6%. Deposit 30% = $99.00, balance $231.00, 25% tax set-aside $58.22 and $174.64 after tax. The verdict reads Below break-even when profit ≤ 0, then Low profit per hour under the $50 minimum, then Below target margin under 40%, otherwise At or above target.</p>
+    </details>
+    <details>
+      <summary>How does the minimum charge change the list price?</summary>
+      <p>LIST PRICE is the greater of the list charge (base × combined multiplier) and the $199 minimum charge. On the default job the $341.55 list charge is above the minimum, so the list price is $341.55 — the $330.00 quote sits $11.55 below it. Small jobs land on the minimum: a 12-panel carport at $8.00 on 1 storey, flat, light dust is $96.00 of base charge and list charge and lists at $199.00.</p>
+    </details>
+    <details>
+      <summary>How do recurring solar contracts (MRR and annual value) work?</summary>
+      <p>The CONTRACTS tab lists each recurring contract with its service plan — Twice a year (2 visits), Tri-annual (3 visits), Quarterly (4 visits) or Monthly (12 visits). MRR = price per visit × visits per year ÷ 12; annual contract value = price per visit × visits per year. Only Active contracts count: the sample book has 10 active contracts — 6 Quarterly, 2 Tri-annual, 1 Twice a year and 1 Monthly — carrying $1,312.75 a month and $15,753.00 a year. The top contract is Green Valley Farm at $243.00 a month ($972.00 a visit, tri-annual).</p>
+    </details>
+    <details>
+      <summary>What do the sample months show?</summary>
+      <p>SkyClear Solar Wash's sample year: July earned $1,715.30 (29.0%, $40.00 a labor hour) on $5,909.54 of revenue with $3,776.40 from contract visits; August earned $914.93 (19.1%, $23.03/h) — J-626 at $46.14 an hour after a $250 volume discount and J-625 a free re-clean at −$98.00. Year to date: $10,698.81 of revenue, $7,302.80 from recurring contracts, $2,630.23 of net profit (24.6%, $31.84/h), a 25% tax set-aside of $657.56 and $1,972.67 after tax.</p>
+    </details>
+    <details>
+      <summary>Is this solar panel cleaning pricing calculator free?</summary>
+      <p>Yes, it is free and there is no sign-up. Everything runs in your browser; nothing you type is sent anywhere or stored on a server. It is a planning estimate — check your own rooftop safety rules, insurance, water access and local tax before you hand a customer a quote.</p>
+    </details>
+  </section>
+
+  <section class="section" aria-labelledby="rel-h">
+    <h2 id="rel-h">More free calculators</h2>
+    <div class="related">
+      <a href="carpet-cleaning-pricing-calculator.html">Carpet &amp; upholstery cleaning pricing calculator</a>
+      <a href="pressure-washing-pricing-calculator.html">Pressure washing &amp; soft wash pricing calculator</a>
+      <a href="window-cleaning-gutter-calculator.html">Window cleaning &amp; gutter service pricing calculator</a>
+      <a href="cleaning-pricing-calculator.html">Cleaning quote calculator</a>
+      <a href="commercial-cleaning-contract-calculator.html">Commercial cleaning contract &amp; MRR calculator</a>
+      <a href="pet-grooming-pricing-calculator.html">Pet grooming pricing calculator</a>
+      <a href="mobile-beauty-pricing-calculator.html">Mobile beauty pricing calculator</a>
+      <a href="handyman-estimate-calculator.html">Handyman estimate calculator</a>
+      <a href="airbnb-profit-calculator.html">Airbnb profit calculator</a>
+      <a href="airbnb-str-profit-calculator.html">Airbnb STR payout &amp; NOI calculator</a>
+      <a href="lawn-care-pricing-calculator.html">Lawn care quote calculator</a>
+      <a href="landscaping-pricing-calculator.html">Landscaping quote &amp; MRR calculator</a>
+      <a href="mobile-detailing-pricing-calculator.html">Mobile detailing pricing calculator</a>
+      <a href="auto-detailing-pricing-calculator.html">Auto detailing &amp; ceramic coating pricing calculator</a>
+      <a href="painting-estimate-calculator.html">Painting estimate calculator</a>
+      <a href="painting-bid-calculator.html">Painting bid &amp; gallon cost calculator</a>
+      <a href="wedding-planner-pricing-calculator.html">Wedding planner fee calculator</a>
+      <a href="photographer-pricing-calculator.html">Photographer pricing calculator</a>
+      <a href="bakery-pricing-calculator.html">Bakery pricing calculator</a>
+      <a href="fitness-coach-pricing-calculator.html">Personal trainer pricing calculator</a>
+      <a href="quarterly-tax-calculator.html">Quarterly tax set-aside calculator</a>
+      <a href="realtor-commission-tax-calculator.html">Real estate commission &amp; tax calculator</a>
+      <a href="invoice-estimate-generator.html">Invoice &amp; estimate generator</a>
+      <a href="hvac-pricing-calculator.html">HVAC job costing calculator</a>
+      <a href="roofing-bid-calculator.html">Roofing bid calculator</a>
+      <a href="plumbing-pricing-calculator.html">Plumbing job costing calculator</a>
+      <a href="electrical-bid-calculator.html">Electrical bid calculator</a>
+      <a href="food-truck-pricing-calculator.html">Food truck menu &amp; event profit calculator</a>
+      <a href="pet-sitting-pricing-calculator.html">Pet sitting &amp; dog walking pricing calculator</a>
+      <a href="mobile-dj-pricing-calculator.html">Mobile DJ &amp; event quote calculator</a>
+      <a href="pool-service-route-calculator.html">Pool service route &amp; monthly profit calculator</a>
+      <a href="house-flipping-deal-calculator.html">House flipping deal analyzer &amp; 70% rule MAO calculator</a>
+      <a href="wedding-budget-calculator.html">Wedding budget &amp; catering cost per guest calculator</a>
+      <a href="junk-removal-pricing-calculator.html">Junk removal load size &amp; dump fee pricing calculator</a>
+      <a href="tree-service-cost-calculator.html">Tree service job costing &amp; equipment rate calculator</a>
+      <a href="auto-repair-estimate-calculator.html">Auto repair flat-rate labor &amp; parts markup calculator</a>
+      <a href="moving-cost-estimate-calculator.html">Moving company local &amp; long-distance estimate calculator</a>
+      <a href="./">All calculators</a>
+    </div>
+  </section>
+</main>
+<footer class="site">
+  <div class="fwrap">
+    <p><b>Small Biz Pricing Tools</b> by <a href="https://ledgerkitdesign.gumroad.com" target="_blank" rel="noopener">LedgerKitDesign</a> · Free calculators for planning only — estimates, not tax, legal or accounting advice.</p>
+    <p>© 2026 LedgerKitDesign.</p>
+  </div>
+</footer>
+<script>
+(function(){
+  var $ = function(id){ return document.getElementById(id); };
+  var usd2 = function(n){ var v = Math.round((Math.abs(n) + 1e-9) * 100) / 100; return (n < 0 ? '−$' : '$') + v.toLocaleString('en-US', {minimumFractionDigits:2, maximumFractionDigits:2}); };
+  var pctStr = function(x, d){ return (x * 100).toFixed(d === undefined ? 1 : d).replace('-', '−') + '%'; };
+  var trimNum = function(n){ return (Math.round(n * 100) / 100).toLocaleString('en-US'); };
+  var dec2 = function(n){ return (Math.round(n * 100) / 100).toLocaleString('en-US', {minimumFractionDigits:2, maximumFractionDigits:2}); };
+  var dec1 = function(n){ return (Math.round(n * 10) / 10).toLocaleString('en-US', {minimumFractionDigits:1, maximumFractionDigits:1}); };
+  var dec4 = function(n){ return (Math.round(n * 10000) / 10000).toLocaleString('en-US', {minimumFractionDigits:4, maximumFractionDigits:4}); };
+  var signed = function(n){ return (n < 0 ? '−$' : '+$') + Math.abs(n).toLocaleString('en-US', {minimumFractionDigits:2, maximumFractionDigits:2}); };
+
+  /* ==CALC-START== */
+  var SP_SERVICES = {"Residential - per panel": {"unit": "Per panel", "price": 10.0, "prod": 14, "water": 0.8, "code": "S-01"}, "Residential - per kW (DC)": {"unit": "Per kW", "price": 25.0, "prod": 5.6, "water": 2.0, "code": "S-02"}, "Commercial rooftop - per panel": {"unit": "Per panel", "price": 8.5, "prod": 18, "water": 0.6, "code": "S-03"}, "Commercial rooftop - per kW (DC)": {"unit": "Per kW", "price": 21.25, "prod": 7.2, "water": 1.5, "code": "S-04"}, "Ground mount / solar farm - per kW": {"unit": "Per kW", "price": 15.0, "prod": 9.0, "water": 1.2, "code": "S-05"}, "Carport / patio canopy - per panel": {"unit": "Per panel", "price": 8.0, "prod": 20, "water": 0.6, "code": "S-06"}, "Inspection & panel report - per array": {"unit": "Per array", "price": 99.0, "prod": 1.0, "water": 0.0, "code": "S-07"}};
+  var SP_HEIGHTS = {"1 storey (up to 12 ft)": {"mult": 1.0, "code": "H-01"}, "2 storeys (13-24 ft)": {"mult": 1.15, "code": "H-02"}, "3 storeys (25 ft+)": {"mult": 1.35, "code": "H-03"}};
+  var SP_PITCHES = {"Flat (0-10 deg)": {"mult": 1.0, "code": "P-01"}, "Low pitch (11-25 deg)": {"mult": 1.1, "code": "P-02"}, "Steep (26-40 deg)": {"mult": 1.25, "code": "P-03"}, "Very steep (41+ deg)": {"mult": 1.4, "code": "P-04"}};
+  var SP_SOILS = {"Light dust / pollen": {"mult": 1.0, "code": "D-01"}, "Medium dust": {"mult": 1.1, "code": "D-02"}, "Heavy dust": {"mult": 1.2, "code": "D-03"}, "Bird droppings": {"mult": 1.35, "code": "D-04"}, "Moss / lichen": {"mult": 1.5, "code": "D-05"}};
+  var SP_LIMITS = {"units": [0.0, 5000.0], "miles": [0.0, 5000.0], "setupHours": [0.0, 24.0], "extraHours": [0.0, 24.0], "quote": [0.0, 100000.0], "techCost": [0.0, 500.0], "equipCost": [0.0, 500.0], "driveMi": [0.0, 50.0], "targetMarginPct": [0.0, 90.0], "cardPct": [0.0, 20.0], "depositPct": [0.0, 100.0], "taxPct": [0.0, 60.0], "diPrice": [0.0, 5.0], "minCharge": [0.0, 5000.0], "minPph": [0.0, 2000.0]};
+  var SP_DEFAULTS = { pricingBasis: 'Residential - per panel', units: 20, height: '2 storeys (13-24 ft)', pitch: 'Low pitch (11-25 deg)', soiling: 'Bird droppings', miles: 16, setupHours: 0.5, extraHours: 0, quote: 330, techCost: 26, equipCost: 14, driveMi: 0.65, targetMarginPct: 40, cardPct: 2.6, depositPct: 30, taxPct: 25, diPrice: 0.06, minCharge: 199, minPph: 50 };
+
+  function round2(n){ return Math.round((n + Number.EPSILON) * 100) / 100; }
+  function round6(n){ return Math.round((n + Number.EPSILON) * 1e6) / 1e6; }
+  function round1(n){ return Math.round((n + Number.EPSILON) * 10) / 10; }
+  function clampNum(v, lo, hi){ v = Number(v); if (!isFinite(v)) { v = 0; } return Math.min(hi, Math.max(lo, v)); }
+
+  function calcSolar(p) {
+    p = p || {};
+    var basisName = (p.pricingBasis === undefined) ? SP_DEFAULTS.pricingBasis : String(p.pricingBasis);
+    if (!SP_SERVICES[basisName]) { basisName = SP_DEFAULTS.pricingBasis; }
+    var s = SP_SERVICES[basisName];
+    var heightName = (p.height === undefined) ? SP_DEFAULTS.height : String(p.height);
+    if (!SP_HEIGHTS[heightName]) { heightName = SP_DEFAULTS.height; }
+    var pitchName = (p.pitch === undefined) ? SP_DEFAULTS.pitch : String(p.pitch);
+    if (!SP_PITCHES[pitchName]) { pitchName = SP_DEFAULTS.pitch; }
+    var soilName = (p.soiling === undefined) ? SP_DEFAULTS.soiling : String(p.soiling);
+    if (!SP_SOILS[soilName]) { soilName = SP_DEFAULTS.soiling; }
+    var hm = SP_HEIGHTS[heightName], pm = SP_PITCHES[pitchName], sm = SP_SOILS[soilName];
+
+    var D = {};
+    D.units = clampNum(p.units === undefined ? SP_DEFAULTS.units : p.units, SP_LIMITS.units[0], SP_LIMITS.units[1]);
+    D.miles = clampNum(p.miles === undefined ? SP_DEFAULTS.miles : p.miles, SP_LIMITS.miles[0], SP_LIMITS.miles[1]);
+    D.setupHours = clampNum(p.setupHours === undefined ? SP_DEFAULTS.setupHours : p.setupHours, SP_LIMITS.setupHours[0], SP_LIMITS.setupHours[1]);
+    D.extraHours = clampNum(p.extraHours === undefined ? SP_DEFAULTS.extraHours : p.extraHours, SP_LIMITS.extraHours[0], SP_LIMITS.extraHours[1]);
+    D.quote = clampNum(p.quote === undefined ? SP_DEFAULTS.quote : p.quote, SP_LIMITS.quote[0], SP_LIMITS.quote[1]);
+    D.techCost = clampNum(p.techCost === undefined ? SP_DEFAULTS.techCost : p.techCost, SP_LIMITS.techCost[0], SP_LIMITS.techCost[1]);
+    D.equipCost = clampNum(p.equipCost === undefined ? SP_DEFAULTS.equipCost : p.equipCost, SP_LIMITS.equipCost[0], SP_LIMITS.equipCost[1]);
+    D.driveMi = clampNum(p.driveMi === undefined ? SP_DEFAULTS.driveMi : p.driveMi, SP_LIMITS.driveMi[0], SP_LIMITS.driveMi[1]);
+    D.targetMarginPct = clampNum(p.targetMarginPct === undefined ? SP_DEFAULTS.targetMarginPct : p.targetMarginPct, SP_LIMITS.targetMarginPct[0], SP_LIMITS.targetMarginPct[1]);
+    D.cardPct = clampNum(p.cardPct === undefined ? SP_DEFAULTS.cardPct : p.cardPct, SP_LIMITS.cardPct[0], SP_LIMITS.cardPct[1]);
+    D.depositPct = clampNum(p.depositPct === undefined ? SP_DEFAULTS.depositPct : p.depositPct, SP_LIMITS.depositPct[0], SP_LIMITS.depositPct[1]);
+    D.taxPct = clampNum(p.taxPct === undefined ? SP_DEFAULTS.taxPct : p.taxPct, SP_LIMITS.taxPct[0], SP_LIMITS.taxPct[1]);
+    D.diPrice = clampNum(p.diPrice === undefined ? SP_DEFAULTS.diPrice : p.diPrice, SP_LIMITS.diPrice[0], SP_LIMITS.diPrice[1]);
+    D.minCharge = clampNum(p.minCharge === undefined ? SP_DEFAULTS.minCharge : p.minCharge, SP_LIMITS.minCharge[0], SP_LIMITS.minCharge[1]);
+    D.minPph = clampNum(p.minPph === undefined ? SP_DEFAULTS.minPph : p.minPph, SP_LIMITS.minPph[0], SP_LIMITS.minPph[1]);
+
+    var baseCharge = round2(D.units * s.price);
+    var combinedMult = round6(hm.mult * pm.mult * sm.mult);
+    var listCharge = round2(baseCharge * combinedMult);
+    var listPrice = round2(Math.max(listCharge, D.minCharge));
+    var minChargeApplied = listCharge < D.minCharge;
+    var diGallons = round1(D.units * s.water);
+    var diCost = round2(diGallons * D.diPrice);
+    var laborHours = round2((s.prod > 0 ? D.units / s.prod : 0) + D.setupHours + D.extraHours);
+    var laborEquipCost = round2(laborHours * (D.techCost + D.equipCost));
+    var driveCost = round2(D.miles * D.driveMi);
+    var cardFees = round2(D.quote * D.cardPct / 100);
+    var breakEven = round2(laborEquipCost + driveCost + diCost + cardFees);
+    var denom = 1 - D.targetMarginPct / 100;
+    var recommendedQuote = denom > 0 ? Math.ceil(breakEven / denom / 5 - 1e-9) * 5 : 0;
+    var profit = round2(D.quote - breakEven);
+    var profitPerHour = laborHours > 0 ? profit / laborHours : 0;
+    var margin = D.quote > 0 ? profit / D.quote : 0;
+    var gap = round2(D.quote - recommendedQuote);
+    var gapVsList = round2(D.quote - listPrice);
+    var deposit = round2(D.quote * D.depositPct / 100);
+    var balance = round2(D.quote - deposit);
+    var taxSetAside = round2(Math.max(0, profit) * D.taxPct / 100);
+    var afterTax = round2(profit - taxSetAside);
+    var verdict = profit <= 0 ? 'Below break-even' : (profitPerHour < D.minPph ? 'Low profit per hour' : (margin * 100 < D.targetMarginPct ? 'Below target margin' : 'At or above target'));
+
+    return {
+      pricingBasis: basisName, basisCode: s.code, unit: s.unit, pricePerUnit: s.price, production: s.prod,
+      waterPerUnit: s.water, units: D.units, baseCharge: baseCharge, height: heightName, heightCode: hm.code,
+      heightMult: hm.mult, pitch: pitchName, pitchCode: pm.code, pitchMult: pm.mult, soiling: soilName,
+      soilCode: sm.code, soilMult: sm.mult, combinedMult: combinedMult, listCharge: listCharge, listPrice: listPrice,
+      minChargeApplied: minChargeApplied, diGallons: diGallons, diPrice: D.diPrice, diCost: diCost,
+      laborHours: laborHours, laborEquipCost: laborEquipCost, driveCost: driveCost, cardFees: cardFees,
+      breakEven: breakEven, recommendedQuote: recommendedQuote, profit: profit, profitPerHour: profitPerHour,
+      margin: margin, gap: gap, gapVsList: gapVsList, deposit: deposit, balance: balance, taxSetAside: taxSetAside,
+      afterTax: afterTax, verdict: verdict, miles: D.miles, setupHours: D.setupHours, extraHours: D.extraHours,
+      quote: D.quote, techCost: D.techCost, equipCost: D.equipCost, driveMi: D.driveMi,
+      targetMarginPct: D.targetMarginPct, cardPct: D.cardPct, depositPct: D.depositPct, taxPct: D.taxPct,
+      minCharge: D.minCharge, minPph: D.minPph
+    };
+  }
+  /* ==CALC-END== */
+
+  function read() {
+    return {
+      pricingBasis: $('pricingBasis').value, units: $('units').value, height: $('height').value, pitch: $('pitch').value,
+      soiling: $('soiling').value, miles: $('miles').value, setupHours: $('setupHours').value,
+      extraHours: $('extraHours').value, quote: $('quote').value, techCost: $('techCost').value,
+      equipCost: $('equipCost').value, driveMi: $('driveMi').value, targetMarginPct: $('targetMarginPct').value,
+      cardPct: $('cardPct').value, depositPct: $('depositPct').value, taxPct: $('taxPct').value,
+      diPrice: $('diPrice').value, minCharge: $('minCharge').value, minPph: $('minPph').value
+    };
+  }
+
+  function render() {
+    var p = read();
+    var r = calcSolar(p);
+
+    $('pph').textContent = usd2(r.profitPerHour);
+    $('pphNote').textContent = usd2(r.profit) + ' profit ÷ ' + trimNum(r.laborHours) + ' labor hours — ' + pctStr(r.margin, 1) + ' margin on your ' + usd2(r.quote) + ' quote.';
+    $('statusPill').textContent = r.verdict;
+
+    $('dBasisCode').textContent = r.basisCode + ' · from RATE_TABLE';
+    $('rPricingBasis').textContent = r.pricingBasis;
+    $('rUnit').textContent = r.unit;
+    $('rPrice').textContent = usd2(r.pricePerUnit);
+    $('rProd').textContent = dec1(r.production);
+    $('rWater').textContent = dec1(r.waterPerUnit);
+    $('dBase').textContent = trimNum(r.units) + ' × ' + usd2(r.pricePerUnit);
+    $('rBase').textContent = usd2(r.baseCharge);
+    $('dHeight').textContent = r.heightCode + ' · ' + r.height;
+    $('rHeight').textContent = '×' + dec2(r.heightMult);
+    $('dPitch').textContent = r.pitchCode + ' · ' + r.pitch;
+    $('rPitch').textContent = '×' + dec2(r.pitchMult);
+    $('dSoil').textContent = r.soilCode + ' · ' + r.soiling;
+    $('rSoil').textContent = '×' + dec2(r.soilMult);
+    $('dCombined').textContent = dec2(r.heightMult) + ' × ' + dec2(r.pitchMult) + ' × ' + dec2(r.soilMult);
+    $('rCombined').textContent = dec4(r.combinedMult);
+    $('dListCharge').textContent = usd2(r.baseCharge) + ' × ' + dec4(r.combinedMult);
+    $('rListCharge').textContent = usd2(r.listCharge);
+    $('dMinCharge').textContent = 'SETUP minimum ' + usd2(r.minCharge);
+    $('rMinCharge').textContent = r.minChargeApplied ? 'Yes - minimum charge' : 'No - list charge';
+    $('rList').textContent = usd2(r.listPrice);
+    $('dGal').textContent = trimNum(r.units) + ' × ' + dec1(r.waterPerUnit) + ' gal';
+    $('rGal').textContent = dec1(r.diGallons);
+    $('dDiCost').textContent = dec1(r.diGallons) + ' gal × $' + r.diPrice;
+    $('rDiCost').textContent = usd2(r.diCost);
+    $('dLaborHours').textContent = trimNum(r.units) + ' ÷ ' + dec1(r.production) + ' + ' + trimNum(r.setupHours) + ' h + ' + trimNum(r.extraHours) + ' h';
+    $('rLaborHours').textContent = dec2(r.laborHours) + ' h';
+    $('dLaborEquip').textContent = dec2(r.laborHours) + ' h × ' + usd2(r.techCost + r.equipCost);
+    $('rLaborEquip').textContent = usd2(r.laborEquipCost);
+    $('dDrive').textContent = trimNum(r.miles) + ' mi × ' + usd2(r.driveMi);
+    $('rDrive').textContent = usd2(r.driveCost);
+    $('dCard').textContent = usd2(r.quote) + ' × ' + trimNum(r.cardPct) + '%';
+    $('rCard').textContent = usd2(r.cardFees);
+    $('rBreakEven').textContent = usd2(r.breakEven);
+    $('dRec').textContent = 'break-even ÷ (1 − ' + trimNum(r.targetMarginPct) + '%), rounded up to $5';
+    $('rRec').textContent = usd2(r.recommendedQuote);
+    $('rProfit').textContent = usd2(r.profit);
+    $('rProfit').className = r.profit >= 0 ? 'pos' : 'neg';
+    $('dPph').textContent = usd2(r.profit) + ' ÷ ' + trimNum(r.laborHours) + ' labor h';
+    $('rPph').textContent = usd2(r.profitPerHour);
+    $('rPph').className = r.profitPerHour >= 0 ? 'pos' : 'neg';
+    $('rMargin').textContent = r.quote > 0 ? pctStr(r.margin, 1) : '—';
+    $('rGap').textContent = signed(r.gap);
+    $('rGap').className = r.gap >= 0 ? 'pos' : 'neg';
+    $('rGapList').textContent = signed(r.gapVsList);
+    $('rGapList').className = r.gapVsList >= 0 ? 'pos' : 'neg';
+    $('dDeposit').textContent = trimNum(r.depositPct) + '% of the quote';
+    $('rDeposit').textContent = usd2(r.deposit);
+    $('rBalance').textContent = usd2(r.balance);
+    $('dTax').textContent = trimNum(r.taxPct) + '% of profit';
+    $('rTax').textContent = usd2(r.taxSetAside);
+    $('dMinPph').textContent = (r.profit > 0 && r.profitPerHour < r.minPph) ? 'profit per hour under your ' + trimNum(r.minPph) + '/hr minimum' : 'vs your $' + trimNum(r.minPph) + '/hr minimum profit';
+    $('rAfterTax').textContent = usd2(r.afterTax);
+
+    var v = $('verdict');
+    var detail = 'Break-even ' + usd2(r.breakEven) + ', profit ' + usd2(r.profit) + ' (' + pctStr(r.margin, 1) + ', ' + usd2(r.profitPerHour) + ' a labor hour). Recommended quote ' + usd2(r.recommendedQuote) + ' (' + signed(r.gap) + ' vs your quote). List price ' + usd2(r.listPrice) + ' (' + signed(r.gapVsList) + '). Labor hours ' + dec2(r.laborHours) + ' h, DI water ' + dec1(r.diGallons) + ' gal.';
+    if (r.verdict === 'Below break-even') {
+      v.className = 'verdict bad';
+      v.textContent = 'Below break-even — ' + detail;
+    } else if (r.verdict === 'Low profit per hour') {
+      v.className = 'verdict warn';
+      v.textContent = 'Low profit per hour — ' + usd2(r.profitPerHour) + ' an hour is under your $' + trimNum(r.minPph) + '/hr minimum. ' + detail;
+    } else if (r.verdict === 'Below target margin') {
+      v.className = 'verdict warn';
+      v.textContent = 'Below target margin — margin ' + pctStr(r.margin, 1) + ' is under your ' + trimNum(r.targetMarginPct) + '% target. ' + detail;
+    } else {
+      v.className = 'verdict ok';
+      v.textContent = 'At or above target — ' + detail;
+    }
+  }
+
+  ['units','miles','setupHours','extraHours','quote','techCost','equipCost','driveMi','targetMarginPct','cardPct','depositPct','taxPct','diPrice','minCharge','minPph'].forEach(function(id){
+    $(id).addEventListener('input', render);
+    $(id).addEventListener('change', render);
+  });
+  ['pricingBasis','height','pitch','soiling'].forEach(function(id){
+    $(id).addEventListener('change', render);
+  });
+  render();
+})();
+</script>
+</body>
+</html>
