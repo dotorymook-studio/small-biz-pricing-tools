@@ -183,7 +183,7 @@ footer.site{border-top:1px solid var(--line);background:#fff}
   body{background:#fff}
 }
 
-/* Home Trades 4-Pack Bundle — primary upsell (E15~E18 · guides 14~17) */
+/* Home Trades 4-Pack Bundle — primary upsell (guides 14~17) */
 .upsell-trades{background:#E3F3EE;border-color:#B9DED5;border-left:5px solid var(--teal-dark, #226E6B)}
 .upsell-trades b{color:var(--navy, #1B3A5C)}
 
