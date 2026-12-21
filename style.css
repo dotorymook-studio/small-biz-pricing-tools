@@ -226,3 +226,12 @@ button.copy-btn.copy-failed{background:var(--warn);border-color:var(--warn)}
 @media print{
   .ph-strip,.proof-strip,.coupon-bar,.coupon-mini,.product-preview{display:none}
 }
+
+
+/* ==SCENARIO-156== Small / Standard / Premium scenario table (Track E 6 high-demand calculators) */
+.scenario-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:10px 0 0}
+table.breakdown.scenario{min-width:780px;margin-top:0}
+table.breakdown.scenario tr:first-child td{font-size:12px;font-weight:800;color:var(--navy);border-bottom:2px solid var(--navy)}
+table.breakdown.scenario td:nth-child(2){text-align:left;font-size:13px;color:var(--muted);min-width:220px}
+table.breakdown.scenario td:first-child{white-space:nowrap}
+@media print{.scenario-wrap{overflow:visible}table.breakdown.scenario{min-width:0}}
