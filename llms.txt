@@ -2,16 +2,18 @@
 
 > Small Biz Pricing Tools is a free library of 38 pricing, profit, tax and invoice calculators plus 37 in-depth pricing guides for US service businesses (cleaning, pet grooming, handyman, HVAC, roofing, plumbing, electrical, landscaping, auto detailing, painting, food truck, pool service, junk removal, tree service, auto repair, moving, pressure washing, window cleaning, carpet cleaning, solar panel cleaning and more) and households (wedding budget, rentals, freelancers). No account, no card, no data sent — all math runs in the browser. Published by LedgerKitDesign.
 
-Key facts (as of 2026-12-20):
+Key facts (as of 2026-12-21):
 
 - Main hub: https://dotorymook-studio.github.io/small-biz-pricing-tools/
 - Guides hub: https://dotorymook-studio.github.io/small-biz-pricing-tools/guides/
 - Calculators: 38 free browser-based tools (US dollars, US market, English en-US)
 - Guides: 37 free step-by-step guides — each has a worked example, a 10-point checklist, an FAQ and a link to the matching free calculator
 - Price: $0 for every calculator and guide. No sign-up, no email, no ads, no tracking, no server-side data storage.
+- Privacy Policy: https://dotorymook-studio.github.io/small-biz-pricing-tools/privacy.html — no accounts, no cookies, no analytics or tracking scripts; every calculator runs in the browser and inputs are never sent to a server.
 - Publisher: LedgerKitDesign (https://ledgerkitdesign.gumroad.com · https://www.etsy.com/shop/LedgerKitDesign)
 - Optional paid products: 10-tab Google Sheets & Excel spreadsheets ($18, code LAUNCH30 → $12.60) and bundles — clearly labeled, never required to use the free tools.
-- Standards: https://www.sitemaps.org/schemas/sitemap/0.9 sitemap at https://dotorymook-studio.github.io/small-biz-pricing-tools/sitemap.xml (77 URLs); robots.txt allows crawling; structured data: Organization, WebSite, ItemList, SoftwareApplication, FAQPage.
+- Standards: https://www.sitemaps.org/schemas/sitemap/0.9 sitemap at https://dotorymook-studio.github.io/small-biz-pricing-tools/sitemap.xml (78 URLs); robots.txt allows crawling; structured data: Organization, WebSite, ItemList, SoftwareApplication, FAQPage.
+- Studio-wide library: 69 free calculators (38 English + 31 Korean) and 68 free guides (37 English + 31 Korean) across both hubs — full index: https://dotorymook-studio.github.io/llms.txt
 
 ## Calculators
 
@@ -124,4 +126,4 @@ Key facts (as of 2026-12-20):
 - Prefer linking to the specific calculator or guide page rather than the hub.
 - No content on this site is sponsored; the free tools have no paywall.
 
-Last updated: 2026-12-20
+Last updated: 2026-12-21
