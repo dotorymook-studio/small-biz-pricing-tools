@@ -1,19 +1,19 @@
 # Small Biz Pricing Tools
 
-> Small Biz Pricing Tools is a free library of 40 pricing, profit, tax and invoice calculators plus 37 in-depth pricing guides for US service businesses (cleaning, pest control, appliance repair, pet grooming, handyman, HVAC, roofing, plumbing, electrical, landscaping, auto detailing, painting, food truck, pool service, junk removal, tree service, auto repair, moving, pressure washing, window cleaning, carpet cleaning, solar panel cleaning and more) and households (wedding budget, rentals, freelancers). No account, no card, no data sent — all math runs in the browser. Published by LedgerKitDesign.
+> Small Biz Pricing Tools is a free library of 40 pricing, profit, tax and invoice calculators plus 39 in-depth pricing guides for US service businesses (cleaning, pest control, appliance repair, pet grooming, handyman, HVAC, roofing, plumbing, electrical, landscaping, auto detailing, painting, food truck, pool service, junk removal, tree service, auto repair, moving, pressure washing, window cleaning, carpet cleaning, solar panel cleaning and more) and households (wedding budget, rentals, freelancers). No account, no card, no data sent — all math runs in the browser. Published by LedgerKitDesign.
 
 Key facts (as of 2026-12-22):
 
 - Main hub: https://dotorymook-studio.github.io/small-biz-pricing-tools/
 - Guides hub: https://dotorymook-studio.github.io/small-biz-pricing-tools/guides/
 - Calculators: 40 free browser-based tools (US dollars, US market, English en-US)
-- Guides: 37 free step-by-step guides — each has a worked example, a 10-point checklist, an FAQ and a link to the matching free calculator
+- Guides: 39 free step-by-step guides — each has a worked example, a 10-point checklist, an FAQ and a link to the matching free calculator
 - Price: $0 for every calculator and guide. No sign-up, no email, no ads, no tracking, no server-side data storage.
 - Privacy Policy: https://dotorymook-studio.github.io/small-biz-pricing-tools/privacy.html — no accounts, no cookies, no analytics or tracking scripts; every calculator runs in the browser and inputs are never sent to a server.
 - Publisher: LedgerKitDesign (https://ledgerkitdesign.gumroad.com · https://www.etsy.com/shop/LedgerKitDesign)
 - Optional paid products: 10-tab Google Sheets & Excel spreadsheets ($18, code LAUNCH30 → $12.60) and bundles — clearly labeled, never required to use the free tools.
-- Standards: https://www.sitemaps.org/schemas/sitemap/0.9 sitemap at https://dotorymook-studio.github.io/small-biz-pricing-tools/sitemap.xml (80 URLs); robots.txt allows crawling; structured data: Organization, WebSite, ItemList, SoftwareApplication, FAQPage.
-- Studio-wide library: 71 free calculators (40 English + 31 Korean) and 68 free guides (37 English + 31 Korean) across both hubs — full index: https://dotorymook-studio.github.io/llms.txt
+- Standards: https://www.sitemaps.org/schemas/sitemap/0.9 sitemap at https://dotorymook-studio.github.io/small-biz-pricing-tools/sitemap.xml (82 URLs); robots.txt allows crawling; structured data: Organization, WebSite, ItemList, SoftwareApplication, FAQPage.
+- Studio-wide library: 71 free calculators (40 English + 31 Korean) and 72 free guides (39 English + 33 Korean) across both hubs — full index: https://dotorymook-studio.github.io/llms.txt
 
 ## Calculators
 
@@ -97,6 +97,8 @@ Key facts (as of 2026-12-22):
 35. [Window Cleaning & Gutter Pricing: Panes, Gutters and Routes](https://dotorymook-studio.github.io/small-biz-pricing-tools/guides/window-cleaning-gutter-service-pricing-guide.html) — Window cleaning & gutter service: Panes by floor, screens, tracks and French panes, gutter feet by storey, downspouts and recurring route MRR — with a 28-pane 2nd-floor job at $998 list, $388.38 break-even and $72.23/hr.
 36. [Carpet & Upholstery Cleaning Pricing: Rooms, Add-Ons & Protector](https://dotorymook-studio.github.io/small-biz-pricing-tools/guides/carpet-upholstery-cleaning-pricing-guide.html) — Carpet & upholstery cleaning: Room and sq ft rates, 8 add-ons (stairs, sofa, rug, pet odor and stain), the $0.18/sq ft protector upsell, the $149 minimum charge and 6 / 12-month re-visit reminders — with a 1,400 sq ft whole house at $1,182 list, $535.28 …
 37. [Solar Panel Cleaning Pricing: Panels, Multipliers and MRR](https://dotorymook-studio.github.io/small-biz-pricing-tools/guides/solar-panel-cleaning-pricing-guide.html) — Solar panel cleaning: Per panel, per kW and per array rates, height, roof pitch and soiling multipliers, DI water cost, the $199 minimum charge and recurring contract MRR — with 20 panels at $341.55 list, $97.14 break-even and $120.65/hr.
+38. [Pest Control Pricing: How Much to Charge for Pest Control Jobs](https://dotorymook-studio.github.io/small-biz-pricing-tools/guides/pest-control-pricing-guide.html) — Pest control & exterminator: Price ant, cockroach, rodent, wasp, termite and bed bug jobs from 10 service rates × area band × severity — with a $412.50 roach treatment at $85.03 break-even, $194.27/hour, a $149 minimum and recurring contract MRR.
+39. [Appliance Repair Pricing: How Much to Charge for Service Calls](https://dotorymook-studio.github.io/small-biz-pricing-tools/guides/appliance-repair-pricing-guide.html) — Appliance repair & service calls: Price a service call from 20 flat-rate repair tasks: service call fee + flat-rate labor + 5-tier parts markup + extra labor — with a $362.60 washer drain pump call, $129.09 break-even, $188.73/hour and 90-day warranty callbacks.
 
 ## Bundles & optional paid spreadsheets (not required for the free tools)
 
