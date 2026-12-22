@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://dotorymook-studio.github.io/small-biz-pricing-tools/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -248,7 +248,7 @@
   </url>
   <url>
     <loc>https://dotorymook-studio.github.io/small-biz-pricing-tools/guides/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -471,6 +471,18 @@
   <url>
     <loc>https://dotorymook-studio.github.io/small-biz-pricing-tools/guides/solar-panel-cleaning-pricing-guide.html</loc>
     <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dotorymook-studio.github.io/small-biz-pricing-tools/guides/pest-control-pricing-guide.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dotorymook-studio.github.io/small-biz-pricing-tools/guides/appliance-repair-pricing-guide.html</loc>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
