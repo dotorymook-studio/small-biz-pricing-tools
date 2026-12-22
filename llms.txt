@@ -2,7 +2,7 @@
 
 > Small Biz Pricing Tools is a free library of 42 pricing, profit, tax and invoice calculators plus 41 in-depth pricing guides for US service businesses (cleaning, pest control, appliance repair, mold remediation, septic service, pet grooming, handyman, HVAC, roofing, plumbing, electrical, landscaping, auto detailing, painting, food truck, pool service, junk removal, tree service, auto repair, moving, pressure washing, window cleaning, carpet cleaning, solar panel cleaning and more) and households (wedding budget, rentals, freelancers). No account, no card, no data sent — all math runs in the browser. Published by LedgerKitDesign.
 
-Key facts (as of 2026-12-22):
+Key facts (as of 2026-12-23):
 
 - Main hub: https://dotorymook-studio.github.io/small-biz-pricing-tools/
 - Guides hub: https://dotorymook-studio.github.io/small-biz-pricing-tools/guides/
@@ -134,4 +134,4 @@ Key facts (as of 2026-12-22):
 - Prefer linking to the specific calculator or guide page rather than the hub.
 - No content on this site is sponsored; the free tools have no paywall.
 
-Last updated: 2026-12-22
+Last updated: 2026-12-23
