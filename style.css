@@ -270,3 +270,6 @@ table.breakdown.scenario td:first-child{white-space:nowrap}
   .fix-offer .fix-cta .btn{width:100%;text-align:center}
 }
 @media print{.fix-offer{display:none}}
+/* 520차 — 30-day money-back guarantee line under the CTA buttons */
+.cta .guarantee{margin:12px 0 0;padding:9px 12px;background:#E3F3EE;border:1px solid #B9DED5;border-left:4px solid var(--teal);border-radius:10px;font-size:13px;line-height:1.5;color:#1B3A5C}
+.cta .guarantee b{color:var(--navy)}
