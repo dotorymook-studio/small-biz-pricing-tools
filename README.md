@@ -1,14 +1,14 @@
 # Small Biz Pricing Tools
 
-**38 free pricing, profit, quote and tax calculators — plus 37 step-by-step guides — for US service businesses. No sign-up, no email, no data leaves your browser.**
+**42 free pricing, profit, quote and tax calculators — plus 41 step-by-step guides — for US service businesses. No sign-up, no email, no data leaves your browser.**
 
 [**Live site →**](https://dotorymook-studio.github.io/small-biz-pricing-tools/) · [Guides hub](https://dotorymook-studio.github.io/small-biz-pricing-tools/guides/) · [llms.txt](https://dotorymook-studio.github.io/small-biz-pricing-tools/llms.txt) · [sitemap.xml](https://dotorymook-studio.github.io/small-biz-pricing-tools/sitemap.xml)
 
-![Small Biz Pricing Tools — 38 free pricing calculators for US service businesses](og_image.png)
+![Small Biz Pricing Tools — 42 free pricing calculators for US service businesses](og_image.png)
 
 ## What is Small Biz Pricing Tools?
 
-A free, static collection of **38 calculators** for US service-business owners — house and commercial cleaners, pet groomers, mobile beauty, handymen, lawn care and landscaping, mobile and auto detailing, painting, roofing, plumbing, electrical, HVAC, moving, tree service, junk removal, pressure washing, window cleaning, carpet cleaning, solar panel cleaning, food trucks, pet sitting, mobile DJs, pool service, photography, bakery, fitness, wedding and event planners, realtors, house flippers and freelancers.
+A free, static collection of **42 calculators** for US service-business owners — house and commercial cleaners, pet groomers, mobile beauty, handymen, lawn care and landscaping, mobile and auto detailing, painting, roofing, plumbing, electrical, HVAC, moving, tree service, junk removal, pressure washing, window cleaning, carpet cleaning, solar panel cleaning, food trucks, pet sitting, mobile DJs, pool service, photography, bakery, fitness, wedding and event planners, realtors, house flippers and freelancers.
 
 Enter a job's numbers (hours, pay, drive time, supplies, fees, overhead) and each calculator shows:
 
@@ -22,7 +22,7 @@ Every page names the formula it uses under *"How the … calculator works"*, so 
 - **Free** — every calculator is free, with no account, no email and no paywall.
 - **Private by design** — plain HTML, CSS and JavaScript; everything runs in your browser; no external scripts, fonts, CDNs or analytics on the pages.
 - **US dollars and 2026 tax figures** where relevant (self-employment tax, QBI deduction, standard deduction, 1040-ES).
-- **38 calculators + 37 guides** — each calculator has a companion how-to guide (77 URLs in the sitemap).
+- **42 calculators + 41 guides** — each calculator has a companion how-to guide (86 URLs in the sitemap).
 
 ### Screenshot
 
@@ -30,7 +30,7 @@ Every page names the formula it uses under *"How the … calculator works"*, so 
 
 ![Cleaning Business Finance OS — optional paid spreadsheet preview](preview_cleaning_dashboard.webp)
 
-## Calculators (38)
+## Calculators (42)
 
 | # | Calculator | What it tells you |
 |---:|---|---|
@@ -73,15 +73,21 @@ Every page names the formula it uses under *"How the … calculator works"*, so 
 | 37 | [Solar Panel Cleaning Pricing Calculator](https://dotorymook-studio.github.io/small-biz-pricing-tools/solar-panel-cleaning-calculator.html) | Break-even, profit per hour and contract MRR from per-panel, kW or array rates, height, roof pitch, soiling multipliers and DI water cost. |
 | 38 | [HVAC Job Costing & Repair Pricing Calculator](https://dotorymook-studio.github.io/small-biz-pricing-tools/hvac-pricing-calculator.html) | Job cost, suggested price and profit per tech hour from tech hours, parts, refrigerant per lb, equipment, permit, drive and overhead. |
 
-## Guides (37)
+| 39 | [Pest Control Pricing Calculator](https://dotorymook-studio.github.io/small-biz-pricing-tools/pest-control-pricing-calculator.html) | List charge, $149 minimum charge list price, break-even, profit per hour and recurring contract MRR from pest service, area band, severity, chemical, labor, drive and card fees. |
+| 40 | [Appliance Repair Pricing Calculator](https://dotorymook-studio.github.io/small-biz-pricing-tools/appliance-repair-pricing-calculator.html) | List price, break-even, profit per hour and 90-day warranty callbacks from a service call fee, 20 flat-rate repair tasks, tiered parts markup and extra labor. |
+| 41 | [Mold Remediation Pricing Calculator](https://dotorymook-studio.github.io/small-biz-pricing-tools/mold-remediation-pricing-calculator.html) | List price, break-even and profit per hour from location, contamination grade multiplier, air scrubber and dehumidifier days, drywall removal, HEPA and clearance. |
+| 42 | [Septic Service & Tank Pumping Pricing Calculator](https://dotorymook-studio.github.io/small-biz-pricing-tools/septic-service-pricing-calculator.html) | List price, break-even, profit per hour and jobs per day to cover fixed cost from tank size, lid access, risers, options, extra gallons, disposal fee and drive. |
+
+## Guides (41)
 
 <details>
-<summary>All 37 how-to guides (click to open)</summary>
+<summary>All 41 how-to guides (click to open)</summary>
 
 | Guide | File |
 |---|---|
 | [Airbnb Profit Calculator Guide: Net Profit, ADR and Break-Even](https://dotorymook-studio.github.io/small-biz-pricing-tools/guides/airbnb-short-term-rental-profit-calculator-guide.html) | `guides/airbnb-short-term-rental-profit-calculator-guide.html` |
 | [Airbnb Payout and NOI: What a Short-Term Rental Stay Really Pays](https://dotorymook-studio.github.io/small-biz-pricing-tools/guides/airbnb-str-payout-and-noi-guide.html) | `guides/airbnb-str-payout-and-noi-guide.html` |
+| [Appliance Repair Pricing: How Much to Charge for Service Calls](https://dotorymook-studio.github.io/small-biz-pricing-tools/guides/appliance-repair-pricing-guide.html) | `guides/appliance-repair-pricing-guide.html` |
 | [Auto Detailing & Ceramic Coating Pricing: Packages and Margin](https://dotorymook-studio.github.io/small-biz-pricing-tools/guides/auto-detailing-and-ceramic-coating-pricing-guide.html) | `guides/auto-detailing-and-ceramic-coating-pricing-guide.html` |
 | [Auto Repair Estimate: Flat-Rate Labor and Parts Markup](https://dotorymook-studio.github.io/small-biz-pricing-tools/guides/auto-repair-flat-rate-labor-and-parts-markup-guide.html) | `guides/auto-repair-flat-rate-labor-and-parts-markup-guide.html` |
 | [Carpet & Upholstery Cleaning Pricing: Rooms, Add-Ons & Protector](https://dotorymook-studio.github.io/small-biz-pricing-tools/guides/carpet-upholstery-cleaning-pricing-guide.html) | `guides/carpet-upholstery-cleaning-pricing-guide.html` |
@@ -99,10 +105,12 @@ Every page names the formula it uses under *"How the … calculator works"*, so 
 | [Mobile Beauty Pricing: Travel Fee, Floor Price and Deposit](https://dotorymook-studio.github.io/small-biz-pricing-tools/guides/mobile-beauty-pricing-and-travel-fee.html) | `guides/mobile-beauty-pricing-and-travel-fee.html` |
 | [Mobile Car Detailing Pricing: Packages and Profit per Hour](https://dotorymook-studio.github.io/small-biz-pricing-tools/guides/mobile-detailing-pricing-guide.html) | `guides/mobile-detailing-pricing-guide.html` |
 | [Mobile DJ Pricing and Packages: Quote, Break-Even and Profit](https://dotorymook-studio.github.io/small-biz-pricing-tools/guides/mobile-dj-pricing-and-package-guide.html) | `guides/mobile-dj-pricing-and-package-guide.html` |
+| [Mold Remediation Pricing: How Much Does Mold Remediation Cost?](https://dotorymook-studio.github.io/small-biz-pricing-tools/guides/mold-remediation-pricing-guide.html) | `guides/mold-remediation-pricing-guide.html` |
 | [Moving Company Estimate: Local Hourly and Long-Distance Pricing](https://dotorymook-studio.github.io/small-biz-pricing-tools/guides/moving-company-local-and-long-distance-estimate-guide.html) | `guides/moving-company-local-and-long-distance-estimate-guide.html` |
 | [Painting Contractor Estimate: Paint Gallons, Crew Hours and Bid](https://dotorymook-studio.github.io/small-biz-pricing-tools/guides/painting-contractor-estimate-guide.html) | `guides/painting-contractor-estimate-guide.html` |
 | [Painting Bid and Gallon Cost: How to Price a Paint Job](https://dotorymook-studio.github.io/small-biz-pricing-tools/guides/painting-estimate-and-bid-pricing-guide.html) | `guides/painting-estimate-and-bid-pricing-guide.html` |
 | [Personal Trainer Session Pricing: Profit per Hour and Margin](https://dotorymook-studio.github.io/small-biz-pricing-tools/guides/personal-trainer-session-pricing-and-margin.html) | `guides/personal-trainer-session-pricing-and-margin.html` |
+| [Pest Control Pricing: How Much to Charge for Pest Control Jobs](https://dotorymook-studio.github.io/small-biz-pricing-tools/guides/pest-control-pricing-guide.html) | `guides/pest-control-pricing-guide.html` |
 | [Pet Grooming Pricing and Profit Margin: Cost per Groom Explained](https://dotorymook-studio.github.io/small-biz-pricing-tools/guides/pet-grooming-pricing-and-profit-margin.html) | `guides/pet-grooming-pricing-and-profit-margin.html` |
 | [Pet Sitting and Dog Walking Pricing: Fee, Margin and Sitter Pay](https://dotorymook-studio.github.io/small-biz-pricing-tools/guides/pet-sitting-and-dog-walking-pricing-guide.html) | `guides/pet-sitting-and-dog-walking-pricing-guide.html` |
 | [Photographer Pricing: Shoot Packages, Editing and Profit](https://dotorymook-studio.github.io/small-biz-pricing-tools/guides/photographer-pricing-and-packages.html) | `guides/photographer-pricing-and-packages.html` |
@@ -111,6 +119,7 @@ Every page names the formula it uses under *"How the … calculator works"*, so 
 | [Pressure Washing Pricing: Sq Ft Rates and Chemical Cost](https://dotorymook-studio.github.io/small-biz-pricing-tools/guides/pressure-washing-soft-wash-pricing-guide.html) | `guides/pressure-washing-soft-wash-pricing-guide.html` |
 | [Realtor Commission Split and Tax: What You Keep From a Closing](https://dotorymook-studio.github.io/small-biz-pricing-tools/guides/realtor-commission-split-and-tax-guide.html) | `guides/realtor-commission-split-and-tax-guide.html` |
 | [Roofing Estimate and Bid Pricing: Squares, Pitch and Margin](https://dotorymook-studio.github.io/small-biz-pricing-tools/guides/roofing-estimate-and-bid-pricing-guide.html) | `guides/roofing-estimate-and-bid-pricing-guide.html` |
+| [Septic Tank Pumping Cost: What to Charge Per Pump-Out](https://dotorymook-studio.github.io/small-biz-pricing-tools/guides/septic-service-pricing-guide.html) | `guides/septic-service-pricing-guide.html` |
 | [Solar Panel Cleaning Pricing: Panels, Multipliers and MRR](https://dotorymook-studio.github.io/small-biz-pricing-tools/guides/solar-panel-cleaning-pricing-guide.html) | `guides/solar-panel-cleaning-pricing-guide.html` |
 | [Tree Service Job Costing: Rate Card, Equipment Cost and Profit](https://dotorymook-studio.github.io/small-biz-pricing-tools/guides/tree-service-job-costing-and-equipment-rate-guide.html) | `guides/tree-service-job-costing-and-equipment-rate-guide.html` |
 | [US Freelancer Quarterly Estimated Tax 2026: How Much to Set Aside](https://dotorymook-studio.github.io/small-biz-pricing-tools/guides/us-freelancer-quarterly-estimated-tax-2026.html) | `guides/us-freelancer-quarterly-estimated-tax-2026.html` |
@@ -135,7 +144,7 @@ Each calculator has its own formula section ("How the … calculator works") and
 
 ## Free calculators and optional paid templates
 
-The calculators are free and require no purchase. Some pages also link to optional paid Google Sheets / Excel templates made by LedgerKitDesign ($18 list; 30% off with code `LAUNCH30` = $12.60 on Gumroad, also sold on Etsy and Payhip) and bundles. Those templates are optional — every calculator on this site works without them.
+The calculators are free and require no purchase. Some pages also link to optional paid Google Sheets / Excel templates made by LedgerKitDesign ($18 list; 30% off with code `LAUNCH30` = $12.60 on Gumroad, also sold on Etsy and Payhip) and bundles ($49–$129; with `LAUNCH30` = $34.30–$90.30 on Gumroad). Every paid spreadsheet and bundle is backed by a **30-day money-back guarantee** — reply on Gumroad if a formula does not work in your version of Excel or Google Sheets, and we fix it or refund you. Those templates are optional — every calculator on this site works without them.
 
 ## Data, sources and disclaimer
 
@@ -158,12 +167,12 @@ python3 -m http.server 8000
 
 | Path | What it is |
 |---|---|
-| `index.html` | Hub page — all 38 calculators, FAQ, item list |
-| `*-calculator.html`, `invoice-estimate-generator.html` | The 38 calculator pages (one self-contained HTML file each) |
-| `guides/` | Guides hub (`guides/index.html`) and 37 how-to guides |
+| `index.html` | Hub page — all 42 calculators, FAQ, item list |
+| `*-calculator.html`, `invoice-estimate-generator.html` | The 42 calculator pages (one self-contained HTML file each) |
+| `guides/` | Guides hub (`guides/index.html`) and 41 how-to guides |
 | `style.css` | Shared stylesheet (responsive, print styles) |
 | `launch30.js` | Small script for the optional `LAUNCH30` discount code CTA |
-| `sitemap.xml`, `robots.txt` | Crawling files (77 URLs in the sitemap) |
+| `sitemap.xml`, `robots.txt` | Crawling files (86 URLs in the sitemap) |
 | `llms.txt` | Plain-text summary of the site for AI assistants |
 | `og_image.png` | Social preview image (1200×630) |
 | `screenshot-house-cleaning-calculator.png` | Screenshot of the live house cleaning calculator |
