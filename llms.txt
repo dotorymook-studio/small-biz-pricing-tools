@@ -2,7 +2,7 @@
 
 > Small Biz Pricing Tools is a free library of 42 pricing, profit, tax and invoice calculators plus 41 in-depth pricing guides for US service businesses (cleaning, pest control, appliance repair, mold remediation, septic service, pet grooming, handyman, HVAC, roofing, plumbing, electrical, landscaping, auto detailing, painting, food truck, pool service, junk removal, tree service, auto repair, moving, pressure washing, window cleaning, carpet cleaning, solar panel cleaning and more) and households (wedding budget, rentals, freelancers). No account, no card, no data sent — all math runs in the browser. Published by LedgerKitDesign.
 
-Key facts (as of 2026-12-23):
+Key facts (as of 2026-12-30):
 
 - Main hub: https://dotorymook-studio.github.io/small-biz-pricing-tools/
 - Guides hub: https://dotorymook-studio.github.io/small-biz-pricing-tools/guides/
@@ -11,9 +11,9 @@ Key facts (as of 2026-12-23):
 - Price: $0 for every calculator and guide. No sign-up, no email, no ads, no tracking, no server-side data storage.
 - Privacy Policy: https://dotorymook-studio.github.io/small-biz-pricing-tools/privacy.html — no accounts, no cookies, no analytics or tracking scripts; every calculator runs in the browser and inputs are never sent to a server.
 - Publisher: LedgerKitDesign (https://ledgerkitdesign.gumroad.com · https://www.etsy.com/shop/LedgerKitDesign)
-- Optional paid products: 10-tab Google Sheets & Excel spreadsheets ($18, code LAUNCH30 → $12.60) and bundles — clearly labeled, never required to use the free tools.
+- Optional paid products: 10-tab Google Sheets & Excel spreadsheets ($18, code LAUNCH30 → $12.60) and bundles ($49–$129, LAUNCH30 → $34.30–$90.30) — every paid spreadsheet and bundle is backed by a 30-day money-back guarantee; clearly labeled, never required to use the free tools.
 - Standards: https://www.sitemaps.org/schemas/sitemap/0.9 sitemap at https://dotorymook-studio.github.io/small-biz-pricing-tools/sitemap.xml (86 URLs); robots.txt allows crawling; structured data: Organization, WebSite, ItemList, SoftwareApplication, FAQPage.
-- Studio-wide library: 73 free calculators (42 English + 31 Korean) and 74 free guides (41 English + 33 Korean) across both hubs — full index: https://dotorymook-studio.github.io/llms.txt
+- Studio-wide library: 76 free calculators (42 English + 34 Korean) and 78 free guides (41 English + 37 Korean) across both hubs — full index: https://dotorymook-studio.github.io/llms.txt
 
 ## Calculators
 
@@ -106,13 +106,13 @@ Key facts (as of 2026-12-23):
 
 ## Bundles & optional paid spreadsheets (not required for the free tools)
 
-- [Complete 34-Spreadsheet All-Access Vault](https://ledgerkitdesign.gumroad.com/l/complete-28-spreadsheet-all-access-vault/LAUNCH30): 34 × 10-tab .xlsx + 34 PDF guides · 340 tabs · 69 files
-- [Exterior, Fleet & Moving 6-Spreadsheet Bundle](https://ledgerkitdesign.gumroad.com/l/exterior-fleet-moving-bundle/LAUNCH30): 6 × 10-tab .xlsx + 6 PDF guides · 60 tabs · 13 files
-- [Service & Property Growth Bundle](https://ledgerkitdesign.gumroad.com/l/service-property-growth-bundle/LAUNCH30): 12 × 10-tab .xlsx + 12 PDF guides · 120 tabs · 25 files
-- [Home Trades 4-Pack Bundle](https://ledgerkitdesign.gumroad.com/l/home-trades-contractor-finance-bundle/LAUNCH30): 4 × 10-tab .xlsx + 4 PDF guides · 40 tabs · 8 files
-- [Home Services & Trades Finance OS Bundle](https://ledgerkitdesign.gumroad.com/l/home-services-finance-os-bundle/LAUNCH30): 6 × 10-tab .xlsx + 6 PDF guides · 60 tabs · 13 files
-- [Complete Small Business Finance OS Mega Bundle](https://ledgerkitdesign.gumroad.com/l/complete-small-business-finance-bundle/LAUNCH30): 12 × 10-tab .xlsx + 12 PDF guides · 120 tabs · 25 files
-- Individual 10-tab spreadsheets are linked from the matching calculator page (Gumroad & Etsy, $18 → LAUNCH30 $12.60).
+- [Complete 34-Spreadsheet All-Access Vault](https://ledgerkitdesign.gumroad.com/l/complete-28-spreadsheet-all-access-vault/LAUNCH30): 34 × 10-tab .xlsx + 34 PDF guides · 340 tabs · 69 files · $129 → LAUNCH30 $90.30
+- [Exterior, Fleet & Moving 6-Spreadsheet Bundle](https://ledgerkitdesign.gumroad.com/l/exterior-fleet-moving-bundle/LAUNCH30): 6 × 10-tab .xlsx + 6 PDF guides · 60 tabs · 13 files · $49 → LAUNCH30 $34.30
+- [Service & Property Growth Bundle](https://ledgerkitdesign.gumroad.com/l/service-property-growth-bundle/LAUNCH30): 12 × 10-tab .xlsx + 12 PDF guides · 120 tabs · 25 files · $79 → LAUNCH30 $55.30
+- [Home Trades 4-Pack Bundle](https://ledgerkitdesign.gumroad.com/l/home-trades-contractor-finance-bundle/LAUNCH30): 4 × 10-tab .xlsx + 4 PDF guides · 40 tabs · 8 files · $49 → LAUNCH30 $34.30
+- [Home Services & Trades Finance OS Bundle](https://ledgerkitdesign.gumroad.com/l/home-services-finance-os-bundle/LAUNCH30): 6 × 10-tab .xlsx + 6 PDF guides · 60 tabs · 13 files · $49 → LAUNCH30 $34.30
+- [Complete Small Business Finance OS Mega Bundle](https://ledgerkitdesign.gumroad.com/l/complete-small-business-finance-bundle/LAUNCH30): 12 × 10-tab .xlsx + 12 PDF guides · 120 tabs · 25 files · $79 → LAUNCH30 $55.30
+- Individual 10-tab spreadsheets are linked from the matching calculator page (Gumroad & Etsy, $18 → LAUNCH30 $12.60). Every paid product is backed by a 30-day money-back guarantee.
 
 ## Methodology & sources
 
@@ -134,4 +134,4 @@ Key facts (as of 2026-12-23):
 - Prefer linking to the specific calculator or guide page rather than the hub.
 - No content on this site is sponsored; the free tools have no paywall.
 
-Last updated: 2026-12-23
+Last updated: 2026-12-30
